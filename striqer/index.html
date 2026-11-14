@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Striqer - Four daily soccer puzzles. Stats, clubs, tiles, and Draft War. Built by WeRun Consulting.">
-    <title>Striqer - About</title>
+    <meta name="description" content="Striqer - four daily football (soccer) puzzles: Stats Mode, Club Trail, Regista and Draft War. Leaderboards, trophies and no ads. Built by WeRun Consulting.">
+    <title>Striqer - Daily Football Puzzles</title>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
         * {
@@ -65,8 +65,8 @@
 
         .tagline {
             font-size: 1rem;
-            color: #64748B;
-            margin-bottom: 44px;
+            color: #94A3B8;
+            margin-bottom: 24px;
         }
 
         h2 {
@@ -110,6 +110,41 @@
             font-weight: 600;
         }
 
+        /* Store buttons */
+        .store-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+
+        .store-btn {
+            display: inline-block;
+            padding: 11px 20px;
+            border-radius: 12px;
+            font-family: 'Syne', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            background: #00C853;
+            color: #0B1120;
+        }
+
+        .store-btn.ghost {
+            background: transparent;
+            color: #F0F3FA;
+            border: 1px solid #2A3954;
+        }
+
+        .store-btn:hover { text-decoration: none; opacity: 0.9; }
+
+        .store-note {
+            font-size: 0.85rem;
+            color: #64748B;
+            margin-bottom: 0;
+        }
+
+        /* Mode cards */
         .mode-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -119,34 +154,81 @@
 
         .mode-card {
             border-radius: 14px;
-            padding: 18px;
+            padding: 20px;
             border: 1px solid transparent;
         }
 
         .mode-card.stats  { background: rgba(0,200,83,0.06);  border-color: rgba(0,200,83,0.18); }
-        .mode-card.club   { background: rgba(61,90,254,0.07); border-color: rgba(61,90,254,0.20); }
+        .mode-card.club   { background: rgba(61,90,254,0.07); border-color: rgba(61,90,254,0.22); }
         .mode-card.reg    { background: rgba(167,139,250,0.07); border-color: rgba(167,139,250,0.18); }
-        .mode-card.draft  { background: rgba(234,88,12,0.07); border-color: rgba(234,88,12,0.18); }
+        .mode-card.draft  { background: rgba(234,88,12,0.07); border-color: rgba(234,88,12,0.20); }
 
         .mode-label {
             font-family: 'Syne', sans-serif;
             font-size: 0.8rem;
             font-weight: 800;
             letter-spacing: 0.8px;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
         .mode-card.stats  .mode-label { color: #00C853; }
-        .mode-card.club   .mode-label { color: #3D5AFE; }
+        .mode-card.club   .mode-label { color: #7186FF; }
         .mode-card.reg    .mode-label { color: #A78BFA; }
-        .mode-card.draft  .mode-label { color: #EA580C; }
+        .mode-card.draft  .mode-label { color: #FB923C; }
+
+        .mode-sub {
+            font-size: 0.8rem;
+            color: #64748B;
+            margin-bottom: 10px;
+        }
 
         .mode-desc {
+            font-size: 0.9rem;
+            color: #94A3B8;
+            margin-bottom: 10px;
+        }
+
+        .mode-card ul { margin-bottom: 0; }
+
+        .mode-card ul li {
+            font-size: 0.85rem;
+            margin-bottom: 5px;
+        }
+
+        .mode-card.stats ul li::before { color: #00C853; }
+        .mode-card.club  ul li::before { color: #7186FF; }
+        .mode-card.reg   ul li::before { color: #A78BFA; }
+        .mode-card.draft ul li::before { color: #FB923C; }
+
+        /* Feature list */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .feature {
+            background: #0F1729;
+            border: 1px solid #1E2A40;
+            border-radius: 14px;
+            padding: 16px 18px;
+        }
+
+        .feature-title {
+            font-family: 'Syne', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: #F0F3FA;
+            margin-bottom: 4px;
+        }
+
+        .feature p {
             font-size: 0.875rem;
-            color: #64748B;
             margin: 0;
         }
 
+        /* Pro */
         .pro-box {
             background: rgba(245,158,11,0.06);
             border: 1px solid rgba(245,158,11,0.25);
@@ -162,6 +244,43 @@
             color: #F59E0B;
             margin-bottom: 12px;
             letter-spacing: 0.5px;
+        }
+
+        .pro-box ul li::before { color: #F59E0B; }
+
+        /* FAQ */
+        details {
+            border-bottom: 1px solid #1E2A40;
+            padding: 14px 0;
+        }
+
+        details:first-of-type { border-top: 1px solid #1E2A40; }
+
+        summary {
+            cursor: pointer;
+            font-weight: 600;
+            color: #F0F3FA;
+            font-size: 0.975rem;
+            list-style: none;
+            position: relative;
+            padding-right: 28px;
+        }
+
+        summary::-webkit-details-marker { display: none; }
+
+        summary::after {
+            content: '+';
+            position: absolute;
+            right: 4px;
+            top: -2px;
+            color: #00C853;
+            font-size: 1.2rem;
+        }
+
+        details[open] summary::after { content: '–'; }
+
+        details p {
+            margin: 10px 0 0;
         }
 
         a {
@@ -191,10 +310,11 @@
             body { padding: 20px 16px; }
             .container { padding: 28px 24px; border-radius: 14px; }
             h1 { font-size: 1.9rem; }
-            .mode-grid { grid-template-columns: 1fr; }
+            .mode-grid, .feature-grid { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 480px) {
+            .container { padding: 24px 18px; }
             h1 { font-size: 1.6rem; }
             h2 { font-size: 1rem; }
             p, ul li { font-size: 0.9rem; }
@@ -204,56 +324,134 @@
 <body>
     <div class="container" role="main">
         <span class="wordmark">STRIQER</span>
-        <h1>Four daily soccer puzzles.</h1>
-        <p class="tagline">Stats, clubs, tiles, and Draft War. A new challenge every day.</p>
+        <h1>Four games.<br>One football brain.</h1>
+        <p class="tagline">Four daily football puzzles: guess the player from their stats, follow a transfer trail, call higher or lower on career numbers, and win a stat-by-stat draft. New puzzles every day.</p>
+
+        <div class="store-row">
+            <a class="store-btn" href="#modes">See the modes</a>
+        </div>
+        <p class="store-note">On iPhone and Android. Every mode is free for your first 7 days.</p>
 
         <h2>What is Striqer?</h2>
-        <p>Striqer is a daily soccer trivia app available on iOS and Android. Each day brings a fresh puzzle across all four game modes. Whether you follow every match or just know the big names, there is something here for every level of fan.</p>
+        <p>Striqer is a daily football trivia app. Every day there is a new puzzle in each of the four modes, and everyone plays the same one. Each mode pays out points once a day, so it is about getting today's player right rather than grinding. Whether you follow every match or just know the big names, there is something here for every level of fan.</p>
 
-        <h2>Game Modes</h2>
+        <h2 id="modes">Game Modes</h2>
         <div class="mode-grid">
             <div class="mode-card stats">
                 <div class="mode-label">STATS MODE</div>
-                <p class="mode-desc">Study a player's career numbers and guess who it is in 7 attempts. Each correct stat narrows the field.</p>
+                <div class="mode-sub">Career stats · 7 guesses</div>
+                <p class="mode-desc">Guess the mystery Premier League player in 7 attempts. Every guess fills a row of tiles that shows how close you are.</p>
+                <ul>
+                    <li>Seven tiles: country, position, PL clubs, PL seasons, PL titles, PL goals and best season</li>
+                    <li>Colours show a match or a near miss, and arrows tell you if the real number is higher or lower</li>
+                    <li>Lifelines unlock after your third guess</li>
+                </ul>
             </div>
             <div class="mode-card club">
                 <div class="mode-label">CLUB TRAIL</div>
-                <p class="mode-desc">Trace a player's transfer history from club to club. How well do you know the moves?</p>
+                <div class="mode-sub">Follow the transfer path</div>
+                <p class="mode-desc">A mystery player's career clubs appear in order. Each wrong guess reveals the next club on the trail.</p>
+                <ul>
+                    <li>Premier League stars and all-time greats from abroad</li>
+                    <li>You get one guess per club in their career</li>
+                    <li>Wrong guesses still help, flagging a shared nationality, position or club</li>
+                </ul>
             </div>
             <div class="mode-card reg">
                 <div class="mode-label">REGISTA</div>
-                <p class="mode-desc">Flip tiles to reveal higher/lower stats and piece together the mystery player from the clues.</p>
+                <div class="mode-sub">Flip tiles · name them</div>
+                <p class="mode-desc">Nine tiles hide one player. Each tile compares one of their career stats with a known reference player.</p>
+                <ul>
+                    <li>League goals and apps, UEFA goals and apps, caps, international goals, clubs, debut year and career length</li>
+                    <li>Call higher or lower. Get it right and the real number is revealed</li>
+                    <li>Name the player once you have enough clues</li>
+                </ul>
             </div>
             <div class="mode-card draft">
                 <div class="mode-label">DRAFT WAR</div>
-                <p class="mode-desc">Pick your five-a-side squad and go head to head against the AI. Squad selection meets trivia.</p>
+                <div class="mode-sub">Pick players · win the rounds</div>
+                <p class="mode-desc">Six rounds, each with a stat category such as goals, caps or UEFA apps. Both sides pick one player from a shared pool, and the higher stat wins the round.</p>
+                <ul>
+                    <li>Every pick is permanent, so plan ahead</li>
+                    <li>Play the AI as a Rookie or a Tactician</li>
+                    <li>Or play a friend 1v1 with a match code</li>
+                </ul>
             </div>
         </div>
 
         <h2>Lifelines</h2>
-        <p>Every player gets lifelines to use when they are stuck.</p>
+        <p>Every mode except Draft War gives you help when you are stuck. Using a lifeline early costs 30 points.</p>
         <ul>
-            <li><strong>Throw-in</strong> &ndash; reveals a subtle stat clue</li>
-            <li><strong>Penalty</strong> &ndash; reveals a key attribute such as nationality or position</li>
-            <li><strong>VAR</strong> &ndash; adds an extra guess</li>
+            <li><strong>Stats Mode</strong> &ndash; <strong>Throw-in</strong> reveals a subtle stat such as goals or appearances, <strong>Penalty</strong> reveals a key one such as nationality or position, and <strong>VAR</strong> adds an 8th guess</li>
+            <li><strong>Club Trail</strong> &ndash; the <strong>Career Clue</strong> reveals the player's nationality, and it is free before your final guess</li>
+            <li><strong>Regista</strong> &ndash; correct calls unlock free clues: position after 2, nationality after 4 and a club after 6</li>
         </ul>
 
-        <h2>Leaderboards</h2>
-        <p>Sign in with Google to track your streaks, win rates, and compete on the global leaderboard across all four modes.</p>
+        <h2>More than a daily puzzle</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <div class="feature-title">Leaderboards</div>
+                <p>All-Time and Monthly rankings, globally and for each mode.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-title">Composure</div>
+                <p>Rank by Composure instead of total points. It rewards consistently big wins, not just playing more.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-title">61 trophies</div>
+                <p>From your first Stats Mode win to long streaks and Draft War glory.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-title">Hall of Fame</div>
+                <p>Every player you correctly identify is added to your collection.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-title">Streaks and stats</div>
+                <p>Games played, win rate, current and best streak for every mode.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-title">The Vault</div>
+                <p>Missed a day? Play any past puzzle, just for fun (no points).</p>
+            </div>
+        </div>
+        <p>Sign in with Apple, Google or email to pick a username, save your streaks across devices and appear on the leaderboards. You can play without an account.</p>
 
         <h2>Striqer Pro</h2>
+        <p>Everything is free for your first 7 days. After that, Striqer Pro keeps every mode unlocked.</p>
         <div class="pro-box">
             <div class="pro-title">⚡ STRIQER PRO</div>
             <ul>
-                <li>All four daily puzzles, every day</li>
-                <li>Global leaderboards and personal streaks</li>
-                <li>Full lifeline access across every mode</li>
+                <li>All four puzzles, every single day</li>
+                <li>Unlimited Vault: every past puzzle</li>
+                <li>Leaderboard rankings across all modes</li>
             </ul>
         </div>
-        <p>Available as a monthly subscription or a one-time lifetime purchase through the App Store and Google Play.</p>
+        <p>Choose a monthly subscription (cancel anytime) or a one-time lifetime purchase through the App Store or Google Play. Already bought it? Use <strong>Restore Purchases</strong> in the app.</p>
 
         <h2>Player Data</h2>
-        <p>Striqer features Premier League players and international all-time greats across Stats Mode, Club Trail, Regista, and Draft War. Player data is sourced from publicly available soccer records. Statistics are provided for entertainment purposes and may not always reflect the most current information.</p>
+        <p>Stats Mode features Premier League players. Club Trail, Regista and Draft War also include international all-time greats. Player data is sourced from publicly available football records. Statistics are provided for entertainment purposes and may not always reflect the most current information.</p>
+
+        <h2>Frequently asked</h2>
+        <details>
+            <summary>Is everyone playing the same puzzle?</summary>
+            <p>Yes. Each mode has one puzzle a day, the same for every player, and a new one arrives every day.</p>
+        </details>
+        <details>
+            <summary>Do I need an account?</summary>
+            <p>No. You can play without one. Sign in with Apple, Google or email if you want a username, leaderboard rankings and your streaks saved across devices.</p>
+        </details>
+        <details>
+            <summary>Can I play Draft War with a friend?</summary>
+            <p>Yes. Start a 1v1 match and share the match code. You both pick from the same pool at the same time, with a timer on every pick.</p>
+        </details>
+        <details>
+            <summary>What happens after the 7-day trial?</summary>
+            <p>The modes lock until you get Striqer Pro, either monthly or lifetime. Your stats, streaks and trophies stay where they are.</p>
+        </details>
+        <details>
+            <summary>Are there ads?</summary>
+            <p>No. Striqer is ad-free.</p>
+        </details>
 
         <hr class="divider">
 
