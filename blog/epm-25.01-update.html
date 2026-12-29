@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS &amp; Planning 25.01 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the January 2025 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 25.01 Update | WeRun Consulting</title>
+    <meta name="description" content="January 2025 Oracle EPM Cloud update (25.01): Smart View arrives in Google Sheets, and Strategic Workforce gets a faster way to load incremental data.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-25.01-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS &amp; Planning 25.01 Updates">
-    <meta property="og:description" content="What the January 2025 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 25.01 Update">
+    <meta property="og:description" content="January 2025 Oracle EPM Cloud update (25.01): Smart View arrives in Google Sheets, and Strategic Workforce gets a faster way to load incremental data.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-25.01-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -17,121 +17,12 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="../styles.css">
     <style>
-        .blog-container { 
-            max-width: 1100px; 
-            padding: 0 2rem; 
-            margin: 0 auto; 
-        }
-        .blog-post { 
-            padding: 3rem 3.5rem; 
-            background: #fff; 
-            border-radius: 10px; 
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
-        }
-        .blog-post h2 {
-            font-size: 1.9rem; 
-            color: var(--primary);
-            margin: 2.5rem 0 1rem;
-            padding-bottom: 0.4rem;
-            border-bottom: 1px solid var(--primary); 
-            font-weight: 600;
-        }
-        .blog-post h3 {
-            font-size: 1.4rem; 
-            color: #2a2a2a; 
-            margin: 2rem 0 1rem;
-            font-weight: 500;
-        }
-        .blog-post p {
-            line-height: 1.7; 
-            margin: 1rem 0;
-            color: #444; 
-            font-size: 1rem;
-        }
-        .feature-list {
-            margin: 1.5rem 0;
-        }
-        .feature-item {
-            margin: 2.5rem 0;
-            padding: 1.5rem;
-            background: #f9f9f9; 
-            border-radius: 8px;
-            border-left: 4px solid var(--primary); 
-        }
-        .feature-title {
-            font-size: 1.25rem;
-            color: #222;
-            font-weight: 600;
-            margin-bottom: 0.75rem;
-        }
-        .feature-desc {
-            font-size: 1rem;
-            color: #555;
-            margin: 0 0 1rem;
-            line-height: 1.6;
-        }
-        .feature-details {
-            padding-left: 1rem;
-        }
-        .detail-item {
-            margin: 0.75rem 0;
-            font-size: 0.95rem;
-            color: #666; 
-            line-height: 1.6;
-        }
-        .detail-item strong {
-            color: var(--primary);
-            font-weight: 500;
-            font-size: 0.95rem; 
-        }
-        .comparison-table { 
-            width: 100%; 
-            border-collapse: collapse; 
-            margin: 2.5rem 0; 
-            background: #fff; 
-            border: 1px solid #e8e8e8; 
-        }
-        .comparison-table th, .comparison-table td { 
-            padding: 1.25rem; 
-            text-align: left; 
-            border: 1px solid #e8e8e8; 
-            font-size: 0.95rem; 
-        }
-        .comparison-table th { 
-            background: var(--primary); 
-            color: white; 
-            font-weight: 500; 
-        }
-        .comparison-table td { 
-            background: #f9f9f9; 
-        }
+        .blog-container { max-width: 1200px; padding: 0 2rem; }
+        .blog-post { padding: 3rem 4rem; }
         @media (max-width: 768px) {
-            .blog-container { 
-                padding: 0 1rem; 
+            .blog-container { max-width: 100%; padding: 0 1rem; }
+            .blog-post { padding: 2rem; }
             }
-            .blog-post { 
-                padding: 2rem; 
-            }
-            .blog-post h2 {
-                font-size: 1.6rem;
-            }
-            .blog-post h3 {
-                font-size: 1.2rem;
-            }
-            .feature-title {
-                font-size: 1.15rem;
-            }
-            .feature-desc, .detail-item {
-                font-size: 0.9rem;
-            }
-            .feature-item {
-                padding: 1rem;
-            }
-            .comparison-table th, .comparison-table td { 
-                padding: 0.9rem; 
-                font-size: 0.85rem; 
-            }
-        }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -140,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS & Planning 25.01 Updates", "item": "https://www.werunconsulting.com/blog/epm-25.01-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 25.01 Update", "item": "https://www.werunconsulting.com/blog/epm-25.01-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -168,138 +59,39 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; January 2025</div>
-    <h1>EPBCS &amp; Planning 25.01 Updates</h1>
-    <p class="muted">AI goal suggestions and new workflow templates in the January 2025 release.</p>
+    <h1>Oracle EPM Planning 25.01 Update</h1>
+    <p class="muted">Smart View arrives in Google Sheets, and Strategic Workforce gets a faster way to load incremental data.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note provides a comprehensive analysis of the January 2025 updates (25.01) for Oracle’s Planning and Enterprise Planning and Budgeting Cloud Service (ePBCS). Written as of January 3, 2025, it leverages official documentation to offer actionable insights for businesses and consultants.</p>
+            <p>January 2025 is a light month. The headline is Smart View for Google Workspace, and the rest is mostly advance notice of changes due later in the year.</p>
 
-            <h2>Background and Context</h2>
-            <p>Oracle EPM Cloud remains a cornerstone for enterprise performance management. Planning drives strategic forecasting, while ePBCS offers robust financial planning tools. The 25.01 update kicks off 2025 with usability enhancements, REST API updates, and Smart View integration improvements.</p>
+            <h2>Smart View</h2>
+            <h3>Smart View for Google Workspace is generally available</h3>
+            <p>Planners can open forms, submit data, run ad hoc analysis and use version copy from Google Sheets. It works with Planning, FreeForm, Financial Consolidation and Close, Enterprise Profitability and Cost Management, and Tax Reporting.</p>
+            <p><strong>What to do:</strong> If your teams live in Google Workspace, pilot it with a small group and compare it with the Excel features they rely on.</p>
 
-            <h2>Planning Updates</h2>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-title">Enhanced Scenario Modeling</div>
-                    <div class="feature-desc">Introduces new scenario modeling tools in Planning, allowing users to create and compare multiple what-if scenarios with drag-and-drop functionality and real-time variance analysis.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Simplifies strategic planning with intuitive scenario comparisons.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Train users on new interface and validate scenario data inputs.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Enables faster strategic decisions with clearer insights into potential outcomes.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">REST API: Removal of Form Support</div>
-                    <div class="feature-desc">The Planning REST API no longer supports form-related operations (e.g., create/update forms), pushing users to leverage UI or Smart View for form management as Oracle phases out legacy API endpoints.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Shifts form management away from automation via REST APIs.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Update scripts to use alternative methods (e.g., EPM Automate) or migrate to Smart View workflows by Q2 2025.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Encourages modern, supported tools, reducing maintenance overhead.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">REST API: Metadata Validation Endpoint</div>
-                    <div class="feature-desc">A new REST API endpoint allows validation of metadata imports before execution, returning detailed error logs for dimensions to streamline data integrity checks.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Improves automation reliability by catching metadata errors early.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Integrate into existing metadata workflows and test error log outputs.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Reduces failed imports, saving time on data corrections.</div>
-                    </div>
-                </div>
-            </div>
+            <h2>Workforce</h2>
+            <h3>Incremental loads for Strategic Workforce</h3>
+            <p>Data Integration supports the OWP_Incremental Process Data With Strategic Workforce rule, which processes only what was loaded. Until now this option covered Workforce only. Oracle says it has been available since the 24.12 update.</p>
+            <p><strong>What to do:</strong> If your loads run the full process every time, attach this rule in a test environment and compare the run times.</p>
 
-            <h2>ePBCS Updates</h2>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-title">Smart View: Google Sheets Integration</div>
-                    <div class="feature-desc">Smart View now supports seamless integration with Google Sheets, enabling users to access ePBCS forms, perform ad hoc analysis, refresh data, and submit changes directly within Google Workspace, with support for multi-user collaboration.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Expands usability for teams using Google Workspace tools.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Enable Google Sheets support in application settings, install the Smart View add-on from Google Workspace Marketplace, and test multi-user scenarios.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Increases productivity by integrating EPM data into familiar collaborative workflows.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Form Load Time Optimization</div>
-                    <div class="feature-desc">Improves form load times in ePBCS by optimizing backend queries and caching frequently used data, reducing wait times for large forms by up to 15%.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Enhances user experience with faster form access.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Test forms post-update to ensure performance gains and adjust cache settings if needed.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Saves time and boosts efficiency in planning cycles.</div>
-                    </div>
-                </div>
-            </div>
+            <h2>Administration</h2>
+            <h3>Set up Oracle Guided Learning by REST API</h3>
+            <p>A REST API can now update the Oracle Guided Learning server URL and application ID in application settings.</p>
+            <p><strong>What to do:</strong> Only relevant if you use Guided Learning. It saves repeating the setup in each environment.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr>
-                    <th>Product</th>
-                    <th>Update</th>
-                    <th>Impact</th>
-                    <th>Business Benefit</th>
-                </tr>
-                <tr>
-                    <td>Planning</td>
-                    <td>Enhanced Scenario Modeling</td>
-                    <td>Simplified planning</td>
-                    <td>Faster strategic decisions</td>
-                </tr>
-                <tr>
-                    <td>Planning</td>
-                    <td>REST API: Form Support Removal</td>
-                    <td>Shift from API automation</td>
-                    <td>Modern tool adoption</td>
-                </tr>
-                <tr>
-                    <td>Planning</td>
-                    <td>REST API: Metadata Validation</td>
-                    <td>Improved automation</td>
-                    <td>Reduced import errors</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Smart View: Google Sheets</td>
-                    <td>Expanded usability</td>
-                    <td>Increased productivity</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Form Load Optimization</td>
-                    <td>Faster access</td>
-                    <td>Efficiency in planning</td>
-                </tr>
-            </table></div>
+            <h2>Coming up</h2>
+            <h3>Secure connections, Forms 2.0 and infolets</h3>
+            <p>Oracle gave notice that connections will need HTTPS, that Forms 1.0 will lose support, and that new infolets will no longer be possible in a later update. The Forms 1.0 and infolet changes took effect in 25.10.</p>
+            <p><strong>What to do:</strong> List any connections that still use http:// and any Forms 1.0 or infolets you depend on, so you can plan the move.</p>
 
-            <h2>Unexpected Detail: Scenario Model Templates</h2>
-            <p>The scenario modeling feature includes pre-built templates for common use cases (e.g., revenue growth, cost reduction), an unadvertised addition that accelerates setup.</p>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2025/epm-jan25/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, January 2025</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
 
-            <h2>Important Actions and Considerations</h2>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-desc">Test Smart View Google Sheets integration in a sandbox environment before enabling in production.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-desc">Review and optimize large forms to maximize load time improvements.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-desc">Update REST API scripts to remove form-related operations and adopt Smart View or EPM Automate by Q2 2025.</div>
-                </div>
-            </div>
-
-            <h2>Conclusion and Recommendations</h2>
-            <p>The 25.01 updates enhance usability, integration, and automation in Oracle EPM Cloud. Businesses should leverage Smart View’s new capabilities, optimize forms, and transition away from deprecated REST API form support. Contact WeRun Consulting for implementation support.</p>
-
-            <h2>Key Citations</h2>
-            <div class="feature-list">
-                <div class="feature-item" style="background: none; border-left: none; padding: 0;">
-                    <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2025/epm-jan25/25jan-epm-wn.html">Oracle Fusion Cloud EPM Jan 2025 What's New</a>
-                </div>
-            </div>
-            
-            <!-- New Disclaimer Section -->
             <div class="disclaimer" style="margin-top: 2.5rem; padding: 1.5rem; background: #f9f9f9; border-radius: 8px; border-left: 4px solid var(--primary);">
                 <h3 style="font-size: 1.4rem; color: #2a2a2a; margin: 0 0 1rem; font-weight: 500;">Disclaimer</h3>
                 <p style="line-height: 1.7; margin: 0; color: #444; font-size: 1rem;">
@@ -333,7 +125,7 @@
 <section class="post-foot">
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
-      <a href="epm-25.02-update.html"><span>Newer</span><strong>EPBCS &amp; Planning 25.02 Updates</strong></a>
+      <a href="epm-25.02-update.html"><span>Newer</span><strong>Oracle EPM Planning 25.02 Update</strong></a>
       <a href="groovy-udaFunctions.html"><span>Older</span><strong>Managing User-defined Attributes (UDA) in Groovy</strong></a>
     </nav>
   </div>

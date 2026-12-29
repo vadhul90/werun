@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oracle EPM Planning 26.08 Update | WeRun Consulting</title>
+    <meta name="description" content="August 2026 Oracle EPM Cloud update (26.08): scrolling dashboards, a queue for integration jobs, and big changes to how Strategic Modeling works.">
+    <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-26.08-update.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="WeRun Consulting">
+    <meta property="og:title" content="Oracle EPM Planning 26.08 Update">
+    <meta property="og:description" content="August 2026 Oracle EPM Cloud update (26.08): scrolling dashboards, a queue for integration jobs, and big changes to how Strategic Modeling works.">
+    <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-26.08-update.html">
+    <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .blog-container { max-width: 1200px; padding: 0 2rem; }
+        .blog-post { padding: 3rem 4rem; }
+        @media (max-width: 768px) {
+            .blog-container { max-width: 100%; padding: 0 1rem; }
+            .blog-post { padding: 2rem; }
+            }
+    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script src="../assets/site.js" defer></script>
+<script src="../assets/analytics.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 26.08 Update", "item": "https://www.werunconsulting.com/blog/epm-26.08-update.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+        <header class="nav">
+      <div class="container">
+        <a href="../" class="nav-brand" aria-label="WeRun Consulting home">
+          <img src="../assets/logo-96.png" alt="" width="42" height="42" style="border-radius:9px;display:block;">
+          <span class="nav-brand-text"><span class="brand-name">WeRun</span><span class="brand-sub">Consulting</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+        <nav class="nav-menu" id="site-menu" aria-label="Main">
+          <a href="../" class="navlink">Home</a>
+          <a href="../services/" class="navlink">Services</a>
+          <a href="../about/" class="navlink">About</a>
+          <a href="../blog/" class="navlink active" aria-current="true">Insights</a>
+          <a href="../contact/" class="navlink">Contact</a>
+          <a href="../contact/" class="btn btn-primary" style="padding:10px 20px;font-size:13.5px;">Start a conversation</a>
+        </nav>
+      </div>
+    </header>
+
+<main id="main">
+
+<section class="post-head">
+  <div class="container">
+    <a href="./" class="back-link">&larr; All insights</a>
+    <div class="eyebrow">Cloud update &middot; August 2026</div>
+    <h1>Oracle EPM Planning 26.08 Update</h1>
+    <p class="muted">Scrolling dashboards, a queue for integration jobs, and big changes to how Strategic Modeling works.</p>
+  </div>
+</section>
+
+    <section class="blog-container">
+        <article class="blog-post">
+            <p>August 2026 matters most to Strategic Modeling users, because check-in no longer calculates scenarios. There are also good improvements to dashboards and data loads.</p>
+
+            <h2>Check these first</h2>
+            <h3>Model check-in no longer calculates</h3>
+            <p>In Strategic Modeling, users must now calculate scenarios before they check a model in. Closing a model with changes prompts them to check in, discard or cancel.</p>
+            <p><strong>What to do:</strong> Tell your modelers before the update. A model can otherwise be checked in with out-of-date results.</p>
+            <h3>Unclosed grids in Groovy</h3>
+            <p>If a Groovy script creates a grid and does not close it, validation shows an error. If you deploy the rule anyway, the job finishes with warnings.</p>
+            <p><strong>What to do:</strong> Review rules that build grids and close each one.</p>
+            <h3>Integration Agent needs Java 17</h3>
+            <p>The new version of the EPM Integration Agent needs Java 17 or later, and supports resource scopes for OAuth 2.0.</p>
+            <p><strong>What to do:</strong> Upgrade Java on the agent server before you upgrade the agent.</p>
+
+            <h2>Strategic Modeling</h2>
+            <h3>User-defined accounts on the web</h3>
+            <p>User-defined accounts could only be used in Smart View. They now work in the browser too.</p>
+            <p><strong>What to do:</strong> No action needed.</p>
+            <h3>Rollups while models are checked out</h3>
+            <p>A scenario rollup can run even when another user has one of its models checked out.</p>
+            <p><strong>What to do:</strong> Agree who checks in after a rollup, because a later check-in can replace the version it created.</p>
+
+            <h2>Dashboards and reports</h2>
+            <h3>Scrollable dashboards and Sankey charts</h3>
+            <p>New dashboards can use a scrollable layout on a 12-column grid. Sankey charts show how values flow between members.</p>
+            <p><strong>What to do:</strong> Existing dashboards cannot be switched to the scrollable layout, so plan to rebuild the ones that need it.</p>
+            <h3>Treat missing as zero in report formulas</h3>
+            <p>A grid property lets formulas treat missing values as zero instead of returning an error.</p>
+            <p><strong>What to do:</strong> Use it to remove workaround formulas.</p>
+
+            <h2>Administration and integration</h2>
+            <h3>Queue for integration jobs</h3>
+            <p>A Max Parallel Jobs setting, from 1 to 30, limits how many integrations run at once. The rest wait in order. The default is 30.</p>
+            <p><strong>What to do:</strong> Lower it if loads slow each other down. The change takes effect after daily maintenance.</p>
+            <h3>Diagnostics after a cube refresh</h3>
+            <p>Application Diagnostics can run automatically at the end of a cube refresh.</p>
+            <p><strong>What to do:</strong> Turn it on in test, so you catch design issues before they reach production.</p>
+
+            <h2>Coming up</h2>
+            <h3>EPM Automate password files</h3>
+            <p>Oracle announced that from 26.12, environments will only accept EPM Automate 26.09 or later and the password files it creates.</p>
+            <p><strong>What to do:</strong> Start listing the servers and scripts that use EPM Automate.</p>
+
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2026/epm-aug26/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, August 2026</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Written in December 2026.</em></p>
+
+            <div class="disclaimer" style="margin-top: 2.5rem; padding: 1.5rem; background: #f9f9f9; border-radius: 8px; border-left: 4px solid var(--primary);">
+                <h3 style="font-size: 1.4rem; color: #2a2a2a; margin: 0 0 1rem; font-weight: 500;">Disclaimer</h3>
+                <p style="line-height: 1.7; margin: 0; color: #444; font-size: 1rem;">
+                    This blog reflects my personal thoughts and experiences, written independently of my employer or Oracle. It focuses on Oracle Cloud EPM, a dynamic product suite subject to frequent updates. As such, details shared here may become obsolete over time as features evolve, shift, or are retired. For the latest information, consult Oracle’s official resources.
+                </p>
+            </div>
+
+            <div class="share-section" style="margin-top: 1.5rem; text-align: center;">
+                <p style="font-size: 1rem; color: #444; margin-bottom: 0.75rem;">Share this post:</p>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.werunconsulting.com/blog/epm-26.08-update.html" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 3H3.6a.6.6 0 00-.6.6v16.8c0 .3.3.6.6.6h16.8c.3 0 .6-.3.6-.6V3.6a.6.6 0 00-.6-.6zM8.3 18.3H5.7V9.7h2.6v8.6zM7 8.6a1.5 1.5 0 110-3.1 1.5 1.5 0 010 3.1zm11.3 9.7h-2.6v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2v4.3H10V9.7h2.5v1.2c.4-.7 1.2-1.4 2.5-1.4 2.7 0 3.2 1.8 3.2 4v4.8z"/></svg> Share on LinkedIn
+                </a>
+            </div>
+
+            <div class="comments-section">
+                <h3>Comments</h3>
+                <script src="https://utteranc.es/client.js"
+                        repo="vadhul90/werun"
+                        issue-term="pathname"
+                        label="comments"
+                        theme="github-dark"
+                        crossorigin="anonymous"
+                        async>
+                </script>
+            </div>
+        </article>
+    </section>
+
+<section class="post-foot">
+  <div class="container">
+    <nav class="post-nav" aria-label="More insights">
+      <a href="epm-26.09-update.html"><span>Newer</span><strong>Oracle EPM Planning 26.09 Update</strong></a>
+      <a href="epm-26.07-update.html"><span>Older</span><strong>Oracle EPM Planning 26.07 Update</strong></a>
+    </nav>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="text-align:center;max-width:760px;margin:0 auto;">
+    <h2 style="font-size:36px;color:var(--text);">Need a hand with Oracle EPM Cloud?</h2>
+    <p class="muted" style="font-size:17px;margin-top:18px;">Talk directly to a senior consultant.</p>
+    <div style="margin-top:32px;">
+      <a href="../contact/?practice=cloud" class="btn btn-primary">Start a conversation</a>
+    </div>
+  </div>
+</section>
+
+    
+
+</main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div style="max-width:320px;">
+            <div class="footer-brand">
+              <img src="../assets/logo-96.png" alt="" width="26" height="26" style="border-radius:6px;display:block;">
+              <span>WeRun Consulting</span>
+            </div>
+            <p class="muted" style="font-size:14px;margin-top:14px;line-height:1.6;">Digital, AI &amp; Cloud Transformation Consulting.<br>Melbourne, Australia.</p>
+          </div>
+          <div class="footer-cols">
+            <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Practices</div>
+              <a href="../services/digital-transformation.html">Digital Transformation</a>
+              <a href="../services/ai-genai-consulting.html">AI &amp; GenAI</a>
+              <a href="../services/mobile-app-development.html">Mobile Apps</a>
+              <a href="../services/cloud-data-enterprise-platforms.html">Cloud, Data &amp; Platforms</a>
+              <a href="../services/digital-marketing-advertising.html">Marketing &amp; Advertising</a>
+              <a href="../services/managed-services-support.html">Managed Services</a>
+            </div>
+            <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Site</div>
+              <a href="../">Home</a>
+              <a href="../services/">Services</a>
+              <a href="../about/">About</a>
+              <a href="../case-studies/">Case studies</a>
+              <a href="../blog/">Insights</a>
+              <a href="../contact/">Contact</a>
+            </div>
+            <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Contact</div>
+              <a href="mailto:info@werunconsulting.com">info@werunconsulting.com</a>
+              <a href="https://www.linkedin.com/company/werunconsulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2023 WeRun Consulting. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="../privacy-policy.html">Privacy Policy</a>
+            <a href="../terms-of-service/">Terms of Service</a>
+            <a href="../eula/">EULA</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+</body>
+</html>

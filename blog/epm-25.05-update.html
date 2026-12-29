@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oracle EPM Planning 25.05 Update | WeRun Consulting</title>
+    <meta name="description" content="May 2025 Oracle EPM Cloud update (25.05): a new role controls who can edit reports, data maps reach other environments, and dashboards get instructions.">
+    <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-25.05-update.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="WeRun Consulting">
+    <meta property="og:title" content="Oracle EPM Planning 25.05 Update">
+    <meta property="og:description" content="May 2025 Oracle EPM Cloud update (25.05): a new role controls who can edit reports, data maps reach other environments, and dashboards get instructions.">
+    <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-25.05-update.html">
+    <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .blog-container { max-width: 1200px; padding: 0 2rem; }
+        .blog-post { padding: 3rem 4rem; }
+        @media (max-width: 768px) {
+            .blog-container { max-width: 100%; padding: 0 1rem; }
+            .blog-post { padding: 2rem; }
+            }
+    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script src="../assets/site.js" defer></script>
+<script src="../assets/analytics.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 25.05 Update", "item": "https://www.werunconsulting.com/blog/epm-25.05-update.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+        <header class="nav">
+      <div class="container">
+        <a href="../" class="nav-brand" aria-label="WeRun Consulting home">
+          <img src="../assets/logo-96.png" alt="" width="42" height="42" style="border-radius:9px;display:block;">
+          <span class="nav-brand-text"><span class="brand-name">WeRun</span><span class="brand-sub">Consulting</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+        <nav class="nav-menu" id="site-menu" aria-label="Main">
+          <a href="../" class="navlink">Home</a>
+          <a href="../services/" class="navlink">Services</a>
+          <a href="../about/" class="navlink">About</a>
+          <a href="../blog/" class="navlink active" aria-current="true">Insights</a>
+          <a href="../contact/" class="navlink">Contact</a>
+          <a href="../contact/" class="btn btn-primary" style="padding:10px 20px;font-size:13.5px;">Start a conversation</a>
+        </nav>
+      </div>
+    </header>
+
+<main id="main">
+
+<section class="post-head">
+  <div class="container">
+    <a href="./" class="back-link">&larr; All insights</a>
+    <div class="eyebrow">Cloud update &middot; May 2025</div>
+    <h1>Oracle EPM Planning 25.05 Update</h1>
+    <p class="muted">A new role controls who can edit reports, data maps reach other environments, and dashboards get instructions.</p>
+  </div>
+</section>
+
+    <section class="blog-container">
+        <article class="blog-post">
+            <p>May 2025 has one change to check straight away: how Power Users get access to edit reports. The rest is a useful set of improvements for administrators and dashboard designers.</p>
+
+            <h2>Check these first</h2>
+            <h3>New Reports - Manage role</h3>
+            <p>Apart from Service Administrators, people now need this role to create, edit and delete reports. Existing Power Users receive it automatically with this update, but anyone made a Power User afterward does not.</p>
+            <p><strong>What to do:</strong> Add the role to your new-user checklist for report writers, and remove it from Power Users who do not need it.</p>
+            <h3>New columns in the Group Assignment Audit Report</h3>
+            <p>The report has two new columns, User/Group Type and Group Type. The Action column has moved, and Administrator is now called Performed By.</p>
+            <p><strong>What to do:</strong> Check any script or spreadsheet that reads this report by column position.</p>
+            <h3>Limits on audit report dates</h3>
+            <p>Access Control reports now reject date ranges outside the retention period. That is up to 90 days for the Invalid Login and Role Assignment Audit reports, and up to 120 days for the Group Assignment Audit and User Login reports.</p>
+            <p><strong>What to do:</strong> Correct any scheduled job that asks for a longer range, and archive reports if you need more history.</p>
+
+            <h2>Data maps and integration</h2>
+            <h3>Data push for more data maps</h3>
+            <p>Data maps with member mappings, and data maps to another environment, can now run as a data push. Before this update they only worked as a Smart Push. The job shows Completed with Warning when it gets close to a governor limit.</p>
+            <p><strong>What to do:</strong> Look for Smart Push workarounds you no longer need. In new data maps, check the Smart List/Pivot Dimension option, because it now defaults to Period.</p>
+            <h3>Copy a pipeline</h3>
+            <p>A pipeline can be copied under a new name, in the same environment or to another one.</p>
+            <p><strong>What to do:</strong> A quick way to move a tested pipeline from test to production.</p>
+
+            <h2>Dashboards, reports and navigation</h2>
+            <h3>Instructions on dashboards</h3>
+            <p>Designers can add up to 2,000 characters of formatted instructions, with links, to a Dashboard 2.0 dashboard. Users open them from the toolbar.</p>
+            <p><strong>What to do:</strong> Add a short note to your main dashboards on what to review and who to ask.</p>
+            <h3>Open reports and books in Excel</h3>
+            <p>An icon in the library opens a report or book directly in Excel, so it no longer has to run twice.</p>
+            <p><strong>What to do:</strong> Oracle recommends that users turn on Preview POV in their user preferences, so they can set the POV first.</p>
+            <h3>Preview a navigation flow as a user</h3>
+            <p>User Access View shows designers what a user in an assigned group will see. It is not available for the Default flow, or for flows with no group.</p>
+            <p><strong>What to do:</strong> Use it to test access before you release a navigation flow.</p>
+
+            <h2>Predictions and tasks</h2>
+            <h3>Insights and predictions on dynamic members</h3>
+            <p>IPM Insights and predictions now work with Dynamic Calc members. Predictions need the HSP_DYN_PREDICT attribute on the members that hold predicted values, such as a scenario or version.</p>
+            <p><strong>What to do:</strong> Try a prediction at a total level where the detail below is sparse. The predicted values cannot be stored or exported.</p>
+            <h3>Escalation for alerts</h3>
+            <p>A Task Manager alert that stays open for a set number of days can be raised in priority and sent to more people.</p>
+            <p><strong>What to do:</strong> Set an escalation path for the alerts that can hold up a forecast.</p>
+
+            <h2>Guidance</h2>
+            <h3>Design Best Practices guide</h3>
+            <p>Oracle published a new guide to designing Cloud EPM applications, with examples and a checklist.</p>
+            <p><strong>What to do:</strong> Worth reading before a new build or a redesign.</p>
+
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2025/epm-may25/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, May 2025</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Written in December 2026.</em></p>
+
+            <div class="disclaimer" style="margin-top: 2.5rem; padding: 1.5rem; background: #f9f9f9; border-radius: 8px; border-left: 4px solid var(--primary);">
+                <h3 style="font-size: 1.4rem; color: #2a2a2a; margin: 0 0 1rem; font-weight: 500;">Disclaimer</h3>
+                <p style="line-height: 1.7; margin: 0; color: #444; font-size: 1rem;">
+                    This blog reflects my personal thoughts and experiences, written independently of my employer or Oracle. It focuses on Oracle Cloud EPM, a dynamic product suite subject to frequent updates. As such, details shared here may become obsolete over time as features evolve, shift, or are retired. For the latest information, consult Oracle’s official resources.
+                </p>
+            </div>
+
+            <div class="share-section" style="margin-top: 1.5rem; text-align: center;">
+                <p style="font-size: 1rem; color: #444; margin-bottom: 0.75rem;">Share this post:</p>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.werunconsulting.com/blog/epm-25.05-update.html" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 3H3.6a.6.6 0 00-.6.6v16.8c0 .3.3.6.6.6h16.8c.3 0 .6-.3.6-.6V3.6a.6.6 0 00-.6-.6zM8.3 18.3H5.7V9.7h2.6v8.6zM7 8.6a1.5 1.5 0 110-3.1 1.5 1.5 0 010 3.1zm11.3 9.7h-2.6v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2v4.3H10V9.7h2.5v1.2c.4-.7 1.2-1.4 2.5-1.4 2.7 0 3.2 1.8 3.2 4v4.8z"/></svg> Share on LinkedIn
+                </a>
+            </div>
+
+            <div class="comments-section">
+                <h3>Comments</h3>
+                <script src="https://utteranc.es/client.js"
+                        repo="vadhul90/werun"
+                        issue-term="pathname"
+                        label="comments"
+                        theme="github-dark"
+                        crossorigin="anonymous"
+                        async>
+                </script>
+            </div>
+        </article>
+    </section>
+
+<section class="post-foot">
+  <div class="container">
+    <nav class="post-nav" aria-label="More insights">
+      <a href="epm-25.06-update.html"><span>Newer</span><strong>Oracle EPM Planning 25.06 Update</strong></a>
+      <a href="epm-25.04-update.html"><span>Older</span><strong>Oracle EPM Planning 25.04 Update</strong></a>
+    </nav>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="text-align:center;max-width:760px;margin:0 auto;">
+    <h2 style="font-size:36px;color:var(--text);">Need a hand with Oracle EPM Cloud?</h2>
+    <p class="muted" style="font-size:17px;margin-top:18px;">Talk directly to a senior consultant.</p>
+    <div style="margin-top:32px;">
+      <a href="../contact/?practice=cloud" class="btn btn-primary">Start a conversation</a>
+    </div>
+  </div>
+</section>
+
+    
+
+</main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div style="max-width:320px;">
+            <div class="footer-brand">
+              <img src="../assets/logo-96.png" alt="" width="26" height="26" style="border-radius:6px;display:block;">
+              <span>WeRun Consulting</span>
+            </div>
+            <p class="muted" style="font-size:14px;margin-top:14px;line-height:1.6;">Digital, AI &amp; Cloud Transformation Consulting.<br>Melbourne, Australia.</p>
+          </div>
+          <div class="footer-cols">
+            <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Practices</div>
+              <a href="../services/digital-transformation.html">Digital Transformation</a>
+              <a href="../services/ai-genai-consulting.html">AI &amp; GenAI</a>
+              <a href="../services/mobile-app-development.html">Mobile Apps</a>
+              <a href="../services/cloud-data-enterprise-platforms.html">Cloud, Data &amp; Platforms</a>
+              <a href="../services/digital-marketing-advertising.html">Marketing &amp; Advertising</a>
+              <a href="../services/managed-services-support.html">Managed Services</a>
+            </div>
+            <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Site</div>
+              <a href="../">Home</a>
+              <a href="../services/">Services</a>
+              <a href="../about/">About</a>
+              <a href="../case-studies/">Case studies</a>
+              <a href="../blog/">Insights</a>
+              <a href="../contact/">Contact</a>
+            </div>
+            <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Contact</div>
+              <a href="mailto:info@werunconsulting.com">info@werunconsulting.com</a>
+              <a href="https://www.linkedin.com/company/werunconsulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2023 WeRun Consulting. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="../privacy-policy.html">Privacy Policy</a>
+            <a href="../terms-of-service/">Terms of Service</a>
+            <a href="../eula/">EULA</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+</body>
+</html>

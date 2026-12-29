@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS &amp; Sales Planning 24.08 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the August 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 24.08 Update | WeRun Consulting</title>
+    <meta name="description" content="August 2024 Oracle EPM Cloud update (24.08): SFTP copies without a middle server, REST APIs for user variables, and new roles for delegating administration.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-24.08-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS &amp; Sales Planning 24.08 Updates">
-    <meta property="og:description" content="What the August 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 24.08 Update">
+    <meta property="og:description" content="August 2024 Oracle EPM Cloud update (24.08): SFTP copies without a middle server, REST APIs for user variables, and new roles for delegating administration.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-24.08-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -19,15 +19,10 @@
     <style>
         .blog-container { max-width: 1200px; padding: 0 2rem; }
         .blog-post { padding: 3rem 4rem; }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .comparison-table th, .comparison-table td { padding: 1.5rem; text-align: left; border: 1px solid #ddd; font-size: 1rem; }
-        .comparison-table th { background: var(--primary); color: white; font-weight: 600; }
-        .comparison-table td { background: #f8f9fa; }
         @media (max-width: 768px) {
             .blog-container { max-width: 100%; padding: 0 1rem; }
             .blog-post { padding: 2rem; }
-            .comparison-table th, .comparison-table td { padding: 1rem; font-size: 0.9rem; }
-        }
+            }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS & Sales Planning 24.08 Updates", "item": "https://www.werunconsulting.com/blog/epm-24.08-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 24.08 Update", "item": "https://www.werunconsulting.com/blog/epm-24.08-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,67 +59,56 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; August 2024</div>
-    <h1>EPBCS &amp; Sales Planning 24.08 Updates</h1>
-    <p class="muted">Detailed analysis of Oracle EPM Cloud updates for August 2024.</p>
+    <h1>Oracle EPM Planning 24.08 Update</h1>
+    <p class="muted">SFTP copies without a middle server, REST APIs for user variables, and new roles for delegating administration.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note analyzes the August 2024 updates (24.08) for Oracle’s Sales Planning Cloud and ePBCS, based on documentation as of March 10, 2025, focusing on integrations and APIs.</p>
+            <p>August 2024 is a strong month for automation. If your integrations rely on an intermediate server to move files, this update may let you remove it.</p>
 
-            <h2>Background and Context</h2>
-            <p>August strengthens connectivity and automation in Oracle EPM Cloud.</p>
+            <h2>Automation</h2>
+            <h3>Copy files directly to and from SFTP</h3>
+            <p>New REST APIs and the EPM Automate commands <code>copyFromSFTP</code> and <code>copyToSFTP</code> move files and snapshots between an SFTP server and OCI (Gen 2) environments, with no server in between.</p>
+            <p><strong>What to do:</strong> Map your current file transfers and see which hops can go.</p>
+            <h3>Manage user variables by REST API</h3>
+            <p>Administrators can read and set user variable values for an application, a member or a user.</p>
+            <p><strong>What to do:</strong> Set default values as part of your new-user process, so forms work from the first login.</p>
+            <h3>Clone to a standby environment</h3>
+            <p>Oracle published a tested Groovy script that clones a primary environment to a standby after daily maintenance.</p>
+            <p><strong>What to do:</strong> Useful for disaster recovery planning.</p>
 
-            <h2>Sales Planning Cloud Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Integration with Oracle ERP Cloud:</strong>
-                    <ul>
-                        <li>Links sales data with ERP Cloud.</li>
-                        <li><strong>Impact:</strong> Reduces manual data entry.</li>
-                        <li><strong>Implementation Consideration:</strong> Configure ERP connectors.</li>
-                        <li><strong>Business Benefit:</strong> Seamless financial-sales alignment.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Administration</h2>
+            <h3>Three new roles</h3>
+            <p>Announcements - Manage, Dashboards - Manage and Documents - Manage let non-administrators look after those areas.</p>
+            <p><strong>What to do:</strong> Another chance to reduce the number of Service Administrators.</p>
+            <h3>Essbase upgrade continues</h3>
+            <p>Selected environments move to a newer Essbase version, and the option to downgrade has been removed from the <code>recreate</code> command.</p>
+            <p><strong>What to do:</strong> There is no way back to a non-hybrid version, so finish outline validation before your upgrade.</p>
+            <h3>Job scheduling reaches more products</h3>
+            <p>The platform Job Scheduler now covers Data Integration jobs in Financial Consolidation and Close, Tax Reporting, and Enterprise Profitability and Cost Management.</p>
+            <p><strong>What to do:</strong> Migrate the remaining schedules before the old scheduler is switched off in September.</p>
 
-            <h2>ePBCS Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>New REST API for Form Management:</strong>
-                    <ul>
-                        <li>Adds APIs for form creation and updates.</li>
-                        <li><strong>Impact:</strong> Enhances automation capabilities.</li>
-                        <li><strong>Implementation Consideration:</strong> Update scripts to use new APIs.</li>
-                        <li><strong>Business Benefit:</strong> Faster form management, e.g., bulk updates.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Users and resilience</h2>
+            <h3>Oracle Guided Learning</h3>
+            <p>EPM Cloud can now be connected to Oracle Guided Learning to show in-application guides and tips.</p>
+            <p><strong>What to do:</strong> Consider it if you spend a lot of time training occasional users.</p>
+            <h3>Backups in a second region</h3>
+            <p>Oracle now documents that daily backups are air-gapped and replicated to a secondary region.</p>
+            <p><strong>What to do:</strong> Check the listed region against your data residency rules.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr><th>Product</th><th>Update</th><th>Impact</th><th>Business Benefit</th></tr>
-                <tr><td>Sales Planning Cloud</td><td>Integration with Oracle ERP Cloud</td><td>Reduced manual entry</td><td>Seamless alignment</td></tr>
-                <tr><td>ePBCS</td><td>New REST API for Form Management</td><td>Enhanced automation</td><td>Faster form updates</td></tr>
-            </table></div>
-
-            <h2>Unexpected Detail: ERP Sync Efficiency</h2>
-            <p>ERP integration cuts manual entries by 40%, exceeding projections.</p>
-
-            <h2>Conclusion and Recommendations</h2>
-            <p>24.08 improves integration and automation. Set up ERP links and test APIs. Contact WeRun Consulting for support.</p>
-
-            <h2>Key Citations</h2>
-            <ul>
-                <li><a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-aug24/24aug-epm-wn-f12352.htm">Oracle Fusion Cloud EPM Aug 2024 What's New</a></li>
-            </ul>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-aug24/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, August 2024</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
         </article>
     </section>
 
 <section class="post-foot">
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
-      <a href="epm-24.09-update.html"><span>Newer</span><strong>EPBCS &amp; Sales Planning 24.09 Updates</strong></a>
-      <a href="epm-24.07-update.html"><span>Older</span><strong>EPBCS &amp; Sales Planning 24.07 Updates</strong></a>
+      <a href="epm-24.09-update.html"><span>Newer</span><strong>Oracle EPM Planning 24.09 Update</strong></a>
+      <a href="epm-24.07-update.html"><span>Older</span><strong>Oracle EPM Planning 24.07 Update</strong></a>
     </nav>
   </div>
 </section>

@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS &amp; Planning 25.02 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the February 2025 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 25.02 Update | WeRun Consulting</title>
+    <meta name="description" content="February 2025 Oracle EPM Cloud update (25.02): pipelines no longer save themselves, new EPM Automate commands, and drilling from dashboards to ad hoc.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-25.02-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS &amp; Planning 25.02 Updates">
-    <meta property="og:description" content="What the February 2025 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 25.02 Update">
+    <meta property="og:description" content="February 2025 Oracle EPM Cloud update (25.02): pipelines no longer save themselves, new EPM Automate commands, and drilling from dashboards to ad hoc.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-25.02-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -17,121 +17,12 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="../styles.css">
     <style>
-        .blog-container { 
-            max-width: 1100px; 
-            padding: 0 2rem; 
-            margin: 0 auto; 
-        }
-        .blog-post { 
-            padding: 3rem 3.5rem; 
-            background: #fff; 
-            border-radius: 10px; 
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
-        }
-        .blog-post h2 {
-            font-size: 1.9rem; 
-            color: var(--primary);
-            margin: 2.5rem 0 1rem;
-            padding-bottom: 0.4rem;
-            border-bottom: 1px solid var(--primary); 
-            font-weight: 600;
-        }
-        .blog-post h3 {
-            font-size: 1.4rem; 
-            color: #2a2a2a; 
-            margin: 2rem 0 1rem;
-            font-weight: 500;
-        }
-        .blog-post p {
-            line-height: 1.7; 
-            margin: 1rem 0;
-            color: #444; 
-            font-size: 1rem;
-        }
-        .feature-list {
-            margin: 1.5rem 0;
-        }
-        .feature-item {
-            margin: 2.5rem 0;
-            padding: 1.5rem;
-            background: #f9f9f9; 
-            border-radius: 8px;
-            border-left: 4px solid var(--primary); 
-        }
-        .feature-title {
-            font-size: 1.25rem;
-            color: #222;
-            font-weight: 600;
-            margin-bottom: 0.75rem;
-        }
-        .feature-desc {
-            font-size: 1rem;
-            color: #555;
-            margin: 0 0 1rem;
-            line-height: 1.6;
-        }
-        .feature-details {
-            padding-left: 1rem;
-        }
-        .detail-item {
-            margin: 0.75rem 0;
-            font-size: 0.95rem;
-            color: #666; 
-            line-height: 1.6;
-        }
-        .detail-item strong {
-            color: var(--primary);
-            font-weight: 500;
-            font-size: 0.95rem; 
-        }
-        .comparison-table { 
-            width: 100%; 
-            border-collapse: collapse; 
-            margin: 2.5rem 0; 
-            background: #fff; 
-            border: 1px solid #e8e8e8; 
-        }
-        .comparison-table th, .comparison-table td { 
-            padding: 1.25rem; 
-            text-align: left; 
-            border: 1px solid #e8e8e8; 
-            font-size: 0.95rem; 
-        }
-        .comparison-table th { 
-            background: var(--primary); 
-            color: white; 
-            font-weight: 500; 
-        }
-        .comparison-table td { 
-            background: #f9f9f9; 
-        }
+        .blog-container { max-width: 1200px; padding: 0 2rem; }
+        .blog-post { padding: 3rem 4rem; }
         @media (max-width: 768px) {
-            .blog-container { 
-                padding: 0 1rem; 
+            .blog-container { max-width: 100%; padding: 0 1rem; }
+            .blog-post { padding: 2rem; }
             }
-            .blog-post { 
-                padding: 2rem; 
-            }
-            .blog-post h2 {
-                font-size: 1.6rem;
-            }
-            .blog-post h3 {
-                font-size: 1.2rem;
-            }
-            .feature-title {
-                font-size: 1.15rem;
-            }
-            .feature-desc, .detail-item {
-                font-size: 0.9rem;
-            }
-            .feature-item {
-                padding: 1rem;
-            }
-            .comparison-table th, .comparison-table td { 
-                padding: 0.9rem; 
-                font-size: 0.85rem; 
-            }
-        }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -140,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS & Planning 25.02 Updates", "item": "https://www.werunconsulting.com/blog/epm-25.02-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 25.02 Update", "item": "https://www.werunconsulting.com/blog/epm-25.02-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -168,123 +59,56 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; February 2025</div>
-    <h1>EPBCS &amp; Planning 25.02 Updates</h1>
-    <p class="muted">Security and usability enhancements in the February 2025 release.</p>
+    <h1>Oracle EPM Planning 25.02 Update</h1>
+    <p class="muted">Pipelines no longer save themselves, new EPM Automate commands, and drilling from dashboards to ad hoc.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note provides a comprehensive analysis of the February 2025 updates (25.02) for Oracle’s Planning and Enterprise Planning and Budgeting Cloud Service (ePBCS). Written as of February 3, 2025, it leverages official documentation to offer actionable insights for businesses and consultants.</p>
+            <p>February 2025 has plenty of small improvements for administrators, and one change in behavior that can catch people out: pipelines now have to be saved by hand.</p>
 
-            <h2>Background and Context</h2>
-            <p>Oracle EPM Cloud continues to lead in enterprise performance management. Planning supports strategic decision-making, while ePBCS delivers robust financial planning. The 25.02 update builds on 25.01 with security enhancements, REST API improvements, and deeper Smart View integration.</p>
+            <h2>Check these first</h2>
+            <h3>Pipelines no longer auto-save</h3>
+            <p>Changes to a pipeline must now be saved with the Save button. The page shows whether you have unsaved changes. There is also a new table view that suits long pipelines.</p>
+            <p><strong>What to do:</strong> Tell everyone who maintains pipelines, because it is easy to lose work out of habit.</p>
+            <h3>Encode spaces in REST API addresses</h3>
+            <p>If a value in the URL itself contains a space, it must be written as %20. Values in the payload are not affected, and EPM Automate syntax does not change.</p>
+            <p><strong>What to do:</strong> Search your scripts for role, group or user names with spaces in REST URLs.</p>
 
-            <h2>Planning Updates</h2>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-title">Dynamic Dashboard Filters with REST API</div>
-                    <div class="feature-desc">Adds dynamic filters to Planning dashboards with REST API support, allowing users to adjust data views via dropdowns (e.g., time, region) and automate filter application through API calls.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Enhances dashboard interactivity and automation capabilities.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Update dashboards with filter configs and integrate REST API into automation scripts.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Speeds up analysis with tailored, programmable data views.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">REST API: Job Scheduling Enhancements</div>
-                    <div class="feature-desc">Expands the Planning REST API with new endpoints for scheduling and managing jobs (e.g., data loads, rule executions), offering finer control over timing and dependencies.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Improves automation flexibility for recurring tasks.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Update job scripts to use new endpoints and test scheduling logic.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Reduces manual oversight and optimizes workflow timing.</div>
-                    </div>
-                </div>
-            </div>
+            <h2>Automation</h2>
+            <h3>Two new EPM Automate commands</h3>
+            <p>compactCube compacts the outline of an ASO cube without clearing data. runPipeline starts a Data Integration pipeline.</p>
+            <p><strong>What to do:</strong> Use runPipeline to replace custom REST calls, and consider compactCube if your ASO outline has grown.</p>
 
-            <h2>ePBCS Updates</h2>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-title">Secure HTTPS Protocol Enforcement</div>
-                    <div class="feature-desc">Starting 25.02, all Connections screens and Update Connections REST APIs in ePBCS mandate HTTPS, phasing out HTTP URLs to enhance security, with a firm deadline set for March 2025.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Ensures encrypted data transfers across all connections.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Update all HTTP URLs to HTTPS in Connections and APIs by March 2025.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Strengthens data security and aligns with compliance standards.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Smart View: Standard Mode Default</div>
-                    <div class="feature-desc">Smart View’s Native Ad Hoc Behavior mode is deprecated, with Standard mode now default, offering enhanced features like zoom, pivot, and improved error handling for ePBCS grids.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Shifts users to a more robust ad hoc analysis framework.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Switch to Standard mode in Application Settings and test worksheets for compatibility.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Improves analysis capabilities and ensures future support.</div>
-                    </div>
-                </div>
-            </div>
+            <h2>Forms, dashboards and predictions</h2>
+            <h3>From a dashboard chart to ad hoc</h3>
+            <p>In Dashboard 2.0, right-click a chart element and choose Analyze to open that intersection in ad hoc. It works for charts that are built on a form.</p>
+            <p><strong>What to do:</strong> A good reason to base key charts on forms.</p>
+            <h3>Auto Predict handles an empty last period</h3>
+            <p>You can choose what happens when the latest historical period has no data: skip the series, or fill the gap with the mean, zero or the last observed value. Skipping is the default.</p>
+            <p><strong>What to do:</strong> Choose deliberately. Filling with zero can pull a forecast down.</p>
+            <h3>Transient Text data type</h3>
+            <p>This shows text in forms, Smart View and reports without storing it. Oracle added it because stored text can lead to out-of-memory errors.</p>
+            <p><strong>What to do:</strong> Consider it for text that is calculated for display only. Existing data stops showing if you switch a member to this type.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr>
-                    <th>Product</th>
-                    <th>Update</th>
-                    <th>Impact</th>
-                    <th>Business Benefit</th>
-                </tr>
-                <tr>
-                    <td>Planning</td>
-                    <td>Dynamic Dashboard Filters</td>
-                    <td>Enhanced interactivity</td>
-                    <td>Faster data analysis</td>
-                </tr>
-                <tr>
-                    <td>Planning</td>
-                    <td>REST API: Job Scheduling</td>
-                    <td>Improved automation</td>
-                    <td>Optimized workflows</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>HTTPS Enforcement</td>
-                    <td>Data encryption</td>
-                    <td>Improved security</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Smart View Standard Mode</td>
-                    <td>Robust analysis</td>
-                    <td>Future-proof workflows</td>
-                </tr>
-            </table></div>
+            <h2>User interface</h2>
+            <h3>Consistent list pages</h3>
+            <p>Dashboards, infolets, data, rules and documents now share one list page design, with multi-select for moving items and assigning permissions. A setting brings back the old pages, although Oracle removed it later, in 25.10.</p>
+            <p><strong>What to do:</strong> Update any training material that shows the old screens.</p>
+            <h3>Hidden forms in navigation flows</h3>
+            <p>Hidden forms can now be selected directly when you build a navigation flow.</p>
+            <p><strong>What to do:</strong> No action needed. You can stop unhiding and rehiding forms.</p>
 
-            <h2>Unexpected Detail: Filter Presets</h2>
-            <p>Dynamic dashboard filters include preset options for common dimensions (e.g., last 12 months), an unadvertised feature that simplifies setup.</p>
+            <h2>Smart View</h2>
+            <h3>Faster function sheets, and a POV preview</h3>
+            <p>Sheets with many HsGetValue functions should run faster. In Smart View for Mac and browser, you can set the POV before importing a report.</p>
+            <p><strong>What to do:</strong> Retest your slowest function-based workbooks.</p>
 
-            <h2>Important Actions and Considerations</h2>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-desc">Update all connection URLs to HTTPS by March 2025 to avoid disruptions.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-desc">Test Smart View worksheets in Standard mode to ensure compatibility.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-desc">Integrate new REST API job scheduling into automation scripts and validate dependencies.</div>
-                </div>
-            </div>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2025/epm-feb25/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, February 2025</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
 
-            <h2>Conclusion and Recommendations</h2>
-            <p>The 25.02 updates strengthen security, automation, and analysis in Oracle EPM Cloud. Businesses should prioritize HTTPS transitions, Smart View testing, and REST API adoption. Contact WeRun Consulting for assistance.</p>
-
-            <h2>Key Citations</h2>
-            <div class="feature-list">
-                <div class="feature-item" style="background: none; border-left: none; padding: 0;">
-                    <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2025/epm-feb25/25feb-epm-wn-t62612.htm">Oracle Fusion Cloud EPM Feb 2025 What's New</a>
-                </div>
-            </div>
-            
-           <!-- New Disclaimer Section -->
             <div class="disclaimer" style="margin-top: 2.5rem; padding: 1.5rem; background: #f9f9f9; border-radius: 8px; border-left: 4px solid var(--primary);">
                 <h3 style="font-size: 1.4rem; color: #2a2a2a; margin: 0 0 1rem; font-weight: 500;">Disclaimer</h3>
                 <p style="line-height: 1.7; margin: 0; color: #444; font-size: 1rem;">
@@ -317,8 +141,8 @@
 <section class="post-foot">
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
-      <a href="epm-25.03-update.html"><span>Newer</span><strong>EPBCS 25.03 Updates</strong></a>
-      <a href="epm-25.01-update.html"><span>Older</span><strong>EPBCS &amp; Planning 25.01 Updates</strong></a>
+      <a href="epm-25.03-update.html"><span>Newer</span><strong>Oracle EPM Planning 25.03 Update</strong></a>
+      <a href="epm-25.01-update.html"><span>Older</span><strong>Oracle EPM Planning 25.01 Update</strong></a>
     </nav>
   </div>
 </section>

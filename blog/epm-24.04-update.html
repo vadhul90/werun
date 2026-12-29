@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS &amp; Sales Planning 24.04 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the April 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 24.04 Update | WeRun Consulting</title>
+    <meta name="description" content="April 2024 Oracle EPM Cloud update (24.04): the new Redwood themes arrive, along with Predictive Cash Forecasting and a better Simplified dimension editor.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-24.04-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS &amp; Sales Planning 24.04 Updates">
-    <meta property="og:description" content="What the April 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 24.04 Update">
+    <meta property="og:description" content="April 2024 Oracle EPM Cloud update (24.04): the new Redwood themes arrive, along with Predictive Cash Forecasting and a better Simplified dimension editor.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-24.04-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -19,15 +19,10 @@
     <style>
         .blog-container { max-width: 1200px; padding: 0 2rem; }
         .blog-post { padding: 3rem 4rem; }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .comparison-table th, .comparison-table td { padding: 1.5rem; text-align: left; border: 1px solid #ddd; font-size: 1rem; }
-        .comparison-table th { background: var(--primary); color: white; font-weight: 600; }
-        .comparison-table td { background: #f8f9fa; }
         @media (max-width: 768px) {
             .blog-container { max-width: 100%; padding: 0 1rem; }
             .blog-post { padding: 2rem; }
-            .comparison-table th, .comparison-table td { padding: 1rem; font-size: 0.9rem; }
-        }
+            }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS & Sales Planning 24.04 Updates", "item": "https://www.werunconsulting.com/blog/epm-24.04-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 24.04 Update", "item": "https://www.werunconsulting.com/blog/epm-24.04-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,67 +59,59 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; April 2024</div>
-    <h1>EPBCS &amp; Sales Planning 24.04 Updates</h1>
-    <p class="muted">Detailed analysis of Oracle EPM Cloud updates for April 2024.</p>
+    <h1>Oracle EPM Planning 24.04 Update</h1>
+    <p class="muted">The new Redwood themes arrive, along with Predictive Cash Forecasting and a better Simplified dimension editor.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note examines the April 2024 updates (24.04) for Oracle’s Sales Planning Cloud and ePBCS, based on documentation as of March 10, 2025, highlighting KPI customization and UI enhancements.</p>
+            <p>April 2024 is a larger update. Redwood becomes the default for new applications, treasury teams get a dedicated application type, and administrators get a much better dimension editor.</p>
 
-            <h2>Background and Context</h2>
-            <p>April continues 2024’s focus on user experience, adding personalization options to both platforms.</p>
+            <h2>User experience</h2>
+            <h3>Redwood is the default for new applications</h3>
+            <p>New and re-created applications now use Redwood, with a default Oracle theme and Custom Light and Custom Dark options. Environments already on Redwood were moved to the Oracle or Custom Dark theme based on their current background.</p>
+            <p><strong>What to do:</strong> Review logos and training screenshots after the update.</p>
+            <h3>Forms 2.0 and Dashboard 2.0</h3>
+            <p>Forms 2.0 can now export data to Excel. Editing a form from a dashboard opens its Layout tab, and a dashboard can be saved as a new one while you edit it. Oracle also says it fixed many customer-reported issues in both.</p>
+            <p><strong>What to do:</strong> If a gap stopped you moving to Forms 2.0 earlier, test it again.</p>
+            <h3>Smart View 24.100</h3>
+            <p>A new version of Smart View for Office adds a quick action menu and lets users open flex forms from search results.</p>
+            <p><strong>What to do:</strong> Plan the desktop rollout with your IT team.</p>
 
-            <h2>Sales Planning Cloud Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Customizable Sales KPI Widgets:</strong>
-                    <ul>
-                        <li>New widgets for tracking custom sales KPIs.</li>
-                        <li><strong>Impact:</strong> Enhances dashboard personalization.</li>
-                        <li><strong>Implementation Consideration:</strong> Define KPIs relevant to your business.</li>
-                        <li><strong>Business Benefit:</strong> Tailored insights, e.g., tracking deal closure rates.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Planning</h2>
+            <h3>Predictive Cash Forecasting</h3>
+            <p>A new Planning application type for short-term and mid-term cash forecasting, with daily, weekly or monthly rolling forecasts by legal entity, built on the direct cash flow method.</p>
+            <p><strong>What to do:</strong> Worth a look if treasury still forecasts cash in spreadsheets.</p>
+            <h3>Strategic Modeling data maps</h3>
+            <p>Data maps can now be set to run after another data map completes, not only when a model is checked in.</p>
+            <p><strong>What to do:</strong> Review any manual check-in steps that exist only to trigger a data map.</p>
 
-            <h2>ePBCS Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Redwood Theme Logo Upload:</strong>
-                    <ul>
-                        <li>Allows custom logo uploads in Redwood UI.</li>
-                        <li><strong>Impact:</strong> Strengthens branding within ePBCS.</li>
-                        <li><strong>Implementation Consideration:</strong> Upload high-res logos.</li>
-                        <li><strong>Business Benefit:</strong> Unified corporate identity in planning tools.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Administration</h2>
+            <h3>Simplified dimension editor</h3>
+            <p>The grid has been rebuilt with saved column choices, drag-and-drop columns, filtered search and right-click menus. New members are added next to the selected member. The Undo command has been removed.</p>
+            <p><strong>What to do:</strong> Warn administrators that Undo is gone. Refresh now does that job.</p>
+            <h3>Pipelines for non-administrators</h3>
+            <p>Non-administrators can run Pipeline jobs using a proxy administrator credential, and can be given read-only access to Pipelines.</p>
+            <p><strong>What to do:</strong> A sensible way to let finance run its own loads without a full administrator role.</p>
+            <h3>Essbase block analysis</h3>
+            <p>A new EPM Automate command, <code>essbaseBlockAnalysisReport</code>, shows blocks that hold only zeros and values that repeat heavily in BSO cubes.</p>
+            <p><strong>What to do:</strong> Run it on slow cubes before you start tuning.</p>
+            <h3>Random maintenance start minute</h3>
+            <p>Oracle assigned each environment a random start minute for daily maintenance.</p>
+            <p><strong>What to do:</strong> Check your new time and adjust any script that assumed the top of the hour.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr><th>Product</th><th>Update</th><th>Impact</th><th>Business Benefit</th></tr>
-                <tr><td>Sales Planning Cloud</td><td>Customizable Sales KPI Widgets</td><td>Enhanced dashboard personalization</td><td>Tailored sales insights</td></tr>
-                <tr><td>ePBCS</td><td>Redwood Theme Logo Upload</td><td>Strengthened branding</td><td>Unified corporate identity</td></tr>
-            </table></div>
-
-            <h2>Unexpected Detail: Third-Party Data in Widgets</h2>
-            <p>KPI widgets unexpectedly support external feeds, broadening data scope.</p>
-
-            <h2>Conclusion and Recommendations</h2>
-            <p>24.04 boosts personalization. Configure widgets and upload logos for maximum impact. Contact WeRun Consulting for help.</p>
-
-            <h2>Key Citations</h2>
-            <ul>
-                <li><a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-apr24/24apr-epm-wn-f12348.htm">Oracle Fusion Cloud EPM Apr 2024 What's New</a></li>
-            </ul>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-apr24/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, April 2024</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
         </article>
     </section>
 
 <section class="post-foot">
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
-      <a href="epm-24.05-update.html"><span>Newer</span><strong>EPBCS &amp; Sales Planning 24.05 Updates</strong></a>
-      <a href="epm-24.03-update.html"><span>Older</span><strong>EPBCS &amp; Sales Planning 24.03 Updates</strong></a>
+      <a href="epm-24.05-update.html"><span>Newer</span><strong>Oracle EPM Planning 24.05 Update</strong></a>
+      <a href="epm-24.03-update.html"><span>Older</span><strong>Oracle EPM Planning 24.03 Update</strong></a>
     </nav>
   </div>
 </section>

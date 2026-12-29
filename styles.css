@@ -615,6 +615,9 @@ main > .blog-container{max-width:1016px !important;padding:0 48px !important;}
   *,*::before,*::after{transition-duration:.01ms !important;}
 }
 
+main .blog-post > h3{font-size:22px;margin:32px 0 8px;}
+main .blog-post > h2 + h3{margin-top:18px;}
+
 @media (max-width:760px){
   .section{padding:72px 0;}
   [style*="gap:90px"]{gap:28px !important;}

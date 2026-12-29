@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPM April 2025 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the April 2025 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 25.04 Update | WeRun Consulting</title>
+    <meta name="description" content="April 2025 Oracle EPM Cloud update (25.04): TLS 1.3, stricter connections and file uploads, better data exports, and AI summaries of insights.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-25.04-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPM April 2025 Updates">
-    <meta property="og:description" content="What the April 2025 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 25.04 Update">
+    <meta property="og:description" content="April 2025 Oracle EPM Cloud update (25.04): TLS 1.3, stricter connections and file uploads, better data exports, and AI summaries of insights.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-25.04-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -17,121 +17,12 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="../styles.css">
     <style>
-        .blog-container { 
-            max-width: 1100px; 
-            padding: 0 2rem; 
-            margin: 0 auto; 
-        }
-        .blog-post { 
-            padding: 3rem 3.5rem; 
-            background: #fff; 
-            border-radius: 10px; 
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
-        }
-        .blog-post h2 {
-            font-size: 1.9rem; 
-            color: var(--primary);
-            margin: 2.5rem 0 1rem;
-            padding-bottom: 0.4rem;
-            border-bottom: 1px solid var(--primary); 
-            font-weight: 600;
-        }
-        .blog-post h3 {
-            font-size: 1.4rem; 
-            color: #2a2a2a; 
-            margin: 2rem 0 1rem;
-            font-weight: 500;
-        }
-        .blog-post p {
-            line-height: 1.7; 
-            margin: 1rem 0;
-            color: #444; 
-            font-size: 1rem;
-        }
-        .feature-list {
-            margin: 1.5rem 0;
-        }
-        .feature-item {
-            margin: 2.5rem 0;
-            padding: 1.5rem;
-            background: #f9f9f9; 
-            border-radius: 8px;
-            border-left: 4px solid var(--primary); 
-        }
-        .feature-title {
-            font-size: 1.25rem;
-            color: #222;
-            font-weight: 600;
-            margin-bottom: 0.75rem;
-        }
-        .feature-desc {
-            font-size: 1rem;
-            color: #555;
-            margin: 0 0 1rem;
-            line-height: 1.6;
-        }
-        .feature-details {
-            padding-left: 1rem;
-        }
-        .detail-item {
-            margin: 0.75rem 0;
-            font-size: 0.95rem;
-            color: #666; 
-            line-height: 1.6;
-        }
-        .detail-item strong {
-            color: var(--primary);
-            font-weight: 500;
-            font-size: 0.95rem; 
-        }
-        .comparison-table { 
-            width: 100%; 
-            border-collapse: collapse; 
-            margin: 2.5rem 0; 
-            background: #fff; 
-            border: 1px solid #e8e8e8; 
-        }
-        .comparison-table th, .comparison-table td { 
-            padding: 1.25rem; 
-            text-align: left; 
-            border: 1px solid #e8e8e8; 
-            font-size: 0.95rem; 
-        }
-        .comparison-table th { 
-            background: var(--primary); 
-            color: white; 
-            font-weight: 500; 
-        }
-        .comparison-table td { 
-            background: #f9f9f9; 
-        }
+        .blog-container { max-width: 1200px; padding: 0 2rem; }
+        .blog-post { padding: 3rem 4rem; }
         @media (max-width: 768px) {
-            .blog-container { 
-                padding: 0 1rem; 
+            .blog-container { max-width: 100%; padding: 0 1rem; }
+            .blog-post { padding: 2rem; }
             }
-            .blog-post { 
-                padding: 2rem; 
-            }
-            .blog-post h2 {
-                font-size: 1.6rem;
-            }
-            .blog-post h3 {
-                font-size: 1.2rem;
-            }
-            .feature-title {
-                font-size: 1.15rem;
-            }
-            .feature-desc, .detail-item {
-                font-size: 0.9rem;
-            }
-            .feature-item {
-                padding: 1rem;
-            }
-            .comparison-table th, .comparison-table td { 
-                padding: 0.9rem; 
-                font-size: 0.85rem; 
-            }
-        }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -140,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPM April 2025 Updates", "item": "https://www.werunconsulting.com/blog/epm-25.04-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 25.04 Update", "item": "https://www.werunconsulting.com/blog/epm-25.04-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -168,164 +59,56 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; April 2025</div>
-    <h1>EPM April 2025 Updates</h1>
-    <p class="muted">Explore the April 2025 Oracle EPM Cloud release, including planning enhancements and integration improvements.</p>
+    <h1>Oracle EPM Planning 25.04 Update</h1>
+    <p class="muted">TLS 1.3, stricter connections and file uploads, better data exports, and AI summaries of insights.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note provides a comprehensive analysis of the April 2025 updates (25.04) for Oracle’s Enterprise Performance Management (EPM) Cloud services. Written as of March 30, 2025, it leverages official documentation and community insights to offer actionable insights for businesses and consultants.</p>
+            <p>April 2025 continues the security work from March. It also fixes some long-standing export annoyances and introduces generative AI summaries in IPM Insights.</p>
 
-            <h2>Background and Context</h2>
-            <p>Oracle EPM Cloud continues to empower enterprise performance management. The 25.04 update emphasizes planning enhancements, usability upgrades, and integration improvements across services like Planning, Sales Planning, Smart View, and Data Integration.</p>
+            <h2>Check these first</h2>
+            <h3>HTTPS for integration and Task Manager connections</h3>
+            <p>Connection addresses in Data Integration, Data Management and Task Manager must now start with https://.</p>
+            <p><strong>What to do:</strong> Test each connection, particularly older ones to Oracle ERP Cloud or other EPM environments.</p>
+            <h3>TLS 1.3 support</h3>
+            <p>All regions now support TLS 1.3. At the time, Oracle planned to drop TLS 1.2 from the June 2025 update. It reversed that in August 2025, and TLS 1.2 stays supported with strong ciphers. On-premises FDMEE needs version 11.2.7 or newer to use TLS 1.3.</p>
+            <p><strong>What to do:</strong> Check the versions of EPM Automate, Smart View, EPM Agent and FDMEE you have in use.</p>
+            <h3>Uploads with invalid file extensions are blocked</h3>
+            <p>This applies in the browser, EPM Automate and REST APIs.</p>
+            <p><strong>What to do:</strong> Check automated uploads that use unusual file extensions.</p>
 
-            <h2>Oracle EPM Cloud Updates</h2>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-title">Planning: Enhanced Flexibility with Substitution Variable Management</div>
-                    <div class="feature-desc">The April 2025 update introduces a new capability to manage substitution variables directly within the Planning web interface. Previously a task for administrators with deeper system access, users can now create, edit, and delete substitution variables without leaving the Planning module. This applies to Planning, Planning Modules, and FreeForm applications.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Streamlines administrative workflows and reduces dependency on backend tools.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Train planners on the new interface to maximize adoption.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Empowers planners to adapt variables on the fly, enhancing dynamic forecasting and scenario modeling.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Sales Planning: Smarter Quota Adjustments</div>
-                    <div class="feature-desc">Sales Planning now offers refined quota adjustment capabilities. Users can fine-tune quotas using predictive insights directly in the interface, incorporating real-time data from connected systems to align sales targets with broader financial and operational goals.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Enhances sales planning agility with predictive tools.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Validate data connections to ensure real-time accuracy.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Ensures quotas are realistic and optimized, improving sales performance integration.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Smart View: Google Sheets Gets Smarter</div>
-                    <div class="feature-desc">Following its January 2025 debut, Smart View for Google Workspace enhances Google Sheets support with improved form operations and ad hoc analysis. Users can now perform “Pivot to Member” and “Keep Only” actions directly in Sheets, applicable to multiple EPM modules.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Brings Smart View’s power into Google Sheets workflows.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Update Smart View to 25.04 and test with Google Workspace.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Reduces context-switching, streamlining collaboration and reporting.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Data Integration: Simplified Mapping with AI Assistance</div>
-                    <div class="feature-desc">A new “Suggest Mappings” feature uses AI to recommend mappings based on historical patterns and data structures, reducing configuration time for complex datasets across all EPM business processes.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Accelerates integration setup with AI-driven suggestions.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Test AI mappings in a sandbox to ensure accuracy.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Cuts setup time and errors, focusing effort on analysis.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Groovy Scripting: New Debugging Tools</div>
-                    <div class="feature-desc">Enhanced debugging tools in Calculation Manager allow line-by-line script execution and real-time variable output viewing, simplifying troubleshooting for Groovy scripts.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Reduces trial-and-error in script development.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Train developers on the new debugging interface.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Speeds up script optimization and deployment.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Form Performance Boost</div>
-                    <div class="feature-desc">Form load times in Planning are optimized, with up to 20% latency reduction for large forms due to backend caching and rendering enhancements.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Improves user experience with faster form loading.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Test large forms to confirm performance gains.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Enhances productivity, especially under tight deadlines.</div>
-                    </div>
-                </div>
-            </div>
+            <h2>Data export and import</h2>
+            <h3>Choose how missing data is labeled</h3>
+            <p>Import and export jobs have a Missing Data Label option of up to 16 characters. The default is #MISSING. The REST APIs have an equivalent parameter, customMissingValue.</p>
+            <p><strong>What to do:</strong> Use it if a downstream system rejects #MISSING, and drop any script that replaces the text afterward.</p>
+            <h3>Disable Implied Share for BSO exports</h3>
+            <p>By default, when a parent and child hold the same value, only the parent row is exported. The new option exports the child row as well.</p>
+            <p><strong>What to do:</strong> Turn it on if rows seem to disappear from your exports.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr>
-                    <th>Product</th>
-                    <th>Update</th>
-                    <th>Impact</th>
-                    <th>Business Benefit</th>
-                </tr>
-                <tr>
-                    <td>Planning</td>
-                    <td>Substitution Variable Management</td>
-                    <td>Streamlined workflows</td>
-                    <td>Dynamic forecasting</td>
-                </tr>
-                <tr>
-                    <td>Sales Planning</td>
-                    <td>Smarter Quota Adjustments</td>
-                    <td>Enhanced agility</td>
-                    <td>Optimized quotas</td>
-                </tr>
-                <tr>
-                    <td>Smart View</td>
-                    <td>Google Sheets Enhancements</td>
-                    <td>Seamless analysis</td>
-                    <td>Improved collaboration</td>
-                </tr>
-                <tr>
-                    <td>Data Integration</td>
-                    <td>AI-Assisted Mappings</td>
-                    <td>Faster setup</td>
-                    <td>Reduced errors</td>
-                </tr>
-                <tr>
-                    <td>EPM Cloud</td>
-                    <td>Groovy Debugging Tools</td>
-                    <td>Efficient scripting</td>
-                    <td>Faster deployment</td>
-                </tr>
-                <tr>
-                    <td>Planning</td>
-                    <td>Form Performance Boost</td>
-                    <td>Faster load times</td>
-                    <td>Increased productivity</td>
-                </tr>
-            </table></div>
+            <h2>Integration and metadata</h2>
+            <h3>Copy an integration</h3>
+            <p>You can copy an integration under a new name, reuse its location and import format, and copy it to another environment.</p>
+            <p><strong>What to do:</strong> A quick way to create variations of an integration that works.</p>
+            <h3>Block dynamic members in a cube</h3>
+            <p>The user-defined attribute HSP_NOMOF_ followed by the plan type name stops on-the-fly members from being created in that plan type.</p>
+            <p><strong>What to do:</strong> Consider it for reporting cubes that should not pick up planner-created members.</p>
 
-            <h2>Important Actions and Considerations</h2>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-desc">Test environments receive the update on Friday, April 4, 2025, at 22:00 UTC; validate key features in a sandbox first.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-desc">Production environments update on Friday, April 18, 2025, at 22:00 UTC; schedule downtime or testing accordingly.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-desc">Full documentation releases on April 4, 2025, in the Oracle Help Center; review for detailed guidance.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-desc">Test Smart View 25.04 with Google Sheets to ensure compatibility with new ad hoc features.</div>
-                </div>
-            </div>
+            <h2>Insights, reports and Strategic Modeling</h2>
+            <h3>AI summaries of insights</h3>
+            <p>Generative AI can write a summary for one insight, or for a group of insights under a parent member.</p>
+            <p><strong>What to do:</strong> Try it on real data and check the text against the numbers before you share it.</p>
+            <h3>Type members into report prompts</h3>
+            <p>Users can type member names or aliases into prompts in Reports and Books, separated by commas, instead of opening the selector.</p>
+            <p><strong>What to do:</strong> No action needed. Names that contain commas still need the selector.</p>
+            <h3>Model change management</h3>
+            <p>In Strategic Modeling, Model Change Management can replace all account groups in the target model and calculate all scenarios afterward.</p>
+            <p><strong>What to do:</strong> Overwriting removes account groups that exist only in the target, so check first.</p>
 
-            <h2>Conclusion and Recommendations</h2>
-            <p>The April 2025 EPM update empowers users with enhanced planning tools, smarter integrations, and performance boosts. Businesses should prioritize testing AI mappings, Groovy debugging, and Smart View enhancements. Contact WeRun Consulting for implementation support.</p>
-
-            <h2>Supplemental Information: Oracle Cloud Console Migration</h2>
-            <p>This section is not part of the April 2025 patch update but is critical for EPM Cloud users to understand.</p>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-title">Migration from Oracle Cloud My Services to Oracle Cloud Console</div>
-                    <div class="feature-desc">Oracle is transitioning administration of EPM Cloud services from the legacy Oracle Cloud My Services portal to the Oracle Cloud Console. This unified interface provides improved navigation, role-based access controls, and enhanced monitoring tools. While not tied to the 25.04 update, this migration is ongoing and affects all EPM Cloud users.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Centralizes administration into a modern platform, replacing the older My Services interface.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Administrators must migrate existing configurations to the Oracle Cloud Console by the specified deadline (check Oracle’s timeline); training on the new interface is recommended.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Simplifies management tasks, improves oversight of cloud resources, and aligns with Oracle’s broader infrastructure strategy.</div>
-                    </div>
-                </div>
-            </div>
-
-            <h2>Key Citations</h2>
-            <div class="feature-list">
-                <div class="feature-item" style="background: none; border-left: none; padding: 0;">
-                    <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2025/epm-apr25/25apr-epm-wn-f37970.htm">Oracle Fusion Cloud EPM Apr 2025 What's New</a>
-                </div>
-                <div class="feature-item" style="background: none; border-left: none; padding: 0;">
-                    <a href="https://docs.oracle.com/en-us/iaas/Content/applications-manager/console-migration.htm">Oracle Cloud Console Migration</a>
-                </div>
-            </div>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2025/epm-apr25/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, April 2025</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
 
             <div class="disclaimer" style="margin-top: 2.5rem; padding: 1.5rem; background: #f9f9f9; border-radius: 8px; border-left: 4px solid var(--primary);">
                 <h3 style="font-size: 1.4rem; color: #2a2a2a; margin: 0 0 1rem; font-weight: 500;">Disclaimer</h3>
@@ -358,7 +141,8 @@
 <section class="post-foot">
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
-      <a href="epm-25.03-update.html"><span>Older</span><strong>EPBCS 25.03 Updates</strong></a>
+      <a href="epm-25.05-update.html"><span>Newer</span><strong>Oracle EPM Planning 25.05 Update</strong></a>
+      <a href="epm-25.03-update.html"><span>Older</span><strong>Oracle EPM Planning 25.03 Update</strong></a>
     </nav>
   </div>
 </section>

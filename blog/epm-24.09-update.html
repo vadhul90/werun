@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS &amp; Sales Planning 24.09 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the September 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 24.09 Update | WeRun Consulting</title>
+    <meta name="description" content="September 2024 Oracle EPM Cloud update (24.09): the old Data Management scheduler is switched off, Essbase upgrades finish, and Forms 1.0 gets an end date.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-24.09-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS &amp; Sales Planning 24.09 Updates">
-    <meta property="og:description" content="What the September 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 24.09 Update">
+    <meta property="og:description" content="September 2024 Oracle EPM Cloud update (24.09): the old Data Management scheduler is switched off, Essbase upgrades finish, and Forms 1.0 gets an end date.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-24.09-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -19,15 +19,10 @@
     <style>
         .blog-container { max-width: 1200px; padding: 0 2rem; }
         .blog-post { padding: 3rem 4rem; }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .comparison-table th, .comparison-table td { padding: 1.5rem; text-align: left; border: 1px solid #ddd; font-size: 1rem; }
-        .comparison-table th { background: var(--primary); color: white; font-weight: 600; }
-        .comparison-table td { background: #f8f9fa; }
         @media (max-width: 768px) {
             .blog-container { max-width: 100%; padding: 0 1rem; }
             .blog-post { padding: 2rem; }
-            .comparison-table th, .comparison-table td { padding: 1rem; font-size: 0.9rem; }
-        }
+            }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS & Sales Planning 24.09 Updates", "item": "https://www.werunconsulting.com/blog/epm-24.09-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 24.09 Update", "item": "https://www.werunconsulting.com/blog/epm-24.09-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,67 +59,56 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; September 2024</div>
-    <h1>EPBCS &amp; Sales Planning 24.09 Updates</h1>
-    <p class="muted">Detailed analysis of Oracle EPM Cloud updates for September 2024.</p>
+    <h1>Oracle EPM Planning 24.09 Update</h1>
+    <p class="muted">The old Data Management scheduler is switched off, Essbase upgrades finish, and Forms 1.0 gets an end date.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note covers the September 2024 updates (24.09) for Oracle’s Sales Planning Cloud and ePBCS, based on documentation as of March 10, 2025, emphasizing global planning and security.</p>
+            <p>September 2024 closes out two of the year's big changes and starts the clock on a third. If you schedule data loads in Data Management, read the first item carefully.</p>
 
-            <h2>Background and Context</h2>
-            <p>September enhances multi-currency support and data security in Oracle EPM Cloud.</p>
+            <h2>Changes that need action</h2>
+            <h3>The old Data Management scheduler is retired</h3>
+            <p>Data Management and Data Integration jobs can now be scheduled only from the platform Job Scheduler. Schedules that were not moved must be migrated with the "Migrate Schedules to Platform Jobs Scheduler" utility. The new scheduler is not available in Account Reconciliation.</p>
+            <p><strong>What to do:</strong> Confirm that every overnight load ran after the update. Do not assume that schedules moved on their own.</p>
+            <h3>Essbase upgrades finish</h3>
+            <p>Oracle planned to upgrade all remaining environments on the older Essbase version in this update.</p>
+            <p><strong>What to do:</strong> Compare calculation times and key totals before and after.</p>
+            <h3>Support for Forms 1.0 will end</h3>
+            <p>Oracle announced that it will remove support for Forms 1.0, first targeted at the end of the first quarter of 2025. Existing forms keep working, but bugs will be fixed only in Forms 2.0.</p>
+            <p><strong>What to do:</strong> Start converting, beginning with the forms used most.</p>
 
-            <h2>Sales Planning Cloud Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Multi-Currency Support in Forecasts:</strong>
-                    <ul>
-                        <li>Adds multi-currency forecasting capabilities.</li>
-                        <li><strong>Impact:</strong> Simplifies global sales planning.</li>
-                        <li><strong>Implementation Consideration:</strong> Set up currency exchange rates.</li>
-                        <li><strong>Business Benefit:</strong> Unified global forecasts, e.g., consolidating regional data.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Administration</h2>
+            <h3>A new fiscal year default</h3>
+            <p>When you create an application whose year does not start in January, the default Fiscal Year Start Date is now Previous Calendar Year instead of Same Calendar Year.</p>
+            <p><strong>What to do:</strong> Check this on every new application. It affects how your years are labeled.</p>
+            <h3>Export audit reports by date range</h3>
+            <p>A REST API and the <code>exportAppAudit</code> command can now export audit data for a chosen period.</p>
+            <p><strong>What to do:</strong> Schedule a monthly export if your auditors ask for one.</p>
+            <h3>More detail for ASO tuning</h3>
+            <p>The Activity Report now shows runtime stored levels and bits used for ASO cube dimensions.</p>
+            <p><strong>What to do:</strong> Start here when an ASO rule slows down.</p>
+            <h3>Faster operational dashboards</h3>
+            <p>Task Manager system settings include an option to run dashboard queries in parallel.</p>
+            <p><strong>What to do:</strong> Turn it on in a test environment and compare load times.</p>
 
-            <h2>ePBCS Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Virus Scan on Uploads:</strong>
-                    <ul>
-                        <li>Adds virus scanning for uploaded files.</li>
-                        <li><strong>Impact:</strong> Enhances platform security.</li>
-                        <li><strong>Implementation Consideration:</strong> Monitor scan performance.</li>
-                        <li><strong>Business Benefit:</strong> Safer data imports.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Planning and analysis</h2>
+            <h3>FreeForm gains predictive features</h3>
+            <p>FreeForm now supports IPM Insights, Auto Predict and Predictive Planning.</p>
+            <p><strong>What to do:</strong> A good reason to revisit FreeForm models that lacked forecasting support.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr><th>Product</th><th>Update</th><th>Impact</th><th>Business Benefit</th></tr>
-                <tr><td>Sales Planning Cloud</td><td>Multi-Currency Support in Forecasts</td><td>Simplified global planning</td><td>Unified global forecasts</td></tr>
-                <tr><td>ePBCS</td><td>Virus Scan on Uploads</td><td>Enhanced security</td><td>Safer data imports</td></tr>
-            </table></div>
-
-            <h2>Unexpected Detail: Live Currency Rates</h2>
-            <p>Multi-currency uses live rates, an unadvertised feature.</p>
-
-            <h2>Conclusion and Recommendations</h2>
-            <p>24.09 supports global and secure planning. Configure currencies and test scans. Contact WeRun Consulting for help.</p>
-
-            <h2>Key Citations</h2>
-            <ul>
-                <li><a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-sep24/24sep-epm-wn-f12353.htm">Oracle Fusion Cloud EPM Sep 2024 What's New</a></li>
-            </ul>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-sep24/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, September 2024</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
         </article>
     </section>
 
 <section class="post-foot">
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
-      <a href="epm-24.10-update.html"><span>Newer</span><strong>EPBCS &amp; Sales Planning 24.10 Updates</strong></a>
-      <a href="epm-24.08-update.html"><span>Older</span><strong>EPBCS &amp; Sales Planning 24.08 Updates</strong></a>
+      <a href="epm-24.10-update.html"><span>Newer</span><strong>Oracle EPM Planning 24.10 Update</strong></a>
+      <a href="epm-24.08-update.html"><span>Older</span><strong>Oracle EPM Planning 24.08 Update</strong></a>
     </nav>
   </div>
 </section>

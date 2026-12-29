@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oracle EPM Planning 26.04 Update | WeRun Consulting</title>
+    <meta name="description" content="April 2026 Oracle EPM Cloud update (26.04): monthly updates resume, with Essbase 21c, AI assistants, cash forecasting from ERP and many admin tools.">
+    <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-26.04-update.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="WeRun Consulting">
+    <meta property="og:title" content="Oracle EPM Planning 26.04 Update">
+    <meta property="og:description" content="April 2026 Oracle EPM Cloud update (26.04): monthly updates resume, with Essbase 21c, AI assistants, cash forecasting from ERP and many admin tools.">
+    <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-26.04-update.html">
+    <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .blog-container { max-width: 1200px; padding: 0 2rem; }
+        .blog-post { padding: 3rem 4rem; }
+        @media (max-width: 768px) {
+            .blog-container { max-width: 100%; padding: 0 1rem; }
+            .blog-post { padding: 2rem; }
+            }
+    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script src="../assets/site.js" defer></script>
+<script src="../assets/analytics.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 26.04 Update", "item": "https://www.werunconsulting.com/blog/epm-26.04-update.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+        <header class="nav">
+      <div class="container">
+        <a href="../" class="nav-brand" aria-label="WeRun Consulting home">
+          <img src="../assets/logo-96.png" alt="" width="42" height="42" style="border-radius:9px;display:block;">
+          <span class="nav-brand-text"><span class="brand-name">WeRun</span><span class="brand-sub">Consulting</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+        <nav class="nav-menu" id="site-menu" aria-label="Main">
+          <a href="../" class="navlink">Home</a>
+          <a href="../services/" class="navlink">Services</a>
+          <a href="../about/" class="navlink">About</a>
+          <a href="../blog/" class="navlink active" aria-current="true">Insights</a>
+          <a href="../contact/" class="navlink">Contact</a>
+          <a href="../contact/" class="btn btn-primary" style="padding:10px 20px;font-size:13.5px;">Start a conversation</a>
+        </nav>
+      </div>
+    </header>
+
+<main id="main">
+
+<section class="post-head">
+  <div class="container">
+    <a href="./" class="back-link">&larr; All insights</a>
+    <div class="eyebrow">Cloud update &middot; April 2026</div>
+    <h1>Oracle EPM Planning 26.04 Update</h1>
+    <p class="muted">Monthly updates resume, with Essbase 21c, AI assistants, cash forecasting from ERP and many admin tools.</p>
+  </div>
+</section>
+
+    <section class="blog-container">
+        <article class="blog-post">
+            <p>April 2026 is the first update after a four-month pause, so it is unusually large. Treat it as a small upgrade project: test first, then look at the new features.</p>
+
+            <h2>Check these first</h2>
+            <h3>Essbase 21c</h3>
+            <p>Updates after 25.10 run on Essbase 21.7, so production environments that were held on 25.10 move to it with this update. Oracle published separate guidance on the change.</p>
+            <p><strong>What to do:</strong> Compare calculation results and run times before and after for your most important rules.</p>
+            <h3>Groovy changes in 26.05</h3>
+            <p>Oracle confirmed that a stricter Groovy engine arrives in May, and that some rules that work today may fail.</p>
+            <p><strong>What to do:</strong> Run the Groovy Script Validator now and fix what it reports.</p>
+            <h3>Trailing spaces and reserved words in member names</h3>
+            <p>Invisible spaces at the end of member and alias names are now trimmed. Snapshot imports fail if names are Essbase reserved words, such as COUNT, or are no longer unique after trimming.</p>
+            <p><strong>What to do:</strong> Check your metadata before you import an older snapshot.</p>
+            <h3>EPM Automate on Windows</h3>
+            <p>It now installs to Program Files, which needs administrator rights, and keeps its files in ProgramData. EPM Automate calls from Groovy rules must use https://.</p>
+            <p><strong>What to do:</strong> Update scripts that expect files or password files in the old folder.</p>
+
+            <h2>Planning</h2>
+            <h3>Predictive Cash Forecasting with Oracle ERP Cloud</h3>
+            <p>The integration is generally available. It brings in receivables, payables and cash management data through ready-made pipelines, with drill-through to the transactions.</p>
+            <p><strong>What to do:</strong> Oracle asks you to log a service request to get started.</p>
+            <h3>Copy comments and attachments with Groovy</h3>
+            <p>Groovy rules can now copy relational data, comments, attachments and supporting detail as well as Essbase data.</p>
+            <p><strong>What to do:</strong> Useful for version copies where comments used to be left behind.</p>
+            <h3>Advanced Predictions need two drivers</h3>
+            <p>New prediction definitions need at least two input drivers. Existing jobs with one driver still run, but need a second when you edit them.</p>
+            <p><strong>What to do:</strong> Review any single-driver jobs.</p>
+
+            <h2>Administration and integration</h2>
+            <h3>Move user variable values between environments</h3>
+            <p>New commands export and import the values that users have set for their user variables.</p>
+            <p><strong>What to do:</strong> Add them to your refresh process, so users do not have to set their variables again.</p>
+            <h3>Find near-zero values</h3>
+            <p>The Essbase block analysis report now shows the percentage of cells holding values very close to zero, and the Operations Guide explains how to remove them.</p>
+            <p><strong>What to do:</strong> Run it if you have large allocations.</p>
+            <h3>Control what integration roles can do</h3>
+            <p>Administrators can add or remove functions for the Integration - Create and Integration - Run roles.</p>
+            <p><strong>What to do:</strong> Review who can change mappings.</p>
+
+            <h2>AI and Smart View</h2>
+            <h3>EPM Assistants</h3>
+            <p>Templates for AI agents can be used in Oracle's AI Agent Studio to work with Cloud EPM. You need a Fusion Applications environment with AI Agent Studio.</p>
+            <p><strong>What to do:</strong> Check whether you have that environment before planning anything around it.</p>
+            <h3>Reports in Google Sheets, and more on Mac</h3>
+            <p>Reports can be opened and analyzed in Google Sheets. Smart View for Mac and browser can run ad hoc on imported reports and answer prompts in books.</p>
+            <p><strong>What to do:</strong> No action needed.</p>
+
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2026/epm-apr26/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, April 2026</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Written in December 2026.</em></p>
+
+            <div class="disclaimer" style="margin-top: 2.5rem; padding: 1.5rem; background: #f9f9f9; border-radius: 8px; border-left: 4px solid var(--primary);">
+                <h3 style="font-size: 1.4rem; color: #2a2a2a; margin: 0 0 1rem; font-weight: 500;">Disclaimer</h3>
+                <p style="line-height: 1.7; margin: 0; color: #444; font-size: 1rem;">
+                    This blog reflects my personal thoughts and experiences, written independently of my employer or Oracle. It focuses on Oracle Cloud EPM, a dynamic product suite subject to frequent updates. As such, details shared here may become obsolete over time as features evolve, shift, or are retired. For the latest information, consult Oracle’s official resources.
+                </p>
+            </div>
+
+            <div class="share-section" style="margin-top: 1.5rem; text-align: center;">
+                <p style="font-size: 1rem; color: #444; margin-bottom: 0.75rem;">Share this post:</p>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.werunconsulting.com/blog/epm-26.04-update.html" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 3H3.6a.6.6 0 00-.6.6v16.8c0 .3.3.6.6.6h16.8c.3 0 .6-.3.6-.6V3.6a.6.6 0 00-.6-.6zM8.3 18.3H5.7V9.7h2.6v8.6zM7 8.6a1.5 1.5 0 110-3.1 1.5 1.5 0 010 3.1zm11.3 9.7h-2.6v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2v4.3H10V9.7h2.5v1.2c.4-.7 1.2-1.4 2.5-1.4 2.7 0 3.2 1.8 3.2 4v4.8z"/></svg> Share on LinkedIn
+                </a>
+            </div>
+
+            <div class="comments-section">
+                <h3>Comments</h3>
+                <script src="https://utteranc.es/client.js"
+                        repo="vadhul90/werun"
+                        issue-term="pathname"
+                        label="comments"
+                        theme="github-dark"
+                        crossorigin="anonymous"
+                        async>
+                </script>
+            </div>
+        </article>
+    </section>
+
+<section class="post-foot">
+  <div class="container">
+    <nav class="post-nav" aria-label="More insights">
+      <a href="epm-26.05-update.html"><span>Newer</span><strong>Oracle EPM Planning 26.05 Update</strong></a>
+      <a href="epm-26.01-26.03-update.html"><span>Older</span><strong>Oracle EPM Planning 26.01 to 26.03: Updates Paused</strong></a>
+    </nav>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="text-align:center;max-width:760px;margin:0 auto;">
+    <h2 style="font-size:36px;color:var(--text);">Need a hand with Oracle EPM Cloud?</h2>
+    <p class="muted" style="font-size:17px;margin-top:18px;">Talk directly to a senior consultant.</p>
+    <div style="margin-top:32px;">
+      <a href="../contact/?practice=cloud" class="btn btn-primary">Start a conversation</a>
+    </div>
+  </div>
+</section>
+
+    
+
+</main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div style="max-width:320px;">
+            <div class="footer-brand">
+              <img src="../assets/logo-96.png" alt="" width="26" height="26" style="border-radius:6px;display:block;">
+              <span>WeRun Consulting</span>
+            </div>
+            <p class="muted" style="font-size:14px;margin-top:14px;line-height:1.6;">Digital, AI &amp; Cloud Transformation Consulting.<br>Melbourne, Australia.</p>
+          </div>
+          <div class="footer-cols">
+            <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Practices</div>
+              <a href="../services/digital-transformation.html">Digital Transformation</a>
+              <a href="../services/ai-genai-consulting.html">AI &amp; GenAI</a>
+              <a href="../services/mobile-app-development.html">Mobile Apps</a>
+              <a href="../services/cloud-data-enterprise-platforms.html">Cloud, Data &amp; Platforms</a>
+              <a href="../services/digital-marketing-advertising.html">Marketing &amp; Advertising</a>
+              <a href="../services/managed-services-support.html">Managed Services</a>
+            </div>
+            <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Site</div>
+              <a href="../">Home</a>
+              <a href="../services/">Services</a>
+              <a href="../about/">About</a>
+              <a href="../case-studies/">Case studies</a>
+              <a href="../blog/">Insights</a>
+              <a href="../contact/">Contact</a>
+            </div>
+            <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Contact</div>
+              <a href="mailto:info@werunconsulting.com">info@werunconsulting.com</a>
+              <a href="https://www.linkedin.com/company/werunconsulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2023 WeRun Consulting. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="../privacy-policy.html">Privacy Policy</a>
+            <a href="../terms-of-service/">Terms of Service</a>
+            <a href="../eula/">EULA</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+</body>
+</html>

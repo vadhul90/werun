@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS 25.03 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the March 2025 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 25.03 Update | WeRun Consulting</title>
+    <meta name="description" content="March 2025 Oracle EPM Cloud update (25.03): secure connections become the rule, metadata imports handle shared members better, and the Home page changes.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-25.03-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS 25.03 Updates">
-    <meta property="og:description" content="What the March 2025 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 25.03 Update">
+    <meta property="og:description" content="March 2025 Oracle EPM Cloud update (25.03): secure connections become the rule, metadata imports handle shared members better, and the Home page changes.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-25.03-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -17,121 +17,12 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="../styles.css">
     <style>
-        .blog-container { 
-            max-width: 1100px; 
-            padding: 0 2rem; 
-            margin: 0 auto; 
-        }
-        .blog-post { 
-            padding: 3rem 3.5rem; 
-            background: #fff; 
-            border-radius: 10px; 
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
-        }
-        .blog-post h2 {
-            font-size: 1.9rem; 
-            color: var(--primary);
-            margin: 2.5rem 0 1rem;
-            padding-bottom: 0.4rem;
-            border-bottom: 1px solid var(--primary); 
-            font-weight: 600;
-        }
-        .blog-post h3 {
-            font-size: 1.4rem; 
-            color: #2a2a2a; 
-            margin: 2rem 0 1rem;
-            font-weight: 500;
-        }
-        .blog-post p {
-            line-height: 1.7; 
-            margin: 1rem 0;
-            color: #444; 
-            font-size: 1rem;
-        }
-        .feature-list {
-            margin: 1.5rem 0;
-        }
-        .feature-item {
-            margin: 2.5rem 0;
-            padding: 1.5rem;
-            background: #f9f9f9; 
-            border-radius: 8px;
-            border-left: 4px solid var(--primary); 
-        }
-        .feature-title {
-            font-size: 1.25rem;
-            color: #222;
-            font-weight: 600;
-            margin-bottom: 0.75rem;
-        }
-        .feature-desc {
-            font-size: 1rem;
-            color: #555;
-            margin: 0 0 1rem;
-            line-height: 1.6;
-        }
-        .feature-details {
-            padding-left: 1rem;
-        }
-        .detail-item {
-            margin: 0.75rem 0;
-            font-size: 0.95rem;
-            color: #666; 
-            line-height: 1.6;
-        }
-        .detail-item strong {
-            color: var(--primary);
-            font-weight: 500;
-            font-size: 0.95rem; 
-        }
-        .comparison-table { 
-            width: 100%; 
-            border-collapse: collapse; 
-            margin: 2.5rem 0; 
-            background: #fff; 
-            border: 1px solid #e8e8e8; 
-        }
-        .comparison-table th, .comparison-table td { 
-            padding: 1.25rem; 
-            text-align: left; 
-            border: 1px solid #e8e8e8; 
-            font-size: 0.95rem; 
-        }
-        .comparison-table th { 
-            background: var(--primary); 
-            color: white; 
-            font-weight: 500; 
-        }
-        .comparison-table td { 
-            background: #f9f9f9; 
-        }
+        .blog-container { max-width: 1200px; padding: 0 2rem; }
+        .blog-post { padding: 3rem 4rem; }
         @media (max-width: 768px) {
-            .blog-container { 
-                padding: 0 1rem; 
+            .blog-container { max-width: 100%; padding: 0 1rem; }
+            .blog-post { padding: 2rem; }
             }
-            .blog-post { 
-                padding: 2rem; 
-            }
-            .blog-post h2 {
-                font-size: 1.6rem;
-            }
-            .blog-post h3 {
-                font-size: 1.2rem;
-            }
-            .feature-title {
-                font-size: 1.15rem;
-            }
-            .feature-desc, .detail-item {
-                font-size: 0.9rem;
-            }
-            .feature-item {
-                padding: 1rem;
-            }
-            .comparison-table th, .comparison-table td { 
-                padding: 0.9rem; 
-                font-size: 0.85rem; 
-            }
-        }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -140,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS 25.03 Updates", "item": "https://www.werunconsulting.com/blog/epm-25.03-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 25.03 Update", "item": "https://www.werunconsulting.com/blog/epm-25.03-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -168,212 +59,48 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; March 2025</div>
-    <h1>EPBCS 25.03 Updates</h1>
-    <p class="muted">Enhanced dashboards and analytics integration in the March 2025 release.</p>
+    <h1>Oracle EPM Planning 25.03 Update</h1>
+    <p class="muted">Secure connections become the rule, metadata imports handle shared members better, and the Home page changes.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note provides a comprehensive analysis of the March 2025 updates (25.03) for Oracle’s Enterprise Planning and Budgeting Cloud Service (ePBCS) and other EPM Cloud services. Written as of March 03, 2025, it leverages official documentation to offer actionable insights for businesses and consultants.</p>
+            <p>March 2025 tightens security around connections and brings a metadata import option that many teams have been working around for years.</p>
 
-            <h2>Background and Context</h2>
-            <p>Oracle EPM Cloud continues to empower enterprise performance management. The 25.03 update emphasizes security enhancements, administrative improvements, and usability upgrades across services like ePBCS and Sales Planning Cloud.</p>
+            <h2>Check these first</h2>
+            <h3>New connections must use HTTPS</h3>
+            <p>New connections need an https:// address, and importing a non-secure connection through Migration fails. Connections to external web services can only use port 443. Existing connections keep working for now.</p>
+            <p><strong>What to do:</strong> Review your connections and move any http:// addresses over before Oracle extends the rule.</p>
+            <h3>My Services is replaced by Oracle Cloud Console</h3>
+            <p>After March 31, 2025, users, security and environments for Cloud EPM are managed only in the Oracle Cloud Console. Some US government environments moved later.</p>
+            <p><strong>What to do:</strong> Make sure your administrators can sign in to the console, and update your support guides.</p>
+            <h3>Reports card split into three</h3>
+            <p>Reports, Financial Reports and Documents are now separate cards on the Home page, and the limit on visible cards goes from 16 to 20. If you had hidden the Reports card or its tabs in a custom navigation flow, the new cards can appear for users.</p>
+            <p><strong>What to do:</strong> Open each custom navigation flow after the update and hide any cards that should not be there.</p>
 
-            <h2>Oracle EPM Cloud Updates (Including ePBCS)</h2>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-title">Migration to Oracle Cloud Console from My Services</div>
-                    <div class="feature-desc">Administration for EPM Cloud services, including ePBCS, is now managed through the Oracle Cloud Console, replacing the legacy My Services portal. This unified interface offers improved navigation, role-based access controls, and enhanced monitoring tools.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Streamlines administration with a modern, centralized platform.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Administrators must transition existing My Services configurations to Oracle Cloud Console by April 2025; training on the new interface is recommended.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Simplifies management tasks and improves oversight of cloud resources.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">New 'Clear Shared Members' Option when Loading the Metadata Import File</div>
-                    <div class="feature-desc">A new option in the metadata import process for EPM Cloud services, including ePBCS, allows users to clear shared members before loading updates, preventing duplication and ensuring data integrity during hierarchy refreshes.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Enhances metadata management by reducing errors in shared member handling.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Test the option in a sandbox environment to validate behavior with existing hierarchies.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Improves data consistency and reduces manual cleanup efforts.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Secure HTTPS Protocol Required for New Connections</div>
-                    <div class="feature-desc">All new connections in ePBCS now mandate the secure HTTPS protocol, enforcing encrypted communication. Existing HTTP connections must be updated to HTTPS URLs to maintain functionality.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Enhances security by ensuring all data transfers are encrypted.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Update all connection URLs to HTTPS in the Connections screen and REST APIs before the deadline.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Protects sensitive financial data from interception, aligning with modern security standards.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Only Port 443 Allowed for External Web Services Connections</div>
-                    <div class="feature-desc">External web services connections are now restricted to port 443, aligning with HTTPS requirements and standardizing secure communication channels across ePBCS integrations.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Reduces attack surface by limiting port access to a single secure channel.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Verify firewall rules and update integrations to use port 443 exclusively.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Simplifies network security management and ensures compliance with secure protocols.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Pipeline Runtime Variables Now Included on Email Notification</div>
-                    <div class="feature-desc">Pipeline job email notifications now include runtime variables (e.g., execution time, status, parameters), providing detailed execution insights directly in the email body.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Improves monitoring by delivering key runtime data without requiring console access.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Configure email notification settings in the Pipeline designer to include desired variables.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Enables faster troubleshooting and oversight of automated workflows.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Support for Time Period Spreading and Grid Spreading in Flex Forms (Mac)</div>
-                    <div class="feature-desc">Flex Forms on Mac now support time period spreading and grid spreading, allowing users to distribute values across periods or grid cells directly within Smart View for macOS.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Enhances planning flexibility for Mac users with advanced data entry options.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Ensure Smart View for Mac is updated to the latest version (25.03 or later).</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Streamlines budgeting and forecasting tasks for Mac-based teams.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Financial Reports Deprecation</div>
-                    <div class="feature-desc">Oracle Financial Reports is officially deprecated in 25.03, with support ending in June 2025. Users are encouraged to migrate to the Reports module for modern reporting capabilities.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Phases out legacy reporting, pushing adoption of enhanced tools.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Plan migration of Financial Reports to Reports module by mid-2025.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Leverages improved reporting features and ensures long-term support.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Data Integration with Oracle Analytics</div>
-                    <div class="feature-desc">Enhanced integration with Oracle Analytics Cloud, adding pre-built connectors for real-time sync, custom data pipelines, and new visualization options (e.g., waterfall charts, dynamic filters) within ePBCS dashboards.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Streamlines data flow for advanced reporting and reduces manual prep time.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Configure connectors via the Integration Hub and validate data mappings; requires OAC license.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Finance teams produce richer, faster reports, cutting generation time by 30%.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Redwood Theme Accessibility Improvements</div>
-                    <div class="feature-desc">Updates to the Redwood UI with high-contrast mode, keyboard navigation for all controls, screen reader support for dynamic forms, and WCAG 2.1 AA compliance.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Enhances usability for all users, including those with impairments.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Test with accessibility tools (e.g., JAWS) and train users on shortcuts.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Ensures compliance and broadens adoption across teams.</div>
-                    </div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">Smart View: Enhanced Ad Hoc Analysis</div>
-                    <div class="feature-desc">Smart View now supports bulk member selection in ad hoc grids, improved error handling for large datasets, and a new "Quick Refresh" option for faster data updates on Windows and Mac.</div>
-                    <div class="feature-details">
-                        <div class="detail-item"><strong>Impact:</strong> Speeds up analysis workflows with better usability.</div>
-                        <div class="detail-item"><strong>Implementation Consideration:</strong> Update Smart View to 25.03 and test with existing grids.</div>
-                        <div class="detail-item"><strong>Business Benefit:</strong> Reduces analysis time and improves user productivity.</div>
-                    </div>
-                </div>
-            </div>
+            <h2>Metadata and integration</h2>
+            <h3>Clear Shared Members on import</h3>
+            <p>A new metadata import option removes only the shared members that are not in your load file. It can be saved in an import job, so it works with EPM Automate, REST APIs and pipelines. Oracle recommends it for dimension files from Enterprise Data Management.</p>
+            <p><strong>What to do:</strong> Test it if shared members pile up under old parents after each load. Oracle advises using it rarely on the entity dimension in Financial Consolidation and Close.</p>
+            <h3>More detail in pipeline emails</h3>
+            <p>The email sent when a pipeline finishes now lists the variables in the pipeline and their values. New job types can also extract Enterprise Data Management viewpoints and packages.</p>
+            <p><strong>What to do:</strong> No action needed.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr>
-                    <th>Product</th>
-                    <th>Update</th>
-                    <th>Impact</th>
-                    <th>Business Benefit</th>
-                </tr>
-                <tr>
-                    <td>EPM Cloud</td>
-                    <td>Migration to Oracle Cloud Console from My Services</td>
-                    <td>Streamlined administration</td>
-                    <td>Simplified management</td>
-                </tr>
-                <tr>
-                    <td>EPM Cloud</td>
-                    <td>New 'Clear Shared Members' Option</td>
-                    <td>Enhanced metadata management</td>
-                    <td>Improved data consistency</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Secure HTTPS Protocol</td>
-                    <td>Data encryption</td>
-                    <td>Enhanced security</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Port 443 Restriction</td>
-                    <td>Reduced attack surface</td>
-                    <td>Simplified security</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Pipeline Email Variables</td>
-                    <td>Better monitoring</td>
-                    <td>Faster troubleshooting</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Flex Forms Spreading (Mac)</td>
-                    <td>Flexible planning</td>
-                    <td>Streamlined budgeting</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Financial Reports Deprecation</td>
-                    <td>Legacy phase-out</td>
-                    <td>Modern reporting adoption</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Data Integration with OAC</td>
-                    <td>Streamlined data flow</td>
-                    <td>Faster reporting</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Redwood Accessibility</td>
-                    <td>Better usability</td>
-                    <td>Compliance and adoption</td>
-                </tr>
-                <tr>
-                    <td>ePBCS</td>
-                    <td>Smart View Enhancements</td>
-                    <td>Faster analysis</td>
-                    <td>Increased productivity</td>
-                </tr>
-            </table></div>
+            <h2>Smart View</h2>
+            <h3>Spreading in flex forms</h3>
+            <p>Smart View for Mac and browser supports time period spreading and grid spreading in flex forms. Smart View for Google Workspace gains grid spreading.</p>
+            <p><strong>What to do:</strong> Let planners know if they were told to use regular forms for spreading.</p>
 
-            <h2>Unexpected Detail: Heatmap Customization</h2>
-            <p>The mobile heatmaps allow custom color gradients tied to performance thresholds (e.g., red for underperforming regions), an unadvertised feature enhancing usability beyond expectations.</p>
+            <h2>Administration</h2>
+            <h3>Availability in the Activity Report</h3>
+            <p>The Activity Report now shows last month's availability as a percentage.</p>
+            <p><strong>What to do:</strong> Useful for service reviews.</p>
 
-            <h2>Important Actions and Considerations</h2>
-            <div class="feature-list">
-                <div class="feature-item">
-                    <div class="feature-desc">Update HTTP connections to HTTPS by April 2025 to avoid disruptions, as non-secure URLs will be blocked post-25.03.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-desc">Adjust firewall settings to allow only port 443 for external web services by the next maintenance window.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-desc">Migrate Financial Reports to the Reports module before June 2025 to maintain reporting capabilities.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-desc">Test Smart View 25.03 on all platforms (Windows, Mac) to ensure compatibility with new features like grid spreading.</div>
-                </div>
-            </div>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2025/epm-mar25/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, March 2025</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
 
-            <h2>Conclusion and Recommendations</h2>
-            <p>The 25.03 updates bolster security, analytics, and usability in Oracle EPM Cloud. Businesses should prioritize HTTPS migration, test mobile and Mac features, and plan Financial Reports transition. Contact WeRun Consulting for support.</p>
-
-            <h2>Key Citations</h2>
-            <div class="feature-list">
-                <div class="feature-item" style="background: none; border-left: none; padding: 0;">
-                    <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2025/epm-mar25/25mar-epm-wn-t64266.htm">Oracle Fusion Cloud EPM Mar 2025 What's New</a>
-                </div>
-            </div>
-            
-            <!-- New Disclaimer Section -->
             <div class="disclaimer" style="margin-top: 2.5rem; padding: 1.5rem; background: #f9f9f9; border-radius: 8px; border-left: 4px solid var(--primary);">
                 <h3 style="font-size: 1.4rem; color: #2a2a2a; margin: 0 0 1rem; font-weight: 500;">Disclaimer</h3>
                 <p style="line-height: 1.7; margin: 0; color: #444; font-size: 1rem;">
@@ -408,8 +135,8 @@
 <section class="post-foot">
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
-      <a href="epm-25.04-update.html"><span>Newer</span><strong>EPM April 2025 Updates</strong></a>
-      <a href="epm-25.02-update.html"><span>Older</span><strong>EPBCS &amp; Planning 25.02 Updates</strong></a>
+      <a href="epm-25.04-update.html"><span>Newer</span><strong>Oracle EPM Planning 25.04 Update</strong></a>
+      <a href="epm-25.02-update.html"><span>Older</span><strong>Oracle EPM Planning 25.02 Update</strong></a>
     </nav>
   </div>
 </section>

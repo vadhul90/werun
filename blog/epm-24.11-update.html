@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS &amp; Sales Planning 24.11 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the November 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 24.11 Update | WeRun Consulting</title>
+    <meta name="description" content="November 2024 Oracle EPM Cloud update (24.11): formatting rules built into forms, steadier data load times, and prompts for people running books.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-24.11-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS &amp; Sales Planning 24.11 Updates">
-    <meta property="og:description" content="What the November 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 24.11 Update">
+    <meta property="og:description" content="November 2024 Oracle EPM Cloud update (24.11): formatting rules built into forms, steadier data load times, and prompts for people running books.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-24.11-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -19,15 +19,10 @@
     <style>
         .blog-container { max-width: 1200px; padding: 0 2rem; }
         .blog-post { padding: 3rem 4rem; }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .comparison-table th, .comparison-table td { padding: 1.5rem; text-align: left; border: 1px solid #ddd; font-size: 1rem; }
-        .comparison-table th { background: var(--primary); color: white; font-weight: 600; }
-        .comparison-table td { background: #f8f9fa; }
         @media (max-width: 768px) {
             .blog-container { max-width: 100%; padding: 0 1rem; }
             .blog-post { padding: 2rem; }
-            .comparison-table th, .comparison-table td { padding: 1rem; font-size: 0.9rem; }
-        }
+            }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS & Sales Planning 24.11 Updates", "item": "https://www.werunconsulting.com/blog/epm-24.11-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 24.11 Update", "item": "https://www.werunconsulting.com/blog/epm-24.11-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,66 +59,57 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; November 2024</div>
-    <h1>EPBCS &amp; Sales Planning 24.11 Updates</h1>
-    <p class="muted">Detailed analysis of Oracle EPM Cloud updates for November 2024.</p>
+    <h1>Oracle EPM Planning 24.11 Update</h1>
+    <p class="muted">Formatting rules built into forms, steadier data load times, and prompts for people running books.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note reviews the November 2024 updates (24.11) for Oracle’s Sales Planning Cloud and ePBCS, based on documentation as of March 10, 2025, focusing on collaboration and performance.</p>
+            <p>November 2024 lets form designers define formatting once, inside the form, for everyone to see. There is also a maintenance process that can make data load times more consistent.</p>
 
-            <h2>Background and Context</h2>
-            <p>November enhances team workflows and query speed in Oracle EPM Cloud.</p>
+            <h2>Forms and Smart View</h2>
+            <h3>Formatting rules at design time</h3>
+            <p>Administrators can define colors, borders, fonts and number formats inside a form, including on headers. Users see them in Forms 2.0, and in Smart View when they apply custom styles.</p>
+            <p><strong>What to do:</strong> Agree one standard set of formats before designers start building their own.</p>
+            <h3>Member selection on Mac and browser</h3>
+            <p>Smart View for Mac and browser now has separate search and filter boxes, and search results appear in their hierarchy.</p>
+            <p><strong>What to do:</strong> No action needed.</p>
+            <h3>HsGetSheetInfo on Mac and browser</h3>
+            <p>The function that returns details such as the cube, server and last refresh now works in Smart View for Mac and browser.</p>
+            <p><strong>What to do:</strong> Use it to show the last refresh time on shared workbooks.</p>
 
-            <h2>Sales Planning Cloud Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Team Collaboration Chat Feature:</strong>
-                    <ul>
-                        <li>Adds in-app chat for sales teams.</li>
-                        <li><strong>Impact:</strong> Improves team coordination.</li>
-                        <li><strong>Implementation Consideration:</strong> Set up chat permissions.</li>
-                        <li><strong>Business Benefit:</strong> Real-time planning discussions.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Data integration</h2>
+            <h3>More consistent load times</h3>
+            <p>A new "Partition Data Load Staging Tables" maintenance process keeps each data load in its own table partition.</p>
+            <p><strong>What to do:</strong> Run it at a time when no other data loads are running.</p>
+            <h3>Lock and unlock POVs in bulk</h3>
+            <p>Data Integration can now filter, select and lock or unlock many POVs at once.</p>
+            <p><strong>What to do:</strong> Add it to your month-end close checklist.</p>
 
-            <h2>ePBCS Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Smart View Ad Hoc Query Optimization:</strong>
-                    <ul>
-                        <li>Reduces query times for ad hoc analysis.</li>
-                        <li><strong>Impact:</strong> Boosts analytical efficiency.</li>
-                        <li><strong>Implementation Consideration:</strong> Test with large datasets.</li>
-                        <li><strong>Business Benefit:</strong> Faster insights, e.g., quick budget reviews.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Reporting</h2>
+            <h3>Prompts in books</h3>
+            <p>People running a book can now answer its prompts, and duplicate prompts are combined into one.</p>
+            <p><strong>What to do:</strong> Books created or edited in 24.11 cannot be moved back to a 24.10 environment. Keep that in mind while test and production are on different versions.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr><th>Product</th><th>Update</th><th>Impact</th><th>Business Benefit</th></tr>
-                <tr><td>Sales Planning Cloud</td><td>Team Collaboration Chat Feature</td><td>Improved coordination</td><td>Real-time discussions</td></tr>
-                <tr><td>ePBCS</td><td>Smart View Ad Hoc Query Optimization</td><td>Boosted efficiency</td><td>Faster insights</td></tr>
-            </table></div>
+            <h2>Changes of plan</h2>
+            <h3>Idle session timeout commands stay</h3>
+            <p>Oracle reversed its October announcement. The EPM Automate commands and REST APIs for idle session timeout will keep working on OCI (Gen 2).</p>
+            <p><strong>What to do:</strong> Cancel any work you had planned to replace them.</p>
+            <h3>Forms 1.0</h3>
+            <p>The target for ending support is now the second quarter of 2025.</p>
+            <p><strong>What to do:</strong> Keep converting. The extra time is best used for testing.</p>
 
-            <h2>Unexpected Detail: Chat Integration</h2>
-            <p>Chat integrates with planning tasks, a surprise enhancement.</p>
-
-            <h2>Conclusion and Recommendations</h2>
-            <p>24.11 improves teamwork and speed. Configure chat and test queries. Contact WeRun Consulting for assistance.</p>
-
-            <h2>Key Citations</h2>
-            <ul>
-                <li><a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-nov24/24nov-epm-wn-f12355.htm">Oracle Fusion Cloud EPM Nov 2024 What's New</a></li>
-            </ul>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-nov24/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, November 2024</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
         </article>
     </section>
 
 <section class="post-foot">
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
-      <a href="epm-24.12-update.html"><span>Newer</span><strong>EPBCS &amp; Sales Planning 24.12 Updates</strong></a>
+      <a href="epm-24.12-update.html"><span>Newer</span><strong>Oracle EPM Planning 24.12 Update</strong></a>
       <a href="groovy-gridBuilder.html"><span>Older</span><strong>Using Grid Builders in Groovy</strong></a>
     </nav>
   </div>

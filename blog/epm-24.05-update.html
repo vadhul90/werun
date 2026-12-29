@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS &amp; Sales Planning 24.05 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the May 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 24.05 Update | WeRun Consulting</title>
+    <meta name="description" content="May 2024 Oracle EPM Cloud update (24.05): exchange rates straight from Oracle ERP Cloud, a more capable Smart View for Mac, and faster Workforce rules.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-24.05-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS &amp; Sales Planning 24.05 Updates">
-    <meta property="og:description" content="What the May 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 24.05 Update">
+    <meta property="og:description" content="May 2024 Oracle EPM Cloud update (24.05): exchange rates straight from Oracle ERP Cloud, a more capable Smart View for Mac, and faster Workforce rules.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-24.05-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -19,15 +19,10 @@
     <style>
         .blog-container { max-width: 1200px; padding: 0 2rem; }
         .blog-post { padding: 3rem 4rem; }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .comparison-table th, .comparison-table td { padding: 1.5rem; text-align: left; border: 1px solid #ddd; font-size: 1rem; }
-        .comparison-table th { background: var(--primary); color: white; font-weight: 600; }
-        .comparison-table td { background: #f8f9fa; }
         @media (max-width: 768px) {
             .blog-container { max-width: 100%; padding: 0 1rem; }
             .blog-post { padding: 2rem; }
-            .comparison-table th, .comparison-table td { padding: 1rem; font-size: 0.9rem; }
-        }
+            }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS & Sales Planning 24.05 Updates", "item": "https://www.werunconsulting.com/blog/epm-24.05-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 24.05 Update", "item": "https://www.werunconsulting.com/blog/epm-24.05-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,59 +59,42 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; May 2024</div>
-    <h1>EPBCS &amp; Sales Planning 24.05 Updates</h1>
-    <p class="muted">Detailed analysis of Oracle EPM Cloud updates for May 2024.</p>
+    <h1>Oracle EPM Planning 24.05 Update</h1>
+    <p class="muted">Exchange rates straight from Oracle ERP Cloud, a more capable Smart View for Mac, and faster Workforce rules.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note reviews the May 2024 updates (24.05) for Oracle’s Sales Planning Cloud and ePBCS, based on documentation as of March 10, 2025, focusing on data imports and platform compatibility.</p>
+            <p>May 2024 has three themes: getting exchange rates out of ERP Cloud, closing the gap between Smart View on Windows and on Mac and browser, and practical improvements to Workforce.</p>
 
-            <h2>Background and Context</h2>
-            <p>May enhances data handling and cross-platform support in Oracle EPM Cloud.</p>
+            <h2>Data integration</h2>
+            <h3>Load exchange rates from Oracle ERP Cloud</h3>
+            <p>Data Integration has a new adapter that extracts daily exchange rates from ERP Cloud and converts dates to EPM periods. It works with the standard load method and needs Fusion Financials 24B.</p>
+            <p><strong>What to do:</strong> If you maintain a custom BI Publisher report for rates, compare the two. You may be able to retire it.</p>
 
-            <h2>Sales Planning Cloud Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Pipeline Feature for Batch Imports:</strong>
-                    <ul>
-                        <li>New pipeline simplifies batch data imports.</li>
-                        <li><strong>Impact:</strong> Streamlines data loading processes.</li>
-                        <li><strong>Implementation Consideration:</strong> Replace old batch tools with pipeline.</li>
-                        <li><strong>Business Benefit:</strong> Faster data updates, e.g., importing sales data in bulk.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Smart View for Mac and browser</h2>
+            <h3>Submit real zeros</h3>
+            <p>A new Submit Zero option lets #NumericZero be written to the database as an actual zero. Administrators need to deploy a new or existing manifest file to turn it on.</p>
+            <p><strong>What to do:</strong> Agree with your team when zero means zero and when it means missing before you enable it.</p>
+            <h3>Names and aliases side by side</h3>
+            <p>Ad hoc grids can show member names and aliases in separate row columns.</p>
+            <p><strong>What to do:</strong> Handy for reconciling member codes with the names that finance uses.</p>
+            <h3>A more useful Home panel</h3>
+            <p>Right-click menus on forms and ad hoc grids now open features such as the Job Console, Copy Version and Approvals.</p>
+            <p><strong>What to do:</strong> No action needed.</p>
 
-            <h2>ePBCS Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Smart View Extension for Mac:</strong>
-                    <ul>
-                        <li>Enhances Smart View performance on macOS.</li>
-                        <li><strong>Impact:</strong> Improves usability for Mac users.</li>
-                        <li><strong>Implementation Consideration:</strong> Update Mac clients to latest version.</li>
-                        <li><strong>Business Benefit:</strong> Consistent experience across platforms.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Workforce</h2>
+            <h3>More room for custom logic</h3>
+            <p>The OWP_Custom Template now supports four more templates, including those that calculate compensation and process loaded data, with three blank script blocks for each rule. Oracle does not overwrite it during content updates.</p>
+            <p><strong>What to do:</strong> Move customizations out of the delivered rules and into this template.</p>
+            <h3>Performance</h3>
+            <p>Workforce batch rules run faster, and Mass Update forms now limit how many rows can be edited at once.</p>
+            <p><strong>What to do:</strong> If your HR team submits large mass updates, let them know they may need to work in smaller batches.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr><th>Product</th><th>Update</th><th>Impact</th><th>Business Benefit</th></tr>
-                <tr><td>Sales Planning Cloud</td><td>Pipeline Feature for Batch Imports</td><td>Streamlined data loading</td><td>Faster data updates</td></tr>
-                <tr><td>ePBCS</td><td>Smart View Extension for Mac</td><td>Improved Mac usability</td><td>Cross-platform consistency</td></tr>
-            </table></div>
-
-            <h2>Unexpected Detail: Pipeline Transition</h2>
-            <p>The pipeline feature replaces older tools more seamlessly than expected.</p>
-
-            <h2>Conclusion and Recommendations</h2>
-            <p>24.05 improves data and platform support. Test pipeline imports and update Mac clients. Contact WeRun Consulting for guidance.</p>
-
-            <h2>Key Citations</h2>
-            <ul>
-                <li><a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-may24/24may-epm-wn-f12349.htm">Oracle Fusion Cloud EPM May 2024 What's New</a></li>
-            </ul>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-may24/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, May 2024</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
         </article>
     </section>
 
@@ -124,7 +102,7 @@
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
       <a href="groovy-updateMeta.html"><span>Newer</span><strong>Managing Metadata Updates in EPM Cloud with Groovy</strong></a>
-      <a href="epm-24.04-update.html"><span>Older</span><strong>EPBCS &amp; Sales Planning 24.04 Updates</strong></a>
+      <a href="epm-24.04-update.html"><span>Older</span><strong>Oracle EPM Planning 24.04 Update</strong></a>
     </nav>
   </div>
 </section>

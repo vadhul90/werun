@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS &amp; Sales Planning 24.12 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the December 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 24.12 Update | WeRun Consulting</title>
+    <meta name="description" content="December 2024 Oracle EPM Cloud update (24.12): flex forms on Mac and browser, right-click menus for ad hoc grids, and a February deadline for HTTPS connections.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-24.12-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS &amp; Sales Planning 24.12 Updates">
-    <meta property="og:description" content="What the December 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 24.12 Update">
+    <meta property="og:description" content="December 2024 Oracle EPM Cloud update (24.12): flex forms on Mac and browser, right-click menus for ad hoc grids, and a February deadline for HTTPS connections.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-24.12-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -19,15 +19,10 @@
     <style>
         .blog-container { max-width: 1200px; padding: 0 2rem; }
         .blog-post { padding: 3rem 4rem; }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .comparison-table th, .comparison-table td { padding: 1.5rem; text-align: left; border: 1px solid #ddd; font-size: 1rem; }
-        .comparison-table th { background: var(--primary); color: white; font-weight: 600; }
-        .comparison-table td { background: #f8f9fa; }
         @media (max-width: 768px) {
             .blog-container { max-width: 100%; padding: 0 1rem; }
             .blog-post { padding: 2rem; }
-            .comparison-table th, .comparison-table td { padding: 1rem; font-size: 0.9rem; }
-        }
+            }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS & Sales Planning 24.12 Updates", "item": "https://www.werunconsulting.com/blog/epm-24.12-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 24.12 Update", "item": "https://www.werunconsulting.com/blog/epm-24.12-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,59 +59,50 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; December 2024</div>
-    <h1>EPBCS &amp; Sales Planning 24.12 Updates</h1>
-    <p class="muted">Detailed analysis of Oracle EPM Cloud updates for December 2024.</p>
+    <h1>Oracle EPM Planning 24.12 Update</h1>
+    <p class="muted">Flex forms on Mac and browser, right-click menus for ad hoc grids, and a February deadline for HTTPS connections.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note details the December 2024 updates (24.12) for Oracle’s Sales Planning Cloud and ePBCS, based on documentation as of March 10, 2025, focusing on year-end reporting and backups.</p>
+            <p>December 2024 is a big update for ad hoc users, and it includes a security change with a firm date. Check your connection URLs before the holidays.</p>
 
-            <h2>Background and Context</h2>
-            <p>December wraps 2024 with tools for year-end analysis and data protection in Oracle EPM Cloud.</p>
+            <h2>Plan for this first</h2>
+            <h3>HTTPS will be required for connections</h3>
+            <p>From February 2025 (25.02), URLs in the Connections screens and the related REST APIs must start with https://. Plain HTTP will not be accepted.</p>
+            <p><strong>What to do:</strong> List your connections now and fix any that still use http://.</p>
 
-            <h2>Sales Planning Cloud Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Year-End Sales Report Templates:</strong>
-                    <ul>
-                        <li>New templates for year-end sales reports.</li>
-                        <li><strong>Impact:</strong> Speeds up annual reporting.</li>
-                        <li><strong>Implementation Consideration:</strong> Customize templates for your data.</li>
-                        <li><strong>Business Benefit:</strong> Quick year-end insights, e.g., 2024 performance summary.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Smart View and ad hoc</h2>
+            <h3>Flex forms on Mac and browser</h3>
+            <p>Flex forms, which let users sort and rearrange rows, now work in Smart View for Mac and browser.</p>
+            <p><strong>What to do:</strong> Mac users no longer need a different form.</p>
+            <h3>Keep notes and invalid members on refresh</h3>
+            <p>With the new Keep Invalid Members/Comments setting, text typed around an ad hoc grid and unknown members survive a refresh.</p>
+            <p><strong>What to do:</strong> Users will like this one. Administrators need to enable it in the application settings.</p>
+            <h3>Right-click menus for every ad hoc grid</h3>
+            <p>Action menus can be marked Enable for Ad Hoc, so rules and forms can be launched from any ad hoc grid on the chosen cubes.</p>
+            <p><strong>What to do:</strong> Start with one or two rules that analysts run most.</p>
 
-            <h2>ePBCS Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Automated Backup Enhancements:</strong>
-                    <ul>
-                        <li>Improves OCI backup automation.</li>
-                        <li><strong>Impact:</strong> Enhances data recovery options.</li>
-                        <li><strong>Implementation Consideration:</strong> Schedule regular backups.</li>
-                        <li><strong>Business Benefit:</strong> Safer data with less effort.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Planning and calculation</h2>
+            <h3>Workforce picks its own FIXPARALLEL dimension</h3>
+            <p>The Workforce module now chooses the best dimension for parallel calculation at run time. The default used to be Entity.</p>
+            <p><strong>What to do:</strong> Measure your main Workforce rules before and after.</p>
+            <h3>Shorter content updates</h3>
+            <p>The wait between daily maintenance and a Planning Modules content update can be cut from three hours to one, with clearer messages when validation fails.</p>
+            <p><strong>What to do:</strong> Review your content update runbook.</p>
+            <h3>New statistical functions</h3>
+            <p>Calculation Manager gains functions for percentile, percent rank, rank and normal and binomial distributions.</p>
+            <p><strong>What to do:</strong> Look for scripts where you wrote this logic by hand.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr><th>Product</th><th>Update</th><th>Impact</th><th>Business Benefit</th></tr>
-                <tr><td>Sales Planning Cloud</td><td>Year-End Sales Report Templates</td><td>Speedy annual reporting</td><td>Quick insights</td></tr>
-                <tr><td>ePBCS</td><td>Automated Backup Enhancements</td><td>Enhanced recovery</td><td>Safer data</td></tr>
-            </table></div>
+            <h2>Reporting</h2>
+            <h3>Cloud EPM System Reports</h3>
+            <p>Reports can now include system data from Task Manager, Supplemental Data and Enterprise Journals, using relational tables. An Enterprise license is required.</p>
+            <p><strong>What to do:</strong> A possible replacement for custom BI Publisher reports on task status.</p>
 
-            <h2>Unexpected Detail: Auto-Populated Templates</h2>
-            <p>Templates auto-populate from 2024 data, a surprise time-saver.</p>
-
-            <h2>Conclusion and Recommendations</h2>
-            <p>24.12 aids year-end tasks and data safety. Customize templates and schedule backups. Contact WeRun Consulting for support.</p>
-
-            <h2>Key Citations</h2>
-            <ul>
-                <li><a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-dec24/24dec-epm-wn-f12356.htm">Oracle Fusion Cloud EPM Dec 2024 What's New</a></li>
-            </ul>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-dec24/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, December 2024</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
         </article>
     </section>
 
@@ -124,7 +110,7 @@
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
       <a href="groovy-udaFunctions.html"><span>Newer</span><strong>Managing User-defined Attributes (UDA) in Groovy</strong></a>
-      <a href="epm-24.11-update.html"><span>Older</span><strong>EPBCS &amp; Sales Planning 24.11 Updates</strong></a>
+      <a href="epm-24.11-update.html"><span>Older</span><strong>Oracle EPM Planning 24.11 Update</strong></a>
     </nav>
   </div>
 </section>

@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS &amp; Sales Planning 24.10 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the October 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 24.10 Update | WeRun Consulting</title>
+    <meta name="description" content="October 2024 Oracle EPM Cloud update (24.10): Generative AI narratives in Narrative Reporting, new audit types, and better answers when data goes missing.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-24.10-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS &amp; Sales Planning 24.10 Updates">
-    <meta property="og:description" content="What the October 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 24.10 Update">
+    <meta property="og:description" content="October 2024 Oracle EPM Cloud update (24.10): Generative AI narratives in Narrative Reporting, new audit types, and better answers when data goes missing.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-24.10-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -19,15 +19,10 @@
     <style>
         .blog-container { max-width: 1200px; padding: 0 2rem; }
         .blog-post { padding: 3rem 4rem; }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .comparison-table th, .comparison-table td { padding: 1.5rem; text-align: left; border: 1px solid #ddd; font-size: 1rem; }
-        .comparison-table th { background: var(--primary); color: white; font-weight: 600; }
-        .comparison-table td { background: #f8f9fa; }
         @media (max-width: 768px) {
             .blog-container { max-width: 100%; padding: 0 1rem; }
             .blog-post { padding: 2rem; }
-            .comparison-table th, .comparison-table td { padding: 1rem; font-size: 0.9rem; }
-        }
+            }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS & Sales Planning 24.10 Updates", "item": "https://www.werunconsulting.com/blog/epm-24.10-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 24.10 Update", "item": "https://www.werunconsulting.com/blog/epm-24.10-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,59 +59,48 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; October 2024</div>
-    <h1>EPBCS &amp; Sales Planning 24.10 Updates</h1>
-    <p class="muted">Detailed analysis of Oracle EPM Cloud updates for October 2024.</p>
+    <h1>Oracle EPM Planning 24.10 Update</h1>
+    <p class="muted">Generative AI narratives in Narrative Reporting, new audit types, and better answers when data goes missing.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note examines the October 2024 updates (24.10) for Oracle’s Sales Planning Cloud and ePBCS, based on documentation as of March 10, 2025, focusing on simulations and visuals.</p>
+            <p>October 2024 brought Oracle's generative AI to report narratives, with some important limits. For Planning administrators, the audit and Activity Report changes may be more useful day to day.</p>
 
-            <h2>Background and Context</h2>
-            <p>October enhances analytical and presentation capabilities in Oracle EPM Cloud.</p>
+            <h2>Generative AI</h2>
+            <h3>AI-written report narratives</h3>
+            <p>Reports can use generative AI to describe exceptions, explain the top three contributors to a variance and compare results with prior periods. At launch it was available only in Enterprise Narrative Reporting, in selected OCI regions and in English. It was not available in Planning applications.</p>
+            <p><strong>What to do:</strong> Check your license and region first. Oracle advises reviewing all AI-generated content before you rely on it.</p>
 
-            <h2>Sales Planning Cloud Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Sales Scenario Simulation Tool:</strong>
-                    <ul>
-                        <li>New tool for running sales scenarios.</li>
-                        <li><strong>Impact:</strong> Improves what-if analysis.</li>
-                        <li><strong>Implementation Consideration:</strong> Test scenario accuracy.</li>
-                        <li><strong>Business Benefit:</strong> Better decision-making, e.g., testing price changes.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Administration</h2>
+            <h3>Find out who cleared the data</h3>
+            <p>The daily Activity Report now lists the last 15 clear data and clear block commands, with the user, cube and calculation script.</p>
+            <p><strong>What to do:</strong> Make this the first place you look when numbers disappear.</p>
+            <h3>Audit reports and documents</h3>
+            <p>New audit types track changes to reports, books, bursting definitions and documents.</p>
+            <p><strong>What to do:</strong> Enable them under Tools &gt; Audit.</p>
+            <h3>A new approval hierarchy option</h3>
+            <p>"All - include if parent is selected" adds a new entity to the approval hierarchy only when its parent is already in it.</p>
+            <p><strong>What to do:</strong> Test it before you use it. Oracle's September notes warned that this option could give unexpected results.</p>
+            <h3>Idle session timeout</h3>
+            <p>Oracle announced that the EPM Automate commands for idle session timeout would stop working on OCI (Gen 2) from February 2025.</p>
+            <p><strong>What to do:</strong> No action needed: Oracle reversed this decision in the November notes.</p>
 
-            <h2>ePBCS Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Dashboard 2.0 with 3D Charts:</strong>
-                    <ul>
-                        <li>Adds 3D chart options to Dashboard 2.0.</li>
-                        <li><strong>Impact:</strong> Enhances data visualization.</li>
-                        <li><strong>Implementation Consideration:</strong> Update dashboards with 3D charts.</li>
-                        <li><strong>Business Benefit:</strong> More engaging stakeholder presentations.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Smart View and cash forecasting</h2>
+            <h3>Smart View 24.200</h3>
+            <p>The new version can keep numeric comments on refresh and adds a tool to trace network traffic.</p>
+            <p><strong>What to do:</strong> The trace tool is worth having when users report slow refreshes.</p>
+            <h3>Submit flex forms with invalid members</h3>
+            <p>Users can submit a flex form that contains invalid members, if the form designer allows it.</p>
+            <p><strong>What to do:</strong> Decide which forms should allow this. It is not right for all of them.</p>
+            <h3>Predictive Cash Forecasting</h3>
+            <p>Opening bank balances can now be loaded through forms instead of only a CSV template, and the interface is translated.</p>
+            <p><strong>What to do:</strong> Update your treasury team's load instructions.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr><th>Product</th><th>Update</th><th>Impact</th><th>Business Benefit</th></tr>
-                <tr><td>Sales Planning Cloud</td><td>Sales Scenario Simulation Tool</td><td>Improved what-if analysis</td><td>Better decisions</td></tr>
-                <tr><td>ePBCS</td><td>Dashboard 2.0 with 3D Charts</td><td>Enhanced visualization</td><td>Engaging presentations</td></tr>
-            </table></div>
-
-            <h2>Unexpected Detail: Historical Simulations</h2>
-            <p>The simulation tool saves historical runs, an unadvertised feature.</p>
-
-            <h2>Conclusion and Recommendations</h2>
-            <p>24.10 boosts analysis and visuals. Test simulations and update dashboards. Contact WeRun Consulting for support.</p>
-
-            <h2>Key Citations</h2>
-            <ul>
-                <li><a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-oct24/24oct-epm-wn-f12354.htm">Oracle Fusion Cloud EPM Oct 2024 What's New</a></li>
-            </ul>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-oct24/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, October 2024</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
         </article>
     </section>
 
@@ -124,7 +108,7 @@
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
       <a href="groovy-gridBuilder.html"><span>Newer</span><strong>Using Grid Builders in Groovy</strong></a>
-      <a href="epm-24.09-update.html"><span>Older</span><strong>EPBCS &amp; Sales Planning 24.09 Updates</strong></a>
+      <a href="epm-24.09-update.html"><span>Older</span><strong>Oracle EPM Planning 24.09 Update</strong></a>
     </nav>
   </div>
 </section>

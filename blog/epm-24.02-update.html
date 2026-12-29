@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS &amp; Sales Planning 24.02 Updates | WeRun Consulting</title>
-    <meta name="description" content="What the February 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <title>Oracle EPM Planning 24.02 Update | WeRun Consulting</title>
+    <meta name="description" content="February 2024 Oracle EPM Cloud update (24.02): Data map overrides by REST API, CSV files for Strategic Modeling, and notice of the hybrid Essbase upgrade.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/epm-24.02-update.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS &amp; Sales Planning 24.02 Updates">
-    <meta property="og:description" content="What the February 2024 Oracle EPM Cloud update means for planning teams: key changes, their impact and what to check before you adopt them.">
+    <meta property="og:title" content="Oracle EPM Planning 24.02 Update">
+    <meta property="og:description" content="February 2024 Oracle EPM Cloud update (24.02): Data map overrides by REST API, CSV files for Strategic Modeling, and notice of the hybrid Essbase upgrade.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/epm-24.02-update.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -19,15 +19,10 @@
     <style>
         .blog-container { max-width: 1200px; padding: 0 2rem; }
         .blog-post { padding: 3rem 4rem; }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .comparison-table th, .comparison-table td { padding: 1.5rem; text-align: left; border: 1px solid #ddd; font-size: 1rem; }
-        .comparison-table th { background: var(--primary); color: white; font-weight: 600; }
-        .comparison-table td { background: #f8f9fa; }
         @media (max-width: 768px) {
             .blog-container { max-width: 100%; padding: 0 1rem; }
             .blog-post { padding: 2rem; }
-            .comparison-table th, .comparison-table td { padding: 1rem; font-size: 0.9rem; }
-        }
+            }
     </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +31,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "EPBCS & Sales Planning 24.02 Updates", "item": "https://www.werunconsulting.com/blog/epm-24.02-update.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPM Planning 24.02 Update", "item": "https://www.werunconsulting.com/blog/epm-24.02-update.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,67 +59,50 @@
   <div class="container">
     <a href="./" class="back-link">&larr; All insights</a>
     <div class="eyebrow">Cloud update &middot; February 2024</div>
-    <h1>EPBCS &amp; Sales Planning 24.02 Updates</h1>
-    <p class="muted">Detailed analysis of Oracle EPM Cloud updates for February 2024.</p>
+    <h1>Oracle EPM Planning 24.02 Update</h1>
+    <p class="muted">Data map overrides by REST API, CSV files for Strategic Modeling, and notice of the hybrid Essbase upgrade.</p>
   </div>
 </section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <p>This note analyzes the February 2024 updates (24.02) for Oracle’s Sales Planning Cloud and ePBCS, based on official documentation as of March 10, 2025. These updates enhance forecasting and data validation.</p>
+            <p>February 2024 is mostly for administrators and integration developers. The item with the longest reach is not a feature at all: Oracle gave notice that every environment on a non-hybrid Essbase version will be upgraded.</p>
 
-            <h2>Background and Context</h2>
-            <p>Building on January’s usability focus, February introduces AI-driven tools and improved error handling to Oracle EPM Cloud.</p>
+            <h2>Plan for this first</h2>
+            <h3>Hybrid Essbase upgrade announced</h3>
+            <p>Oracle said it planned to move all remaining environments to a hybrid Essbase version within about three months. The upgrade changes the Essbase version, not your cube configuration. A new Essbase Outline Validation option, under Application Overview &gt; Actions, reports member formulas that need fixing.</p>
+            <p><strong>What to do:</strong> Check the Activity Report for "Essbase Version supports Hybrid Block Storage Option". If it says No, run the pre-validation and fix what it finds.</p>
 
-            <h2>Sales Planning Cloud Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>AI-Driven Variance Analysis:</strong>
-                    <ul>
-                        <li>Adds AI to identify forecast variances automatically.</li>
-                        <li><strong>Impact:</strong> Improves forecast accuracy with less manual effort.</li>
-                        <li><strong>Implementation Consideration:</strong> Train AI models with historical data.</li>
-                        <li><strong>Business Benefit:</strong> Faster anomaly detection, e.g., spotting sales dips instantly.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Planning and automation</h2>
+            <h3>Override a data map from the REST API</h3>
+            <p>The Plan Type Map REST API can now replace or exclude members at run time through <code>overrideMembersMap</code> and <code>overrideExclusionMembersMap</code>.</p>
+            <p><strong>What to do:</strong> Look for near-identical data maps that differ only by entity or period. One map with overrides may replace several.</p>
+            <h3>Import and export Strategic Modeling data</h3>
+            <p>Model data and metadata can be exported to a CSV file, edited and imported again, up to 200,000 cells at a time.</p>
+            <p><strong>What to do:</strong> Useful for bulk changes and for moving data between models. Keep a copy of the original export so you can go back.</p>
+            <h3>Load testing covers reports and books</h3>
+            <p>The EPM Automate <code>simulateConcurrentUsage</code> command can now include reports and books.</p>
+            <p><strong>What to do:</strong> Add your heaviest month-end book to your pre-go-live load test.</p>
+            <h3>Scripts for a quarterly update cycle</h3>
+            <p>Oracle published Windows, Linux and Groovy scripts for taking updates quarterly with a six-week test cycle instead of monthly.</p>
+            <p><strong>What to do:</strong> Consider this if monthly regression testing is stretching your team.</p>
 
-            <h2>ePBCS Updates: Detailed Breakdown</h2>
-            <ul>
-                <li><strong>Form Validation Rules:</strong>
-                    <ul>
-                        <li>New rules reduce data entry errors in forms.</li>
-                        <li><strong>Impact:</strong> Enhances data quality in planning.</li>
-                        <li><strong>Implementation Consideration:</strong> Update form designs to include rules.</li>
-                        <li><strong>Business Benefit:</strong> Cleaner budgets with fewer corrections.</li>
-                    </ul>
-                </li>
-            </ul>
+            <h2>Smaller changes</h2>
+            <h3>Currency display in Dashboard 2.0</h3>
+            <p>Tiles and tables now show currency symbols or codes in Simplified multicurrency applications as well as Standard ones.</p>
+            <p><strong>What to do:</strong> No action needed. Check that existing dashboards still read well.</p>
 
-            <h2>Comparative Analysis and Business Implications</h2>
-            <div class="table-scroll"><table class="comparison-table">
-                <tr><th>Product</th><th>Update</th><th>Impact</th><th>Business Benefit</th></tr>
-                <tr><td>Sales Planning Cloud</td><td>AI-Driven Variance Analysis</td><td>Improved forecast accuracy</td><td>Faster anomaly detection</td></tr>
-                <tr><td>ePBCS</td><td>Form Validation Rules</td><td>Reduced data entry errors</td><td>Higher data integrity</td></tr>
-            </table></div>
-
-            <h2>Unexpected Detail: Early AI Integration</h2>
-            <p>AI in February exceeds Oracle’s typical Q2 timeline, signaling aggressive innovation.</p>
-
-            <h2>Conclusion and Recommendations</h2>
-            <p>24.02 enhances planning precision. Test AI models and update forms for optimal use. Contact WeRun Consulting for support.</p>
-
-            <h2>Key Citations</h2>
-            <ul>
-                <li><a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-feb24/24feb-epm-wn-f12346.htm">Oracle Fusion Cloud EPM Feb 2024 What's New</a></li>
-            </ul>
+            <h2>Source</h2>
+            <p>Based on Oracle's own release notes: <a href="https://docs.oracle.com/en/cloud/saas/readiness/epm/2024/epm-feb24/index.html" target="_blank" rel="noopener noreferrer">Oracle Fusion Cloud EPM What's New, February 2024</a>. This is a selection of the changes that matter most to planning teams, not the full list. The "What to do" advice is ours.</p>
+            <p><em>Rewritten in December 2026 to match Oracle's published release notes.</em></p>
         </article>
     </section>
 
 <section class="post-foot">
   <div class="container">
     <nav class="post-nav" aria-label="More insights">
-      <a href="epm-24.03-update.html"><span>Newer</span><strong>EPBCS &amp; Sales Planning 24.03 Updates</strong></a>
-      <a href="epm-24.01-update.html"><span>Older</span><strong>EPBCS &amp; Sales Planning 24.01 Updates</strong></a>
+      <a href="epm-24.03-update.html"><span>Newer</span><strong>Oracle EPM Planning 24.03 Update</strong></a>
+      <a href="epm-24.01-update.html"><span>Older</span><strong>Oracle EPM Planning 24.01 Update</strong></a>
     </nav>
   </div>
 </section>
