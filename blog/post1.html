@@ -1,131 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Automating Data Loads | WeRun Blog</title>
-    <meta name="description" content="Automating data loads in EPBCS: how to streamline your EPM processes with Groovy scripts.">
-    <link rel="canonical" href="https://www.werunconsulting.com/blog/post1.html">
-    <meta property="og:type" content="article">
-    <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="Automating Data Loads">
-    <meta property="og:description" content="Automating data loads in EPBCS: how to streamline your EPM processes with Groovy scripts.">
-    <meta property="og:url" content="https://www.werunconsulting.com/blog/post1.html">
-    <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="../styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="apple-touch-icon" href="../assets/logo-icon.png">
-<script src="../assets/analytics.js" defer></script>
+<meta charset="UTF-8">
+<title>Insights | WeRun Consulting</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.werunconsulting.com/blog/">
+<meta http-equiv="refresh" content="0; url=./">
 </head>
 <body>
-        <header class="nav">
-      <div class="container">
-        <a href="../index.html" class="nav-brand">
-          <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="42" height="42" style="border-radius:9px;display:block;">
-          <span class="nav-brand-text"><span class="brand-name">WeRun</span><span class="brand-sub">Consulting</span></span>
-        </a>
-        <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
-        <nav class="nav-menu">
-          <a href="../index.html" class="navlink">Home</a>
-          <a href="../services/" class="navlink">Services</a>
-          <a href="../about/" class="navlink">About</a>
-          <a href="../blog/" class="navlink active">Insights</a>
-          <a href="../contact/" class="navlink">Contact</a>
-          <a href="../contact/" class="btn btn-primary" style="padding:10px 20px;font-size:13.5px;">Start a conversation</a>
-        </nav>
-      </div>
-    </header>
-    
-
-    <section class="hero">
-        <h1><i class="fas fa-code"></i> Automating Data Loads</h1>
-        <div class="post-meta">
-            <span class="author"><i class="fas fa-user"></i> Suraj Vadhul</span>
-            <span class="read-time"><i class="fas fa-clock"></i> 5 min read</span>
-        </div>
-    </section>
-
-    <div class="blog-container">
-        <article class="blog-post">
-            <!-- Post content here -->
-            <div class="comments-section">
-                <h3><i class="fas fa-comments"></i> Discussion</h3>
-                <!-- Add Disqus -->
-                <div id="disqus_thread"></div>
-            </div>
-        </article>
-    </div>
-
-    
-
-    <!-- Disqus Script -->
-    <script>
-        var disqus_config = function () {
-            this.page.url = 'https://yourdomain.com/blog/post1.html';
-            this.page.identifier = 'post1'; 
-        };
-        (function() {
-            var d = document, s = d.createElement('script');
-            s.src = 'https://your-disqus-shortname.disqus.com/embed.js';
-            s.setAttribute('data-timestamp', +new Date());
-            (d.head || d.body).appendChild(s);
-        })();
-    </script>
-        <footer class="site-footer">
-      <div class="container">
-        <div class="footer-top">
-          <div style="max-width:320px;">
-            <div class="footer-brand">
-              <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="26" height="26" style="border-radius:6px;display:block;">
-              <span>WeRun Consulting</span>
-            </div>
-            <p class="muted" style="font-size:14px;margin-top:14px;line-height:1.6;">Digital, AI &amp; Cloud Transformation Consulting.<br>Melbourne, Australia.</p>
-          </div>
-          <div class="footer-cols">
-            <div class="footer-col">
-              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Site</div>
-              <a href="../index.html">Home</a>
-              <a href="../services/">Services</a>
-              <a href="../about/">About</a>
-              <a href="../blog/">Insights</a>
-              <a href="../contact/">Contact</a>
-            </div>
-            <div class="footer-col">
-              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Contact</div>
-              <span>info@werunconsulting.com</span>
-              <a href="https://www.linkedin.com/company/werunconsulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            </div>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p>&copy; 2023 WeRun Consulting. All rights reserved.</p>
-          <div class="footer-legal">
-            <a href="../privacy-policy.html">Privacy Policy</a>
-            <a href="../terms-of-service/">Terms of Service</a>
-            <a href="../eula/">EULA</a>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-<script>
-  (function(){
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-    if (navToggle && navMenu) {
-      navToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
-      navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-        if (window.innerWidth <= 860) navMenu.classList.remove('active');
-      }));
-    }
-  })();
-</script>
+<p><a href="./">Go to Insights</a></p>
 </body>
 </html>

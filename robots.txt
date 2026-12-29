@@ -1,3 +1,4 @@
 User-agent: *
-Allow: /blog/
+Allow: /
+
 Sitemap: https://www.werunconsulting.com/sitemap.xml

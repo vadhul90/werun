@@ -1,102 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oracle Essbase Services | WeRun Consulting</title>
-    <meta name="description" content="Master multidimensional analytics with WeRun Consulting’s Oracle Essbase solutions—powerful insights, fast">
-    <link rel="canonical" href="https://www.werunconsulting.com/services/essbase.html">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="Oracle Essbase Services">
-    <meta property="og:description" content="Master multidimensional analytics with WeRun Consulting’s Oracle Essbase solutions—powerful insights, fast">
-    <meta property="og:url" content="https://www.werunconsulting.com/services/essbase.html">
-    <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="../styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <style>
-        .services, .insights, .transformation, .benefits {
-            padding: 3rem 2rem;
-            background: #fff;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .service-card, .insight-card, .benefit-card {
-            padding: 1.5rem;
-            text-align: center;
-            background: #fff;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        .service-card .icon, .insight-card .icon, .benefit-card .icon {
-            font-size: 2rem;
-            color: #e74c3c;
-            margin-bottom: 1rem;
-        }
-        .service-card h3, .insight-card h3, .benefit-card h3 {
-            font-size: 1.4rem;
-            color: #333;
-            margin-bottom: 1rem;
-        }
-        .service-card p, .insight-card p, .benefit-card p {
-            font-size: 1rem;
-            color: #555;
-            line-height: 1.6;
-            margin-bottom: 1.5rem;
-        }
-        .expertise, .tech-stack {
-            background: #f4f4f4;
-            padding: 3rem 2rem;
-            text-align: center;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .cta {
-            padding: 2rem;
-            text-align: center;
-            background: #fff;
-        }
-        .cta .button {
-            background: #007bff;
-            color: white;
-            padding: 1rem 2rem;
-            font-size: 1.1rem;
-            border-radius: 5px;
-        }
-        .cta .button:hover {
-            background: #0056b3;
-        }
-        @media (max-width: 768px) {
-            .services, .insights, .transformation, .benefits {
-                padding: 2rem 1rem;
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oracle Essbase Consulting | WeRun Consulting</title>
+<meta name="description" content="Oracle Essbase consulting: cube design, calculation scripts, Smart View reporting, data integration, performance tuning and managed support.">
+<link rel="canonical" href="https://www.werunconsulting.com/services/essbase.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WeRun Consulting">
+<meta property="og:title" content="Oracle Essbase Consulting">
+<meta property="og:description" content="Oracle Essbase consulting: cube design, calculation scripts, Smart View reporting, data integration, performance tuning and managed support.">
+<meta property="og:url" content="https://www.werunconsulting.com/services/essbase.html">
+<meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="apple-touch-icon" href="../assets/logo-icon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Services", "item": "https://www.werunconsulting.com/services/"}, {"@type": "ListItem", "position": 2, "name": "Oracle Essbase Consulting", "item": "https://www.werunconsulting.com/services/essbase.html"}]}</script>
 </head>
 <body>
-        <header class="nav">
+<a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="nav">
       <div class="container">
-        <a href="../index.html" class="nav-brand">
-          <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="42" height="42" style="border-radius:9px;display:block;">
+        <a href="../" class="nav-brand" aria-label="WeRun Consulting home">
+          <img src="../assets/logo-96.png" alt="" width="42" height="42" style="border-radius:9px;display:block;">
           <span class="nav-brand-text"><span class="brand-name">WeRun</span><span class="brand-sub">Consulting</span></span>
         </a>
-        <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
-        <nav class="nav-menu">
-          <a href="../index.html" class="navlink">Home</a>
-          <a href="../services/" class="navlink active">Services</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+        <nav class="nav-menu" id="site-menu" aria-label="Main">
+          <a href="../" class="navlink">Home</a>
+          <a href="../services/" class="navlink active" aria-current="true">Services</a>
           <a href="../about/" class="navlink">About</a>
           <a href="../blog/" class="navlink">Insights</a>
           <a href="../contact/" class="navlink">Contact</a>
@@ -104,148 +45,139 @@
         </nav>
       </div>
     </header>
-    
 
-    <section class="hero" id="home">
-        <h1>Oracle Essbase Services</h1>
-        <p>Unleash multidimensional analytics with WeRun Consulting’s Oracle Essbase solutions—fast, flexible, and future-ready.</p>
-        <button class="button">Book Free Consultation</button>
-    </section>
+<main id="main">
 
-    <section class="services" id="services">
-        <div class="service-card">
-            <i class="fas fa-cogs icon"></i>
-            <h3>Cube Design & Deployment</h3>
-            <p>Build and deploy Essbase cubes optimized for financial modeling, reporting, and complex analytics.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-code icon"></i>
-            <h3>Custom Calculations</h3>
-            <p>Develop advanced calculations with over 350 prebuilt functions and custom scripts for tailored insights.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-exchange-alt icon"></i>
-            <h3>Data Integration</h3>
-            <p>Integrate Essbase with ERP, EPM, and external sources for a unified analytical platform.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-chart-bar icon"></i>
-            <h3>Smart View Reporting</h3>
-            <p>Enable dynamic Excel-based reporting with Smart View, cutting analysis time by 25%.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-tachometer-alt icon"></i>
-            <h3>Performance Optimization</h3>
-            <p>Tune Essbase cubes for high-speed queries and aggregations, boosting performance by 30%.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-tools icon"></i>
-            <h3>Managed Services</h3>
-            <p>Provide ongoing support, upgrades, and cube management for reliable analytics.</p>
-        </div>
-    </section>
+<section style="padding:130px 0 90px;">
+  <div class="container lead">
+    <div class="eyebrow" style="margin-bottom:24px;"><a href="./" style="color:inherit;text-decoration:none;">Services</a> &nbsp;/&nbsp; <a href="cloud-data-enterprise-platforms.html" style="color:inherit;text-decoration:none;">Cloud, Data &amp; Enterprise Platforms</a></div>
+    <h1 style="font-size:56px;color:var(--text);">Essbase cubes designed to answer quickly.</h1>
+    <p class="muted" style="font-size:18px;line-height:1.6;margin-top:28px;max-width:660px;">Cube design, calculation logic and performance tuning for financial models and complex analytics - for new builds and for cubes that have been running for years.</p>
+    <div style="display:flex;gap:20px;margin-top:44px;flex-wrap:wrap;">
+      <a href="../contact/?practice=cloud" class="btn btn-primary">Start a conversation</a>
+      <a href="../blog/" class="btn btn-secondary">Read our technical guides</a>
+    </div>
+  </div>
+</section>
 
-    <section class="insights">
-        <div class="insight-card">
-            <i class="fas fa-lightbulb icon"></i>
-            <h3>Complex Analysis</h3>
-            <p>Multidimensional views simplify complex data, reducing analysis time by 20%.</p>
-        </div>
-        <div class="insight-card">
-            <i class="fas fa-chart-pie icon"></i>
-            <h3>Accurate Modeling</h3>
-            <p>Robust calculation engine ensures precise financial models, improving decision quality.</p>
-        </div>
-        <div class="insight-card">
-            <i class="fas fa-rocket icon"></i>
-            <h3>Scalable Analytics</h3>
-            <p>Handles large datasets effortlessly, supporting growth without performance lag.</p>
-        </div>
-    </section>
+<hr class="hr">
 
-    <section class="transformation">
-        <div class="service-card">
-            <i class="fas fa-cloud icon"></i>
-            <h3>Digital Transformation</h3>
-            <p>Essbase modernizes analytics with cloud deployment and real-time collaboration.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-link icon"></i>
-            <h3>Data Connectivity</h3>
-            <p>Unifies disparate data sources, enhancing insights across departments.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-bolt icon"></i>
-            <h3>Rapid Insights</h3>
-            <p>Accelerates what-if analysis, enabling quick strategic pivots.</p>
-        </div>
-    </section>
+<section class="section" style="padding-bottom:90px;">
+  <div class="container">
+    <div style="max-width:640px;margin-bottom:56px;">
+      <h2 style="font-size:36px;color:var(--text);">What we do with Essbase.</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);">
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Cube design &amp; deployment</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Outlines designed around how the data will be queried, with the right storage option for each use.</p>
+      </div>
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Custom calculations</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Calculation scripts and member formulas for allocations, currency, ownership and other complex logic.</p>
+      </div>
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Data integration</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Reliable loads from ERP, EPM and other sources, with validation so the cube ties back to the ledger.</p>
+      </div>
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Smart View reporting</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Excel-based analysis and reporting that finance teams can build and maintain themselves.</p>
+      </div>
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Performance tuning</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Diagnosis of slow calculations, aggregations and retrievals, followed by changes to design, order and settings.</p>
+      </div>
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Ongoing support</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Upgrades, outline maintenance and cube administration.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <section class="tech-stack">
-        <h2>Where Essbase Fits</h2>
-        <p>Essbase powers the analytical layer, sitting between transactional systems (ERP, CRM) and reporting tools (OBIEE, Smart View), delivering multidimensional insights.</p>
-    </section>
+<section class="section" style="background:var(--bg-deep);">
+  <div class="container">
+    <h2 style="font-size:36px;color:var(--text);max-width:640px;">Where it fits, and what you get.</h2>
+    <div class="two-col" style="display:grid;grid-template-columns:0.85fr 1fr;gap:56px;align-items:start;margin-top:28px;">
+      <p class="muted" style="font-size:16px;line-height:1.7;">Essbase is the analytical layer between transactional systems such as ERP and CRM and the tools people report from, such as Smart View and Oracle Analytics. It also powers the planning applications in Oracle EPM Cloud.</p>
+      <ul class="bullet-list">
+        <li>An outline and calculation design your team can follow</li>
+        <li>Reconciled data loads with clear error handling</li>
+        <li>A record of tuning changes and their measured effect</li>
+        <li>Smart View training for finance users</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-    <section class="benefits">
-        <div class="benefit-card">
-            <i class="fas fa-check-circle icon"></i>
-            <h3>Cost Savings</h3>
-            <p>A financial firm cut reporting costs by 20% with Essbase automation.</p>
-        </div>
-        <div class="benefit-card">
-            <i class="fas fa-clock icon"></i>
-            <h3>Speed Gains</h3>
-            <p>A retailer reduced analysis time by 30% with optimized cubes.</p>
-        </div>
-        <div class="benefit-card">
-            <i class="fas fa-trophy icon"></i>
-            <h3>Strategic Wins</h3>
-            <p>A manufacturer improved profitability by 15% with Essbase modeling.</p>
-        </div>
-    </section>
+<section class="section" style="padding-bottom:80px;">
+  <div class="container">
+    <h2 style="font-size:36px;color:var(--text);margin-bottom:40px;">Related reading and services.</h2>
+    <div style="display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);">
+      <a href="../blog/groovy-getEval.html" class="card-link" style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Working with evaluated members</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Resolve dynamic member sets at runtime in Groovy business rules.</p>
+        <span style="font-size:13.5px;font-weight:600;margin-top:14px;display:inline-block;color:var(--accent);">Read the guide &rarr;</span>
+      </a>
+      <a href="../blog/groovy-udaFunctions.html" class="card-link" style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Managing UDAs in Groovy</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Add, remove and replace user-defined attributes by script.</p>
+        <span style="font-size:13.5px;font-weight:600;margin-top:14px;display:inline-block;color:var(--accent);">Read the guide &rarr;</span>
+      </a>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;">
+      <a href="epbcs.html" class="btn btn-secondary" style="padding:12px 20px;font-size:14px;">EPBCS - Planning &amp; Budgeting</a>
+      <a href="oracle-bi.html" class="btn btn-secondary" style="padding:12px 20px;font-size:14px;">Oracle BI &amp; Integration</a>
+      <a href="sales-planning.html" class="btn btn-secondary" style="padding:12px 20px;font-size:14px;">Sales Planning Cloud</a>
+    </div>
+  </div>
+</section>
 
-    <section class="expertise" id="expertise">
-        <h2>Why WeRun for Essbase?</h2>
-        <p>WeRun Consulting masters Oracle Essbase, delivering up to 30% faster analytics and precise modeling. Transform your data into a competitive edge.</p>
-    </section>
+<section class="section">
+  <div class="container" style="text-align:center;max-width:760px;margin:0 auto;">
+    <h2 style="font-size:42px;color:var(--text);">Have a cube that has become slow or hard to change?</h2>
+    <p class="muted" style="font-size:17px;margin-top:22px;">Tell us what it does today and what it needs to do.</p>
+    <div style="margin-top:40px;">
+      <a href="../contact/?practice=cloud" class="btn btn-primary">Start a conversation</a>
+    </div>
+  </div>
+</section>
 
-    <section class="cta">
-        <h2>Ready for Powerful Analytics?</h2>
-        <p>Contact WeRun Consulting to leverage Essbase for your business.</p>
-        <a href="../contact/" class="button">Get Started Now</a>
-    </section>
+</main>
 
-    
-
-    <script>
-        const hamburger = document.querySelector('.hamburger');
-        const navLinks = document.querySelector('.nav-links');
-        const navLinksAnchors = navLinks.querySelectorAll('a');
-        hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
-        navLinksAnchors.forEach(anchor => anchor.addEventListener('click', () => { if (window.innerWidth <= 768) navLinks.classList.remove('active'); }));
-    </script>
-        <footer class="site-footer">
+    <footer class="site-footer">
       <div class="container">
         <div class="footer-top">
           <div style="max-width:320px;">
             <div class="footer-brand">
-              <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="26" height="26" style="border-radius:6px;display:block;">
+              <img src="../assets/logo-96.png" alt="" width="26" height="26" style="border-radius:6px;display:block;">
               <span>WeRun Consulting</span>
             </div>
             <p class="muted" style="font-size:14px;margin-top:14px;line-height:1.6;">Digital, AI &amp; Cloud Transformation Consulting.<br>Melbourne, Australia.</p>
           </div>
           <div class="footer-cols">
             <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Practices</div>
+              <a href="../services/digital-transformation.html">Digital Transformation</a>
+              <a href="../services/ai-genai-consulting.html">AI &amp; GenAI</a>
+              <a href="../services/mobile-app-development.html">Mobile Apps</a>
+              <a href="../services/cloud-data-enterprise-platforms.html">Cloud, Data &amp; Platforms</a>
+              <a href="../services/digital-marketing-advertising.html">Marketing &amp; Advertising</a>
+              <a href="../services/managed-services-support.html">Managed Services</a>
+            </div>
+            <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Site</div>
-              <a href="../index.html">Home</a>
+              <a href="../">Home</a>
               <a href="../services/">Services</a>
               <a href="../about/">About</a>
+              <a href="../case-studies/">Case studies</a>
               <a href="../blog/">Insights</a>
               <a href="../contact/">Contact</a>
             </div>
             <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Contact</div>
-              <span>info@werunconsulting.com</span>
+              <a href="mailto:info@werunconsulting.com">info@werunconsulting.com</a>
               <a href="https://www.linkedin.com/company/werunconsulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
@@ -261,17 +193,6 @@
       </div>
     </footer>
 
-<script>
-  (function(){
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-    if (navToggle && navMenu) {
-      navToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
-      navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-        if (window.innerWidth <= 860) navMenu.classList.remove('active');
-      }));
-    }
-  })();
-</script>
+
 </body>
 </html>

@@ -16,7 +16,6 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../styles.css">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -148,31 +147,35 @@
   }
 </style>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="apple-touch-icon" href="../assets/logo-icon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
     <header class="nav">
       <div class="container">
-        <a href="../index.html" class="nav-brand">
-          <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="42" height="42" style="border-radius:9px;display:block;">
+        <a href="../" class="nav-brand" aria-label="WeRun Consulting home">
+          <img src="../assets/logo-96.png" alt="" width="42" height="42" style="border-radius:9px;display:block;">
           <span class="nav-brand-text"><span class="brand-name">WeRun</span><span class="brand-sub">Consulting</span></span>
         </a>
-        <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
-        <nav class="nav-menu">
-          <a href="../index.html" class="navlink">Home</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+        <nav class="nav-menu" id="site-menu" aria-label="Main">
+          <a href="../" class="navlink">Home</a>
           <a href="../services/" class="navlink">Services</a>
           <a href="../about/" class="navlink">About</a>
           <a href="../blog/" class="navlink">Insights</a>
-          <a href="../contact/" class="navlink active">Contact</a>
+          <a href="../contact/" class="navlink active" aria-current="true">Contact</a>
           <a href="../contact/" class="btn btn-primary" style="padding:10px 20px;font-size:13.5px;">Start a conversation</a>
         </nav>
       </div>
     </header>
 
+<main id="main">
+
 <section style="padding:130px 0 40px;">
-  <div class="container" style="max-width:760px;">
+  <div class="container lead">
     <div class="eyebrow" style="margin-bottom:24px;">Get in touch</div>
     <h1 style="font-size:52px;color:var(--text);">Let's talk about what's next.</h1>
     <p class="muted" style="font-size:18px;line-height:1.6;margin-top:26px;max-width:560px;">
@@ -187,32 +190,34 @@
     <form id="contactForm" style="max-width:560px;">
       <div class="name-email">
         <div class="field">
-          <label>Name</label>
-          <input type="text" name="name" placeholder="Your full name" required>
+          <label for="cf-name">Name</label>
+          <input type="text" name="name" id="cf-name" autocomplete="name" placeholder="Your full name" required>
         </div>
         <div class="field">
-          <label>Email</label>
-          <input type="email" name="email" placeholder="you@company.com" required>
+          <label for="cf-email">Email</label>
+          <input type="email" name="email" id="cf-email" autocomplete="email" placeholder="you@company.com" required>
         </div>
       </div>
       <div class="field">
-        <label>Company</label>
-        <input type="text" name="company" placeholder="Company name">
+        <label for="cf-company">Company</label>
+        <input type="text" name="company" id="cf-company" autocomplete="organization" placeholder="Company name">
       </div>
       <div class="field">
-        <label>What are you looking to do?</label>
-        <select name="practice">
+        <label for="cf-practice">What are you looking to do?</label>
+        <select name="practice" id="cf-practice">
+          <option value="Not specified">Select a practice (optional)</option>
           <option>Digital Transformation</option>
           <option>AI &amp; GenAI Consulting</option>
           <option>Mobile App Development</option>
           <option>Cloud, Data &amp; Enterprise Platforms</option>
           <option>Digital Marketing &amp; Advertising</option>
+          <option>Managed Services &amp; Support</option>
           <option>Not sure yet</option>
         </select>
       </div>
       <div class="field">
-        <label>Message</label>
-        <textarea name="message" rows="5" placeholder="A little about your project or challenge" required></textarea>
+        <label for="cf-message">Message</label>
+        <textarea name="message" id="cf-message" rows="5" placeholder="A little about your project or challenge" required></textarea>
       </div>
       <div class="g-recaptcha" data-sitekey="6Ldy2u4qAAAAAI_14Fp3Mmk5fAiGzfgdffP91o9H" style="margin-bottom:20px;"></div>
       <button type="submit" class="btn btn-primary send-btn" data-state="idle">
@@ -265,28 +270,40 @@
   </div>
 </section>
 
+</main>
+
     <footer class="site-footer">
       <div class="container">
         <div class="footer-top">
           <div style="max-width:320px;">
             <div class="footer-brand">
-              <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="26" height="26" style="border-radius:6px;display:block;">
+              <img src="../assets/logo-96.png" alt="" width="26" height="26" style="border-radius:6px;display:block;">
               <span>WeRun Consulting</span>
             </div>
             <p class="muted" style="font-size:14px;margin-top:14px;line-height:1.6;">Digital, AI &amp; Cloud Transformation Consulting.<br>Melbourne, Australia.</p>
           </div>
           <div class="footer-cols">
             <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Practices</div>
+              <a href="../services/digital-transformation.html">Digital Transformation</a>
+              <a href="../services/ai-genai-consulting.html">AI &amp; GenAI</a>
+              <a href="../services/mobile-app-development.html">Mobile Apps</a>
+              <a href="../services/cloud-data-enterprise-platforms.html">Cloud, Data &amp; Platforms</a>
+              <a href="../services/digital-marketing-advertising.html">Marketing &amp; Advertising</a>
+              <a href="../services/managed-services-support.html">Managed Services</a>
+            </div>
+            <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Site</div>
-              <a href="../index.html">Home</a>
+              <a href="../">Home</a>
               <a href="../services/">Services</a>
               <a href="../about/">About</a>
+              <a href="../case-studies/">Case studies</a>
               <a href="../blog/">Insights</a>
               <a href="../contact/">Contact</a>
             </div>
             <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Contact</div>
-              <span>info@werunconsulting.com</span>
+              <a href="mailto:info@werunconsulting.com">info@werunconsulting.com</a>
               <a href="https://www.linkedin.com/company/werunconsulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
@@ -303,17 +320,21 @@
     </footer>
 
 <script>
-  const navToggle = document.querySelector('.nav-toggle');
-  const navMenu = document.querySelector('.nav-menu');
-  if (navToggle && navMenu) {
-    navToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
-    navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      if (window.innerWidth <= 860) navMenu.classList.remove('active');
-    }));
-  }
-
   const contactForm = document.getElementById('contactForm');
   const sendBtn = contactForm.querySelector('.send-btn');
+
+  // Arriving from a practice page (?practice=ai) preselects that practice.
+  const practiceNames = {
+    digital: 'Digital Transformation',
+    ai: 'AI & GenAI Consulting',
+    mobile: 'Mobile App Development',
+    cloud: 'Cloud, Data & Enterprise Platforms',
+    marketing: 'Digital Marketing & Advertising',
+    managed: 'Managed Services & Support'
+  };
+  const fromPractice = practiceNames[new URLSearchParams(location.search).get('practice')];
+  if (fromPractice) contactForm.querySelector('select[name="practice"]').value = fromPractice;
+
   const formStatus = document.getElementById('formStatus');
   const MIN_SENDING_MS = 700; // keep the spinner up long enough to read as a transition
 
@@ -362,7 +383,7 @@
         setTimeout(() => setSendState('idle'), 3200);
       }), (error) => minDelay.then(() => {
         setSendState('idle');
-        showStatus('Failed to send message: ' + ((error && error.text) || 'please try again.'), true);
+        showStatus('Failed to send message: ' + ((error && error.text) || 'please try again') + '. You can also email info@werunconsulting.com.', true);
         grecaptcha.reset();
       }));
   });

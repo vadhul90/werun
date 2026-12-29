@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Insights & Case Studies | WeRun Consulting</title>
+    <title>Insights &amp; Technical Guides | WeRun Consulting</title>
     <meta name="description" content="Cloud release notes, technical guides, and case studies from WeRun Consulting - across EPM, mobile, cloud and AI.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="Insights &amp; Case Studies">
+    <meta property="og:title" content="Insights &amp; Technical Guides">
     <meta property="og:description" content="Cloud release notes, technical guides, and case studies from WeRun Consulting - across EPM, mobile, cloud and AI.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
@@ -16,359 +16,358 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="../styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <style>
-        /* Search Bar Styling */
-        .search-container {
-            position: relative;
-            max-width: 600px;
-            margin: 2rem auto;
-            text-align: center;
-        }
-        .search-input {
-            width: 100%;
-            padding: 1rem 3rem 1rem 1rem;
-            border: 2px solid var(--primary);
-            border-radius: 5px;
-            background: var(--light);
-            color: var(--dark);
-            font-size: 1rem;
-            transition: var(--transition);
-        }
-        .search-input:focus {
-            border-color: var(--secondary);
-            background: white;
-            outline: none;
-        }
-        .search-icon {
-            position: absolute;
-            right: 1rem;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--primary);
-            font-size: 1.2rem;
-        }
-        .search-results {
-            display: none; /* Hidden by default, shown via JS */
-            margin-top: 1rem;
-        }
-        .search-results .blog-card {
-            margin-bottom: 1rem;
-        }
-        /* Show More Button Styling */
-        .show-more-container {
-            text-align: center;
-            margin: 2rem 0;
-        }
-        .show-more-btn {
-            padding: 0.75rem 1.5rem;
-            background: var(--primary);
-            color: white;
-            border: none;
-            border-radius: 5px;
-            font-size: 1rem;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-        .show-more-btn:hover {
-            background: var(--secondary);
-        }
-
-        /* Case Studies */
-        .case-studies-section { padding: 30px 2rem 70px; background: var(--bg); }
-        .case-studies-inner { max-width: 1200px; margin: 0 auto; }
-        .case-studies-head { text-align: center; max-width: 640px; margin: 0 auto 48px; }
-        .case-studies-head h2 { font-size: 2rem; color: var(--text); font-weight: 400; margin: 14px 0 16px; }
-        .case-study-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.75rem; }
-        .case-study-card { display: flex; flex-direction: column; gap: 14px; border-radius: 4px; }
-        .case-study-card .category { align-self: flex-start; }
-        .case-study-card h3 { color: var(--text); font-size: 1.25rem; font-weight: 500; margin: 0; }
-        .case-study-card p { color: var(--muted); font-size: 0.95rem; line-height: 1.6; margin: 0; flex-grow: 1; }
-        .case-study-card .read-more { margin-top: 0; }
-        .case-study-card .no-link-note { color: var(--muted); font-size: 0.82rem; font-style: italic; }
-
-        /* Content-type filter pills */
-        .filter-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 24px 0 44px; }
-        .filter-pill {
-            padding: 8px 18px;
-            border-radius: 999px;
-            border: 1px solid var(--border);
-            background: transparent;
-            color: var(--muted);
-            font-size: 13.5px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-        .filter-pill:hover { border-color: var(--accent); color: var(--text); }
-        .filter-pill.active { background: var(--accent); border-color: var(--accent); color: oklch(15% 0.02 250); }
-
-        .section-head-center { text-align: center; margin-bottom: 8px; }
-        .section-head-center h2 { font-size: 2rem; color: var(--text); font-weight: 400; margin: 14px 0 0; }
-
-        @media (max-width: 768px) {
-            .search-container {
-                margin: 1rem;
-            }
-            .search-input {
-                font-size: 0.9rem;
-            }
-            .show-more-btn {
-                font-size: 0.9rem;
-                padding: 0.5rem 1rem;
-            }
-        }
-    </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="apple-touch-icon" href="../assets/logo-icon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
         <header class="nav">
       <div class="container">
-        <a href="../index.html" class="nav-brand">
-          <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="42" height="42" style="border-radius:9px;display:block;">
+        <a href="../" class="nav-brand" aria-label="WeRun Consulting home">
+          <img src="../assets/logo-96.png" alt="" width="42" height="42" style="border-radius:9px;display:block;">
           <span class="nav-brand-text"><span class="brand-name">WeRun</span><span class="brand-sub">Consulting</span></span>
         </a>
-        <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
-        <nav class="nav-menu">
-          <a href="../index.html" class="navlink">Home</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+        <nav class="nav-menu" id="site-menu" aria-label="Main">
+          <a href="../" class="navlink">Home</a>
           <a href="../services/" class="navlink">Services</a>
           <a href="../about/" class="navlink">About</a>
-          <a href="../blog/" class="navlink active">Insights</a>
+          <a href="../blog/" class="navlink active" aria-current="true">Insights</a>
           <a href="../contact/" class="navlink">Contact</a>
           <a href="../contact/" class="btn btn-primary" style="padding:10px 20px;font-size:13.5px;">Start a conversation</a>
         </nav>
       </div>
     </header>
-    <!-- Navbar with Hamburger -->
 
+<main id="main">
 
-    <!-- Hero Section with Search -->
-    <section class="hero">
-        <h1><i class="fas fa-lightbulb"></i> Insights</h1>
-        <p>Cloud release notes, technical guides, and case studies from what we've actually shipped - across EPM, mobile, cloud and AI.</p>
-        <div class="search-container">
-            <input type="text" class="search-input" placeholder="Search articles..." id="searchInput">
-            <i class="fas fa-search search-icon"></i>
-        </div>
-    </section>
+<section style="padding:130px 0 90px;">
+  <div class="container lead">
+    <h1 style="font-size:56px;color:var(--text);">Insights and technical guides.</h1>
+    <p class="muted" style="font-size:18px;line-height:1.6;margin-top:28px;max-width:620px;">Oracle EPM Cloud updates, hands-on Groovy guides, and case studies from the products we have built and shipped ourselves.</p>
+  </div>
+</section>
 
-    <!-- Case Studies -->
-    <section class="case-studies-section" id="caseStudiesSection">
-      <div class="case-studies-inner">
-        <div class="case-studies-head">
-          <div class="eyebrow">Case studies</div>
-          <h2>Built and shipped by WeRun</h2>
-          <p class="muted">Beyond EPM, we design and build our own products end to end. A look at what we've taken from idea to the App Store and Google Play.</p>
-        </div>
-        <div class="case-study-grid">
+<section class="section" style="background:var(--bg-deep);padding:90px 0;" id="case-studies">
+  <div class="container">
+    <h2 style="font-size:36px;color:var(--text);margin-bottom:40px;">Built and shipped by WeRun.</h2>
+    <div style="display:grid;grid-template-columns:repeat(4, minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);">
+      <a href="../case-studies/snicko.html" class="card-link" style="background:var(--bg-deep);padding:32px 28px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Snicko</h3>
+        <p class="muted" style="font-size:14.5px;line-height:1.6;margin-top:10px;">A daily cricket player-guessing game across four formats, for iOS and Android.</p>
+        <span style="font-size:13.5px;font-weight:600;margin-top:14px;display:inline-block;color:var(--accent);">Read case study &rarr;</span>
+      </a>
+      <a href="../case-studies/striqer.html" class="card-link" style="background:var(--bg-deep);padding:32px 28px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Striqer</h3>
+        <p class="muted" style="font-size:14.5px;line-height:1.6;margin-top:10px;">Four daily soccer puzzles covering stats, clubs, tiles and Draft War.</p>
+        <span style="font-size:13.5px;font-weight:600;margin-top:14px;display:inline-block;color:var(--accent);">Read case study &rarr;</span>
+      </a>
+      <a href="../case-studies/suvai.html" class="card-link" style="background:var(--bg-deep);padding:32px 28px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Suvai</h3>
+        <p class="muted" style="font-size:14.5px;line-height:1.6;margin-top:10px;">A recipe app with AI-generated meal plans, over 5,000 recipes and Instacart ordering.</p>
+        <span style="font-size:13.5px;font-weight:600;margin-top:14px;display:inline-block;color:var(--accent);">Read case study &rarr;</span>
+      </a>
+      <a href="../case-studies/epm-slice.html" class="card-link" style="background:var(--bg-deep);padding:32px 28px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">EPM Slice</h3>
+        <p class="muted" style="font-size:14.5px;line-height:1.6;margin-top:10px;">Our iOS companion app for Oracle EPM practitioners, with offline games and guides.</p>
+        <span style="font-size:13.5px;font-weight:600;margin-top:14px;display:inline-block;color:var(--accent);">Read case study &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
 
-          <div class="card case-study-card">
-            <span class="category service">Case Study · Mobile</span>
-            <h3>Snicko</h3>
-            <p>A daily cricket player-guessing game for iOS and Android. Each day, a mystery cricketer is selected across four formats, and players get up to seven guesses to identify them.</p>
-            <a href="../case-studies/snicko.html" class="read-more">Read case study →</a>
-          </div>
-
-          <div class="card case-study-card">
-            <span class="category service">Case Study · Mobile</span>
-            <h3>Striqer</h3>
-            <p>Four daily soccer puzzles covering stats, clubs, tiles, and Draft War - a fresh challenge every day for iOS and Android football fans.</p>
-            <a href="../case-studies/striqer.html" class="read-more">Read case study →</a>
-          </div>
-
-          <div class="card case-study-card">
-            <span class="category service">Case Study · Mobile</span>
-            <h3>Suvai</h3>
-            <p>A recipe app that helps you master your kitchen with AI-generated meal plans, over 5,000 recipes, recipe collections, and Instacart integration for grocery ordering.</p>
-            <a href="../case-studies/suvai.html" class="read-more">Read case study →</a>
-          </div>
-
-          <div class="card case-study-card">
-            <span class="category epm">Case Study · EPM</span>
-            <h3>EPM Slice</h3>
-            <p>Our own iOS companion app for EPM consulting - offline games, blog access, community Q&amp;A, and insights, built for Oracle EPM practitioners on the go.</p>
-            <a href="../case-studies/epm-slice.html" class="read-more">Read case study →</a>
-          </div>
-
-        </div>
+<section class="section" id="articles">
+  <div class="container">
+    <h2 style="font-size:36px;color:var(--text);margin-bottom:32px;">Articles and updates.</h2>
+    <div class="insight-tools" id="insightTools" hidden>
+      <div class="filter-pills" role="group" aria-label="Filter articles by type">
+        <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-pill" data-filter="epm" aria-pressed="false">Technical guides</button>
+        <button type="button" class="filter-pill" data-filter="update" aria-pressed="false">Cloud updates</button>
       </div>
-    </section>
+      <div class="insight-search">
+        <input type="search" id="searchInput" placeholder="Search articles" aria-label="Search articles">
+      </div>
+    </div>
+    <ul class="insight-list" id="insightList">
+      <li data-kind="update">
+        <a href="epm-25.04-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPM April 2025 Updates</h3>
+            <p>Explore the April 2025 Oracle EPM Cloud release, including planning enhancements and integration improvements.</p>
+          </div>
+          <span class="insight-date">April 2025</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-25.03-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS 25.03 Updates</h3>
+            <p>Enhanced dashboards and analytics integration in the March 2025 release.</p>
+          </div>
+          <span class="insight-date">March 2025</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-25.02-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Planning 25.02 Updates</h3>
+            <p>Security and usability enhancements in the February 2025 release.</p>
+          </div>
+          <span class="insight-date">February 2025</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-25.01-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Planning 25.01 Updates</h3>
+            <p>AI goal suggestions and new workflow templates in the January 2025 release.</p>
+          </div>
+          <span class="insight-date">January 2025</span>
+        </a>
+      </li>
+      <li data-kind="epm">
+        <a href="groovy-udaFunctions.html">
+          <span class="insight-kind">Technical guide</span>
+          <div>
+            <h3>Managing User-defined Attributes (UDA) in Groovy</h3>
+            <p>A concise guide to managing UDAs in Groovy scripts - add, remove, replace and edit.</p>
+          </div>
+          <span class="insight-date">January 2025</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.12-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.12 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for December 2024.</p>
+          </div>
+          <span class="insight-date">December 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.11-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.11 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for November 2024.</p>
+          </div>
+          <span class="insight-date">November 2024</span>
+        </a>
+      </li>
+      <li data-kind="epm">
+        <a href="groovy-gridBuilder.html">
+          <span class="insight-kind">Technical guide</span>
+          <div>
+            <h3>Using Grid Builders in Groovy</h3>
+            <p>A practical guide to building data grids with Groovy scripting in EPBCS.</p>
+          </div>
+          <span class="insight-date">November 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.10-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.10 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for October 2024.</p>
+          </div>
+          <span class="insight-date">October 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.09-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.09 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for September 2024.</p>
+          </div>
+          <span class="insight-date">September 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.08-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.08 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for August 2024.</p>
+          </div>
+          <span class="insight-date">August 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.07-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.07 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for July 2024.</p>
+          </div>
+          <span class="insight-date">July 2024</span>
+        </a>
+      </li>
+      <li data-kind="epm">
+        <a href="groovy-getEval.html">
+          <span class="insight-kind">Technical guide</span>
+          <div>
+            <h3>Using getEvaluatedMembers in Groovy</h3>
+            <p>Resolving dynamic member sets at runtime in business rules with getEvaluatedMembers.</p>
+          </div>
+          <span class="insight-date">July 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.06-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.06 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for June 2024.</p>
+          </div>
+          <span class="insight-date">June 2024</span>
+        </a>
+      </li>
+      <li data-kind="epm">
+        <a href="groovy-updateMeta.html">
+          <span class="insight-kind">Technical guide</span>
+          <div>
+            <h3>Managing Metadata Updates in EPM Cloud with Groovy</h3>
+            <p>A concise cheatsheet for scripted approaches to keeping dimension metadata in sync.</p>
+          </div>
+          <span class="insight-date">June 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.05-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.05 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for May 2024.</p>
+          </div>
+          <span class="insight-date">May 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.04-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.04 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for April 2024.</p>
+          </div>
+          <span class="insight-date">April 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.03-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.03 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for March 2024.</p>
+          </div>
+          <span class="insight-date">March 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.02-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.02 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for February 2024.</p>
+          </div>
+          <span class="insight-date">February 2024</span>
+        </a>
+      </li>
+      <li data-kind="update">
+        <a href="epm-24.01-update.html">
+          <span class="insight-kind">Cloud update</span>
+          <div>
+            <h3>EPBCS &amp; Sales Planning 24.01 Updates</h3>
+            <p>Detailed analysis of Oracle EPM Cloud updates for January 2024.</p>
+          </div>
+          <span class="insight-date">January 2024</span>
+        </a>
+      </li>
+    </ul>
+    <p class="insight-status" id="insightStatus" role="status"></p>
+    <div style="margin-top:20px;"><button type="button" class="btn btn-secondary" id="showMore" hidden>Show all articles</button></div>
+  </div>
+</section>
 
-    <!-- Blog Previews -->
-    <section class="blog-container">
-        <div class="section-head-center">
-          <div class="eyebrow">Articles &amp; updates</div>
-          <h2>Cloud releases and technical guides</h2>
-        </div>
-        <div class="filter-pills">
-          <button class="filter-pill active" data-filter="all">All</button>
-          <button class="filter-pill" data-filter="update">Cloud Updates</button>
-          <button class="filter-pill" data-filter="epm">Technical Guides</button>
-        </div>
-        <div class="blog-preview" id="blogPreview"></div>
-        <div class="show-more-container" id="showMoreContainer">
-            <button class="show-more-btn" id="showMoreBtn">Show More</button>
-        </div>
-        <div class="search-results" id="searchResults"></div>
-    </section>
+<script>
+  // The list is plain HTML; this adds filtering, search and a shorter first view.
+  (function () {
+    const items = [...document.querySelectorAll('#insightList li')];
+    const search = document.getElementById('searchInput');
+    const pills = [...document.querySelectorAll('.filter-pill')];
+    const status = document.getElementById('insightStatus');
+    const more = document.getElementById('showMore');
+    const FIRST = 8;
+    let filter = 'all', expanded = false;
 
-    <!-- Footer -->
+    function render() {
+      const q = search.value.trim().toLowerCase();
+      const matches = items.filter(li => (filter === 'all' || li.dataset.kind === filter) && li.textContent.toLowerCase().includes(q));
+      const visible = expanded || q ? matches : matches.slice(0, FIRST);
+      items.forEach(li => { li.hidden = !visible.includes(li); });
+      more.hidden = visible.length === matches.length;
+      status.textContent = matches.length ? `Showing ${visible.length} of ${matches.length} articles` : 'No articles match. Try a shorter search or a different filter.';
+    }
 
+    pills.forEach(p => p.addEventListener('click', () => {
+      filter = p.dataset.filter;
+      expanded = false;
+      pills.forEach(o => o.setAttribute('aria-pressed', String(o === p)));
+      render();
+    }));
+    search.addEventListener('input', render);
+    more.addEventListener('click', () => { expanded = true; render(); });
+    document.getElementById('insightTools').hidden = false;
+    render();
+  })();
+</script>
 
-    <!-- Search, Filter, Pagination JavaScript -->
-    <script>
-        const blogPosts = [
-            { title: "EPM April 2025 Updates", category: "update", date: "April 2025", summary: "Explore the April 2025 Oracle EPM Cloud release, including planning enhancements and integration improvements.", url: "epm-25.04-update.html" },
-            { title: "EPBCS 25.03 Updates", category: "update", date: "March 2025", summary: "Enhanced dashboards and analytics integration in the March 2025 release.", url: "epm-25.03-update.html" },
-            { title: "EPBCS & Planning 25.02 Updates", category: "update", date: "February 2025", summary: "Security and usability enhancements in the February 2025 release.", url: "epm-25.02-update.html" },
-            { title: "EPBCS & Planning 25.01 Updates", category: "update", date: "January 2025", summary: "AI goal suggestions and new workflow templates in the January 2025 release.", url: "epm-25.01-update.html" },
-            { title: "Managing User-defined Attributes (UDA) in Groovy", category: "epm", date: "January 2025", summary: "A concise guide to managing UDAs in Groovy scripts - add, remove, replace and edit.", url: "groovy-udaFunctions.html" },
-            { title: "EPBCS & Sales Planning 24.12 Updates", category: "update", date: "December 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for December 2024.", url: "epm-24.12-update.html" },
-            { title: "EPBCS & Sales Planning 24.11 Updates", category: "update", date: "November 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for November 2024.", url: "epm-24.11-update.html" },
-            { title: "Using Grid Builders in Groovy", category: "epm", date: "November 2024", summary: "A practical guide to building data grids with Groovy scripting in EPBCS.", url: "groovy-gridBuilder.html" },
-            { title: "EPBCS & Sales Planning 24.10 Updates", category: "update", date: "October 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for October 2024.", url: "epm-24.10-update.html" },
-            { title: "EPBCS & Sales Planning 24.09 Updates", category: "update", date: "September 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for September 2024.", url: "epm-24.09-update.html" },
-            { title: "EPBCS & Sales Planning 24.08 Updates", category: "update", date: "August 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for August 2024.", url: "epm-24.08-update.html" },
-            { title: "EPBCS & Sales Planning 24.07 Updates", category: "update", date: "July 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for July 2024.", url: "epm-24.07-update.html" },
-            { title: "Using getEvaluatedMembers in Groovy", category: "epm", date: "July 2024", summary: "Resolving dynamic member sets at runtime in business rules with getEvaluatedMembers.", url: "groovy-getEval.html" },
-            { title: "EPBCS & Sales Planning 24.06 Updates", category: "update", date: "June 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for June 2024.", url: "epm-24.06-update.html" },
-            { title: "Managing Metadata Updates in EPM Cloud with Groovy", category: "epm", date: "June 2024", summary: "A concise cheatsheet for scripted approaches to keeping dimension metadata in sync.", url: "groovy-updateMeta.html" },
-            { title: "EPBCS & Sales Planning 24.05 Updates", category: "update", date: "May 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for May 2024.", url: "epm-24.05-update.html" },
-            { title: "EPBCS & Sales Planning 24.04 Updates", category: "update", date: "April 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for April 2024.", url: "epm-24.04-update.html" },
-            { title: "EPBCS & Sales Planning 24.03 Updates", category: "update", date: "March 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for March 2024.", url: "epm-24.03-update.html" },
-            { title: "Automating Data Loads in EPBCS", category: "epm", date: "March 2024", summary: "Learn how to streamline your EPM processes with Groovy scripts.", url: "post1.html" },
-            { title: "EPBCS & Sales Planning 24.02 Updates", category: "update", date: "February 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for February 2024.", url: "epm-24.02-update.html" },
-            { title: "EPBCS & Sales Planning 24.01 Updates", category: "update", date: "January 2024", summary: "Detailed analysis of Oracle EPM Cloud updates for January 2024.", url: "epm-24.01-update.html" }
-        ];
+</main>
 
-        const searchInput = document.getElementById('searchInput');
-        const blogPreview = document.getElementById('blogPreview');
-        const searchResults = document.getElementById('searchResults');
-        const showMoreBtn = document.getElementById('showMoreBtn');
-        const showMoreContainer = document.getElementById('showMoreContainer');
-        const filterButtons = document.querySelectorAll('.filter-pill');
-        const caseStudiesSection = document.getElementById('caseStudiesSection');
-
-        const postsPerPage = 8;
-        let visiblePosts = postsPerPage;
-        let activeFilter = 'all';
-
-        function categoryLabel(cat) {
-            return cat === 'update' ? 'Cloud Update' : 'Technical Guide';
-        }
-
-        function cardHTML(post) {
-            return `
-                <div class="post-meta">
-                    <span class="category ${post.category}">${categoryLabel(post.category)}</span>
-                    <span class="date">${post.date}</span>
-                </div>
-                <h3>${post.title}</h3>
-                <p>${post.summary}</p>
-                <a href="${post.url}" class="read-more">Read More →</a>
-            `;
-        }
-
-        function filteredPosts() {
-            return activeFilter === 'all' ? blogPosts : blogPosts.filter(p => p.category === activeFilter);
-        }
-
-        // Render the grid up to the current pagination cutoff, respecting the active filter
-        function renderGrid() {
-            const posts = filteredPosts();
-            blogPreview.innerHTML = '';
-            posts.slice(0, visiblePosts).forEach(post => {
-                const card = document.createElement('div');
-                card.className = 'blog-card';
-                card.innerHTML = cardHTML(post);
-                blogPreview.appendChild(card);
-            });
-            showMoreContainer.style.display = visiblePosts < posts.length ? 'block' : 'none';
-        }
-
-        renderGrid();
-
-        showMoreBtn.addEventListener('click', () => {
-            visiblePosts += postsPerPage;
-            renderGrid();
-        });
-
-        filterButtons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                filterButtons.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                activeFilter = btn.dataset.filter;
-                visiblePosts = postsPerPage;
-                searchInput.value = '';
-                blogPreview.style.display = 'grid';
-                searchResults.style.display = 'none';
-                if (caseStudiesSection) caseStudiesSection.style.display = '';
-                renderGrid();
-            });
-        });
-
-        // Search functionality (searches all articles regardless of the active filter)
-        searchInput.addEventListener('input', function() {
-            const query = this.value.trim().toLowerCase();
-            if (query === '') {
-                blogPreview.style.display = 'grid';
-                searchResults.style.display = 'none';
-                if (caseStudiesSection) caseStudiesSection.style.display = '';
-                renderGrid();
-                return;
-            }
-
-            const results = blogPosts.filter(post =>
-                post.title.toLowerCase().includes(query) ||
-                post.summary.toLowerCase().includes(query) ||
-                post.category.toLowerCase().includes(query)
-            );
-
-            if (caseStudiesSection) caseStudiesSection.style.display = 'none';
-            blogPreview.style.display = 'none';
-            searchResults.style.display = 'block';
-            showMoreContainer.style.display = 'none'; // Hide Show More during search
-            searchResults.innerHTML = '';
-
-            if (results.length === 0) {
-                searchResults.innerHTML = '<p>No results found.</p>';
-            } else {
-                results.forEach(post => {
-                    const card = document.createElement('div');
-                    card.className = 'blog-card';
-                    card.innerHTML = cardHTML(post);
-                    searchResults.appendChild(card);
-                });
-            }
-        });
-    </script>
-        <footer class="site-footer">
+    <footer class="site-footer">
       <div class="container">
         <div class="footer-top">
           <div style="max-width:320px;">
             <div class="footer-brand">
-              <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="26" height="26" style="border-radius:6px;display:block;">
+              <img src="../assets/logo-96.png" alt="" width="26" height="26" style="border-radius:6px;display:block;">
               <span>WeRun Consulting</span>
             </div>
             <p class="muted" style="font-size:14px;margin-top:14px;line-height:1.6;">Digital, AI &amp; Cloud Transformation Consulting.<br>Melbourne, Australia.</p>
           </div>
           <div class="footer-cols">
             <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Practices</div>
+              <a href="../services/digital-transformation.html">Digital Transformation</a>
+              <a href="../services/ai-genai-consulting.html">AI &amp; GenAI</a>
+              <a href="../services/mobile-app-development.html">Mobile Apps</a>
+              <a href="../services/cloud-data-enterprise-platforms.html">Cloud, Data &amp; Platforms</a>
+              <a href="../services/digital-marketing-advertising.html">Marketing &amp; Advertising</a>
+              <a href="../services/managed-services-support.html">Managed Services</a>
+            </div>
+            <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Site</div>
-              <a href="../index.html">Home</a>
+              <a href="../">Home</a>
               <a href="../services/">Services</a>
               <a href="../about/">About</a>
+              <a href="../case-studies/">Case studies</a>
               <a href="../blog/">Insights</a>
               <a href="../contact/">Contact</a>
             </div>
             <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Contact</div>
-              <span>info@werunconsulting.com</span>
+              <a href="mailto:info@werunconsulting.com">info@werunconsulting.com</a>
               <a href="https://www.linkedin.com/company/werunconsulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
@@ -384,17 +383,5 @@
       </div>
     </footer>
 
-<script>
-  (function(){
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-    if (navToggle && navMenu) {
-      navToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
-      navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-        if (window.innerWidth <= 860) navMenu.classList.remove('active');
-      }));
-    }
-  })();
-</script>
 </body>
 </html>

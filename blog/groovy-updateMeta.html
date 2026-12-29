@@ -3,20 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Managing Metadata Updates in EPM Cloud with Groovy: A Cheatsheet | WeRun Consulting Blog</title>
-    <meta name="description" content="Learn how to automate metadata updates in Oracle EPM Cloud using Groovy and CSV files with this WeRun Consulting cheatsheet. Includes aliases, descriptions, bulk updates, and adding new members.">
+    <title>Managing Metadata Updates in EPM Cloud with Groovy | WeRun Consulting</title>
+    <meta name="description" content="A concise cheatsheet for scripted approaches to keeping dimension metadata in sync. A Groovy guide for Oracle EPM Cloud from WeRun Consulting.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/groovy-updateMeta.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="Managing Metadata Updates in EPM Cloud with Groovy: A Cheatsheet">
-    <meta property="og:description" content="Learn how to automate metadata updates in Oracle EPM Cloud using Groovy and CSV files with this WeRun Consulting cheatsheet. Includes aliases, descriptions, bulk updates, and adding new members.">
+    <meta property="og:title" content="Managing Metadata Updates in EPM Cloud with Groovy">
+    <meta property="og:description" content="A concise cheatsheet for scripted approaches to keeping dimension metadata in sync. A Groovy guide for Oracle EPM Cloud from WeRun Consulting.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/groovy-updateMeta.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="../styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
     <style>
         .blog-container { 
@@ -164,37 +163,44 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="apple-touch-icon" href="../assets/logo-icon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "Managing Metadata Updates in EPM Cloud with Groovy: A Cheatsheet", "item": "https://www.werunconsulting.com/blog/groovy-updateMeta.html"}]}</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
         <header class="nav">
       <div class="container">
-        <a href="../index.html" class="nav-brand">
-          <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="42" height="42" style="border-radius:9px;display:block;">
+        <a href="../" class="nav-brand" aria-label="WeRun Consulting home">
+          <img src="../assets/logo-96.png" alt="" width="42" height="42" style="border-radius:9px;display:block;">
           <span class="nav-brand-text"><span class="brand-name">WeRun</span><span class="brand-sub">Consulting</span></span>
         </a>
-        <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
-        <nav class="nav-menu">
-          <a href="../index.html" class="navlink">Home</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+        <nav class="nav-menu" id="site-menu" aria-label="Main">
+          <a href="../" class="navlink">Home</a>
           <a href="../services/" class="navlink">Services</a>
           <a href="../about/" class="navlink">About</a>
-          <a href="../blog/" class="navlink active">Insights</a>
+          <a href="../blog/" class="navlink active" aria-current="true">Insights</a>
           <a href="../contact/" class="navlink">Contact</a>
           <a href="../contact/" class="btn btn-primary" style="padding:10px 20px;font-size:13.5px;">Start a conversation</a>
         </nav>
       </div>
     </header>
-    
-    <section class="hero" id="home">
-        <h1>WeRun Consulting</h1>
-        <p>In this <strong>Groovy scripting tutorial</strong>, we’ll automate <code>metadata updates</code> in <strong>EPM Cloud</strong> using CSV files.</p>
-        <a href="index.html" class="button">Back to Insights</a>
-    </section>
+
+<main id="main">
+
+<section class="post-head">
+  <div class="container">
+    <a href="./" class="back-link">&larr; All insights</a>
+    <div class="eyebrow">Technical guide &middot; June 2024</div>
+    <h1>Managing Metadata Updates in EPM Cloud with Groovy</h1>
+    <p class="muted">A concise cheatsheet for scripted approaches to keeping dimension metadata in sync.</p>
+  </div>
+</section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <h1>Managing Metadata Updates in EPM Cloud with Groovy: A Cheatsheet</h1>
             <p>Published: June 19, 2024 | By WeRun Consulting</p>
             <p>Metadata in Oracle EPM Cloud defines the structure of dimensions and members—properties like aliases, descriptions, and UDAs. This cheatsheet demonstrates how to automate updates using Groovy and CSV files with <code>csvIterator()</code>, leveraging the <code>Dimension</code> and <code>Member</code> classes. Builds on our <a href="groovy-udaFunctions.html">UDA Management guide</a>.</p>
 
@@ -219,8 +225,8 @@ Dimension entityDim = operation.application.getDimension("Entity", cube)
 
 // CSV file details
 String csvFileName = "EntityUpdates.csv" // Format: MemberName,Alias
-List<String> errors = new ArrayList<String>()
-List<String> updates = new ArrayList<String>()
+List&lt;String&gt; errors = new ArrayList&lt;String&gt;()
+List&lt;String&gt; updates = new ArrayList&lt;String&gt;()
 
 // Parse CSV with csvIterator
 Iterator csvIter = csvIterator(csvFileName)
@@ -240,9 +246,9 @@ csvIter.eachWithIndex { String[] row, int idx ->
             updates.add("Row " + (idx + 1) + ": " + memberName + " already has alias " + alias + " - skipped")
         } else {
             // Update alias
-            Map<String, Object> memberMap = member.toMap()
+            Map&lt;String, Object&gt; memberMap = member.toMap()
             memberMap.put("Alias: Default", alias)
-            entityDim.saveMember(memberMap as Map<String, Object>)
+            entityDim.saveMember(memberMap as Map&lt;String, Object&gt;)
             updates.add("Row " + (idx + 1) + ": Updated " + memberName + " alias to " + alias)
         }
     }
@@ -279,8 +285,8 @@ Dimension productDim = operation.application.getDimension("Product", cube)
 
 // CSV file details
 String csvFileName = "ProductUpdates.csv" // Format: MemberName,Description
-List<String> errors = new ArrayList<String>()
-List<String> updates = new ArrayList<String>()
+List&lt;String&gt; errors = new ArrayList&lt;String&gt;()
+List&lt;String&gt; updates = new ArrayList&lt;String&gt;()
 
 // Parse CSV with csvIterator
 Iterator csvIter = csvIterator(csvFileName)
@@ -300,9 +306,9 @@ csvIter.eachWithIndex { String[] row, int idx ->
             updates.add("Row " + (idx + 1) + ": " + memberName + " already has description " + description + " - skipped")
         } else {
             // Update description
-            Map<String, Object> memberMap = member.toMap()
+            Map&lt;String, Object&gt; memberMap = member.toMap()
             memberMap.put("Description", description)
-            productDim.saveMember(memberMap as Map<String, Object>)
+            productDim.saveMember(memberMap as Map&lt;String, Object&gt;)
             updates.add("Row " + (idx + 1) + ": Updated " + memberName + " description to " + description)
         }
     }
@@ -339,8 +345,8 @@ Dimension entityDim = operation.application.getDimension("Entity", cube)
 
 // CSV file details
 String csvFileName = "EntityBulkUpdates.csv" // Format: MemberName,Alias,UDA
-List<String> errors = new ArrayList<String>()
-List<String> updates = new ArrayList<String>()
+List&lt;String&gt; errors = new ArrayList&lt;String&gt;()
+List&lt;String&gt; updates = new ArrayList&lt;String&gt;()
 
 // Parse CSV with csvIterator
 Iterator csvIter = csvIterator(csvFileName)
@@ -358,10 +364,10 @@ csvIter.eachWithIndex { String[] row, int idx ->
         if (!member) {
             errors.add("Row " + (idx + 1) + ": Member " + memberName + " not found")
         } else {
-            Map<String, Object> memberMap = member.toMap()
+            Map&lt;String, Object&gt; memberMap = member.toMap()
             String currentAlias = memberMap.get("Alias: Default") ?: ""
             String currentUda = memberMap.get("UDA") ?: ""
-            List<String> udaList = new ArrayList<String>()
+            List&lt;String&gt; udaList = new ArrayList&lt;String&gt;()
             if (currentUda) {
                 udaList.addAll(currentUda.split(","))
             }
@@ -379,7 +385,7 @@ csvIter.eachWithIndex { String[] row, int idx ->
                     udaList.add(uda)
                     memberMap.put("UDA", udaList.join(","))
                 }
-                entityDim.saveMember(memberMap as Map<String, Object>)
+                entityDim.saveMember(memberMap as Map&lt;String, Object&gt;)
                 updates.add("Row " + (idx + 1) + ": Updated " + memberName + " - Alias: " + alias + ", UDA: " + uda)
             }
         }
@@ -418,8 +424,8 @@ Dimension entityDim = operation.application.getDimension("Entity", cube)
 
 // CSV file details
 String csvFileName = "EntityUpdate.csv" // Format: MemberName,Parent,Alias,UDA
-List<String> errors = new ArrayList<String>()
-List<String> updates = new ArrayList<String>()
+List&lt;String&gt; errors = new ArrayList&lt;String&gt;()
+List&lt;String&gt; updates = new ArrayList&lt;String&gt;()
 
 // Parse CSV with csvIterator
 Iterator csvIter = csvIterator(csvFileName)
@@ -444,13 +450,13 @@ csvIter.eachWithIndex { String[] row, int idx ->
     }
     
     // Build member properties and save (create or update)
-    Map<String, Object> memberMap = [
+    Map&lt;String, Object&gt; memberMap = [
         "Member": memberName,
         "Parent": parent,
         "Alias: Default": alias,
         "UDA": uda,
         "Data Storage": "Never Share",
-    ] as Map<String, Object>
+    ] as Map&lt;String, Object&gt;
     
     try {
         resourceDim.saveMember(memberMap)
@@ -500,10 +506,10 @@ if (errors.isEmpty()) {
                 <div class="cheat-sheet-title">Log Before and After</div>
                 <div class="cheat-sheet-desc">Track changes for auditing.</div>
                 <pre class="language-groovy line-numbers"><code>Member member = dimension.getMember("East")
-Map<String, Object> map = member.toMap()
+Map&lt;String, Object&gt; map = member.toMap()
 println "Before Alias: " + map.get("Alias: Default")
 map.put("Alias: Default", "New Alias")
-dimension.saveMember(map as Map<String, Object>)
+dimension.saveMember(map as Map&lt;String, Object&gt;)
 println "After Alias: " + map.get("Alias: Default")
                 </code></pre>
             </div>
@@ -517,8 +523,8 @@ println "After Alias: " + map.get("Alias: Default")
 
             <div class="share-section" style="margin-top: 1.5rem; text-align: center;">
                 <p style="font-size: 1rem; color: #444; margin-bottom: 0.75rem;">Share this blog:</p>
-                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.werunconsulting.com/blog/groovy-metadata-update.html" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
-                    <i class="fab fa-linkedin" style="margin-right: 0.5rem;"></i> Share on LinkedIn
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.werunconsulting.com/blog/groovy-updateMeta.html" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 3H3.6a.6.6 0 00-.6.6v16.8c0 .3.3.6.6.6h16.8c.3 0 .6-.3.6-.6V3.6a.6.6 0 00-.6-.6zM8.3 18.3H5.7V9.7h2.6v8.6zM7 8.6a1.5 1.5 0 110-3.1 1.5 1.5 0 010 3.1zm11.3 9.7h-2.6v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2v4.3H10V9.7h2.5v1.2c.4-.7 1.2-1.4 2.5-1.4 2.7 0 3.2 1.8 3.2 4v4.8z"/></svg> Share on LinkedIn
                 </a>
             </div>
 
@@ -528,7 +534,7 @@ println "After Alias: " + map.get("Alias: Default")
                         repo="vadhul90/werun"
                         issue-term="pathname"
                         label="comments"
-                        theme="github-light"
+                        theme="github-dark"
                         crossorigin="anonymous"
                         async>
                 </script>
@@ -536,40 +542,65 @@ println "After Alias: " + map.get("Alias: Default")
         </article>
     </section>
 
+<section class="post-foot">
+  <div class="container">
+    <nav class="post-nav" aria-label="More insights">
+      <a href="epm-24.06-update.html"><span>Newer</span><strong>EPBCS &amp; Sales Planning 24.06 Updates</strong></a>
+      <a href="epm-24.05-update.html"><span>Older</span><strong>EPBCS &amp; Sales Planning 24.05 Updates</strong></a>
+    </nav>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="text-align:center;max-width:760px;margin:0 auto;">
+    <h2 style="font-size:36px;color:var(--text);">Need a hand with Oracle EPM Cloud?</h2>
+    <p class="muted" style="font-size:17px;margin-top:18px;">Talk directly to a senior consultant.</p>
+    <div style="margin-top:32px;">
+      <a href="../contact/?practice=cloud" class="btn btn-primary">Start a conversation</a>
+    </div>
+  </div>
+</section>
+
     
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-groovy.min.js"></script>
-    <script>
-        const hamburger = document.querySelector('.hamburger');
-        const navLinks = document.querySelector('.nav-links');
-        const navLinksAnchors = navLinks.querySelectorAll('a');
-        hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
-        navLinksAnchors.forEach(anchor => anchor.addEventListener('click', () => { if (window.innerWidth <= 768) navLinks.classList.remove('active'); }));
-    </script>
-        <footer class="site-footer">
+
+</main>
+
+    <footer class="site-footer">
       <div class="container">
         <div class="footer-top">
           <div style="max-width:320px;">
             <div class="footer-brand">
-              <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="26" height="26" style="border-radius:6px;display:block;">
+              <img src="../assets/logo-96.png" alt="" width="26" height="26" style="border-radius:6px;display:block;">
               <span>WeRun Consulting</span>
             </div>
             <p class="muted" style="font-size:14px;margin-top:14px;line-height:1.6;">Digital, AI &amp; Cloud Transformation Consulting.<br>Melbourne, Australia.</p>
           </div>
           <div class="footer-cols">
             <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Practices</div>
+              <a href="../services/digital-transformation.html">Digital Transformation</a>
+              <a href="../services/ai-genai-consulting.html">AI &amp; GenAI</a>
+              <a href="../services/mobile-app-development.html">Mobile Apps</a>
+              <a href="../services/cloud-data-enterprise-platforms.html">Cloud, Data &amp; Platforms</a>
+              <a href="../services/digital-marketing-advertising.html">Marketing &amp; Advertising</a>
+              <a href="../services/managed-services-support.html">Managed Services</a>
+            </div>
+            <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Site</div>
-              <a href="../index.html">Home</a>
+              <a href="../">Home</a>
               <a href="../services/">Services</a>
               <a href="../about/">About</a>
+              <a href="../case-studies/">Case studies</a>
               <a href="../blog/">Insights</a>
               <a href="../contact/">Contact</a>
             </div>
             <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Contact</div>
-              <span>info@werunconsulting.com</span>
+              <a href="mailto:info@werunconsulting.com">info@werunconsulting.com</a>
               <a href="https://www.linkedin.com/company/werunconsulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
@@ -585,17 +616,5 @@ println "After Alias: " + map.get("Alias: Default")
       </div>
     </footer>
 
-<script>
-  (function(){
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-    if (navToggle && navMenu) {
-      navToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
-      navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-        if (window.innerWidth <= 860) navMenu.classList.remove('active');
-      }));
-    }
-  })();
-</script>
 </body>
 </html>

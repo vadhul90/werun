@@ -1,102 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPBCS Services | WeRun Consulting</title>
-    <meta name="description" content="Unlock the power of Oracle EPBCS with WeRun Consulting—expert planning, budgeting, and digital transformation solutions">
-    <link rel="canonical" href="https://www.werunconsulting.com/services/epbcs.html">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="EPBCS Services">
-    <meta property="og:description" content="Unlock the power of Oracle EPBCS with WeRun Consulting—expert planning, budgeting, and digital transformation solutions">
-    <meta property="og:url" content="https://www.werunconsulting.com/services/epbcs.html">
-    <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="../styles.css"> <!-- Matches index.html -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <style>
-        .services, .insights, .transformation, .benefits {
-            padding: 3rem 2rem;
-            background: #fff;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .service-card, .insight-card, .benefit-card {
-            padding: 1.5rem;
-            text-align: center;
-            background: #fff;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        .service-card .icon, .insight-card .icon, .benefit-card .icon {
-            font-size: 2rem;
-            color: #e74c3c; /* Red to match homepage */
-            margin-bottom: 1rem;
-        }
-        .service-card h3, .insight-card h3, .benefit-card h3 {
-            font-size: 1.4rem;
-            color: #333;
-            margin-bottom: 1rem;
-        }
-        .service-card p, .insight-card p, .benefit-card p {
-            font-size: 1rem;
-            color: #555;
-            line-height: 1.6;
-            margin-bottom: 1.5rem;
-        }
-        .expertise, .tech-stack {
-            background: #f4f4f4;
-            padding: 3rem 2rem;
-            text-align: center;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .cta {
-            padding: 2rem;
-            text-align: center;
-            background: #fff;
-        }
-        .cta .button {
-            background: #007bff;
-            color: white;
-            padding: 1rem 2rem;
-            font-size: 1.1rem;
-            border-radius: 5px;
-        }
-        .cta .button:hover {
-            background: #0056b3;
-        }
-        @media (max-width: 768px) {
-            .services, .insights, .transformation, .benefits {
-                padding: 2rem 1rem;
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oracle EPBCS &amp; EPM Planning Consulting | WeRun Consulting</title>
+<meta name="description" content="Oracle EPBCS and EPM Cloud Planning consulting: implementation, Groovy scripting, REST integration, driver-based planning, workforce planning and support.">
+<link rel="canonical" href="https://www.werunconsulting.com/services/epbcs.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WeRun Consulting">
+<meta property="og:title" content="Oracle EPBCS &amp; EPM Planning Consulting">
+<meta property="og:description" content="Oracle EPBCS and EPM Cloud Planning consulting: implementation, Groovy scripting, REST integration, driver-based planning, workforce planning and support.">
+<meta property="og:url" content="https://www.werunconsulting.com/services/epbcs.html">
+<meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="apple-touch-icon" href="../assets/logo-icon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Services", "item": "https://www.werunconsulting.com/services/"}, {"@type": "ListItem", "position": 2, "name": "Oracle EPBCS & EPM Planning Consulting", "item": "https://www.werunconsulting.com/services/epbcs.html"}]}</script>
 </head>
 <body>
-        <header class="nav">
+<a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="nav">
       <div class="container">
-        <a href="../index.html" class="nav-brand">
-          <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="42" height="42" style="border-radius:9px;display:block;">
+        <a href="../" class="nav-brand" aria-label="WeRun Consulting home">
+          <img src="../assets/logo-96.png" alt="" width="42" height="42" style="border-radius:9px;display:block;">
           <span class="nav-brand-text"><span class="brand-name">WeRun</span><span class="brand-sub">Consulting</span></span>
         </a>
-        <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
-        <nav class="nav-menu">
-          <a href="../index.html" class="navlink">Home</a>
-          <a href="../services/" class="navlink active">Services</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+        <nav class="nav-menu" id="site-menu" aria-label="Main">
+          <a href="../" class="navlink">Home</a>
+          <a href="../services/" class="navlink active" aria-current="true">Services</a>
           <a href="../about/" class="navlink">About</a>
           <a href="../blog/" class="navlink">Insights</a>
           <a href="../contact/" class="navlink">Contact</a>
@@ -104,159 +45,139 @@
         </nav>
       </div>
     </header>
-    
 
-    <section class="hero" id="home">
-        <h1>Oracle EPBCS Services</h1>
-        <p>Transform your enterprise planning with WeRun Consulting’s Oracle EPBCS solutions—driving efficiency, accuracy, and strategic success in a digital world.</p>
-        <button class="button">Book Free Consultation</button>
-    </section>
+<main id="main">
 
-    <section class="services" id="services">
-        <div class="service-card">
-            <i class="fas fa-cogs icon"></i>
-            <h3>Implementation & Integration</h3>
-            <p>End-to-end EPBCS deployment, integrating with Oracle ERP Cloud, NetSuite, and third-party systems for a seamless, connected planning ecosystem tailored to your business.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-tachometer-alt icon"></i>
-            <h3>Optimization & Automation</h3>
-            <p>Streamline budgeting with automation, refine rules, and train users to cut planning cycles by up to 30%, boosting accuracy and operational agility.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-code icon"></i>
-            <h3>Custom Development</h3>
-            <p>Build bespoke EPBCS solutions with Groovy scripting and REST APIs—custom dashboards, calculations, and integrations to fit your unique needs.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-chart-line icon"></i>
-            <h3>Strategic Planning & Forecasting</h3>
-            <p>Leverage driver-based planning, scenario modeling, and predictive analytics to align financial strategies with long-term goals and market shifts.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-users icon"></i>
-            <h3>Workforce Planning</h3>
-            <p>Optimize headcount and compensation with EPBCS’s Workforce module, integrating with Oracle HCM Cloud for unified HR-financial planning.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-tools icon"></i>
-            <h3>Managed Services & Support</h3>
-            <p>Ensure peak performance with 24/7 support, upgrades, and monitoring—keeping your EPBCS agile, secure, and future-ready.</p>
-        </div>
-    </section>
+<section style="padding:130px 0 90px;">
+  <div class="container lead">
+    <div class="eyebrow" style="margin-bottom:24px;"><a href="./" style="color:inherit;text-decoration:none;">Services</a> &nbsp;/&nbsp; <a href="cloud-data-enterprise-platforms.html" style="color:inherit;text-decoration:none;">Cloud, Data &amp; Enterprise Platforms</a></div>
+    <h1 style="font-size:56px;color:var(--text);">Oracle planning your finance team will actually use.</h1>
+    <p class="muted" style="font-size:18px;line-height:1.6;margin-top:28px;max-width:660px;">Implementation, customization and support for Oracle Enterprise Planning and Budgeting Cloud (EPBCS), now part of Oracle EPM Cloud Planning - from senior, Oracle-certified consultants.</p>
+    <div style="display:flex;gap:20px;margin-top:44px;flex-wrap:wrap;">
+      <a href="../contact/?practice=cloud" class="btn btn-primary">Start a conversation</a>
+      <a href="../blog/" class="btn btn-secondary">Read our technical guides</a>
+    </div>
+  </div>
+</section>
 
-    <section class="insights">
-        <div class="insight-card">
-            <i class="fas fa-lightbulb icon"></i>
-            <h3>Streamlined Processes</h3>
-            <p>EPBCS replaces disjointed spreadsheets with integrated planning, reducing errors by 25% and accelerating decision-making across finance and operations.</p>
-        </div>
-        <div class="insight-card">
-            <i class="fas fa-chart-pie icon"></i>
-            <h3>Enhanced Insights</h3>
-            <p>Real-time data and predictive analytics provide a 360-degree view of performance, enabling proactive strategies and a 20% improvement in forecast accuracy.</p>
-        </div>
-        <div class="insight-card">
-            <i class="fas fa-rocket icon"></i>
-            <h3>Scalable Growth</h3>
-            <p>Cloud-based EPBCS scales with your business, cutting IT overhead by 15% and supporting rapid expansion without compromising control.</p>
-        </div>
-    </section>
+<hr class="hr">
 
-    <section class="transformation">
-        <div class="service-card">
-            <i class="fas fa-cloud icon"></i>
-            <h3>Digital Transformation with EPBCS</h3>
-            <p>EPBCS drives digital transformation by moving planning to the cloud, connecting siloed departments, and leveraging AI-driven insights for a modern, agile enterprise.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-link icon"></i>
-            <h3>Breaking Down Silos</h3>
-            <p>Integrates finance, HR, and operations into a single platform, fostering collaboration and reducing planning time by up to 40%.</p>
-        </div>
-        <div class="service-card">
-            <i class="fas fa-bolt icon"></i>
-            <h3>Accelerating Innovation</h3>
-            <p>With prebuilt modules and custom tools, EPBCS empowers rapid adaptation to market changes, positioning your business as a digital leader.</p>
-        </div>
-    </section>
+<section class="section" style="padding-bottom:90px;">
+  <div class="container">
+    <div style="max-width:640px;margin-bottom:56px;">
+      <h2 style="font-size:36px;color:var(--text);">What we do with EPBCS.</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);">
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Implementation &amp; integration</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">End-to-end deployment, integrated with Oracle ERP Cloud, NetSuite and third-party systems so actuals arrive without manual loads.</p>
+      </div>
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Groovy &amp; REST development</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Custom rules, validations, dashboards and integrations where the standard configuration stops short.</p>
+      </div>
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Driver-based planning &amp; forecasting</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Rolling forecasts, scenario modeling and predictive planning built around the drivers your business really uses.</p>
+      </div>
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Workforce planning</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Headcount and compensation planning in the Workforce module, connected to Oracle HCM Cloud.</p>
+      </div>
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Optimization &amp; automation</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Faster rules, cleaner forms and automated cycles for applications that have grown slow or hard to maintain.</p>
+      </div>
+      <div style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Support after go-live</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">Upgrades, monitoring and administration cover from people who know how the application was built.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <section class="tech-stack">
-        <h2>Where EPBCS Fits in Your Technology Stack</h2>
-        <p>Oracle EPBCS sits at the heart of your enterprise performance management (EPM) layer, bridging operational systems (ERP, HCM, CRM) and analytics tools (OBIEE, Tableau). As a SaaS solution in Oracle EPM Cloud, it integrates seamlessly with Oracle Fusion Cloud and third-party platforms via REST APIs, unifying data flows and enhancing your technology ecosystem for strategic planning.</p>
-    </section>
+<section class="section" style="background:var(--bg-deep);">
+  <div class="container">
+    <h2 style="font-size:36px;color:var(--text);max-width:640px;">Where it fits, and what you get.</h2>
+    <div class="two-col" style="display:grid;grid-template-columns:0.85fr 1fr;gap:56px;align-items:start;margin-top:28px;">
+      <p class="muted" style="font-size:16px;line-height:1.7;">EPBCS sits at the center of the performance management layer. It takes actuals from ERP, HCM and CRM systems, is where plans and forecasts are built, and feeds reporting and analytics tools downstream.</p>
+      <ul class="bullet-list">
+        <li>An application design documented for your administrators</li>
+        <li>Tested integrations with your source systems</li>
+        <li>Rules and forms tuned for your planning cycle</li>
+        <li>Training for administrators and planners</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-    <section class="benefits">
-        <div class="benefit-card">
-            <i class="fas fa-check-circle icon"></i>
-            <h3>Cost Efficiency</h3>
-            <p>Reduce planning costs through automation and cloud scalability.</p>
-        </div>
-        <div class="benefit-card">
-            <i class="fas fa-clock icon"></i>
-            <h3>Faster Decisions</h3>
-            <p>Shorten reporting cycles with real-time insights and streamlined financial processes.</p>
-        </div>
-        <div class="benefit-card">
-            <i class="fas fa-trophy icon"></i>
-            <h3>Competitive Edge</h3>
-            <p>Sharpen strategic forecasting to support better growth decisions.</p>
-        </div>
-    </section>
+<section class="section" style="padding-bottom:80px;">
+  <div class="container">
+    <h2 style="font-size:36px;color:var(--text);margin-bottom:40px;">Related reading and services.</h2>
+    <div style="display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);">
+      <a href="../blog/groovy-updateMeta.html" class="card-link" style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Groovy for metadata updates</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">A cheatsheet for automating dimension maintenance from CSV files.</p>
+        <span style="font-size:13.5px;font-weight:600;margin-top:14px;display:inline-block;color:var(--accent);">Read the guide &rarr;</span>
+      </a>
+      <a href="../blog/groovy-gridBuilder.html" class="card-link" style="background:var(--bg);padding:36px;display:block;text-decoration:none;color:inherit;">
+        <h3 style="font-size:20px;color:var(--text);">Groovy grid builders</h3>
+        <p class="muted" style="font-size:15px;line-height:1.6;margin-top:12px;">How to read and write cube data with DataGrid builders.</p>
+        <span style="font-size:13.5px;font-weight:600;margin-top:14px;display:inline-block;color:var(--accent);">Read the guide &rarr;</span>
+      </a>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;">
+      <a href="essbase.html" class="btn btn-secondary" style="padding:12px 20px;font-size:14px;">Essbase - Multidimensional Analytics</a>
+      <a href="oracle-bi.html" class="btn btn-secondary" style="padding:12px 20px;font-size:14px;">Oracle BI &amp; Integration</a>
+      <a href="sales-planning.html" class="btn btn-secondary" style="padding:12px 20px;font-size:14px;">Sales Planning Cloud</a>
+    </div>
+  </div>
+</section>
 
-    <section class="expertise" id="expertise">
-        <h2>Why WeRun for EPBCS?</h2>
-        <p>WeRun Consulting brings Oracle-certified expertise to transform your planning with EPBCS. From rapid deployment to custom solutions, we deliver measurable ROI—our clients see up to 30% efficiency gains and 25% better forecast accuracy. Ready to lead your industry? We’re your partner.</p>
-    </section>
+<section class="section">
+  <div class="container" style="text-align:center;max-width:760px;margin:0 auto;">
+    <h2 style="font-size:42px;color:var(--text);">Planning an EPBCS build, or fixing one?</h2>
+    <p class="muted" style="font-size:17px;margin-top:22px;">Tell us where your planning cycle is losing time.</p>
+    <div style="margin-top:40px;">
+      <a href="../contact/?practice=cloud" class="btn btn-primary">Start a conversation</a>
+    </div>
+  </div>
+</section>
 
-    <section class="cta">
-        <h2>Ready to Transform Your Planning?</h2>
-        <p>Contact WeRun Consulting today to unlock EPBCS’s full potential for your business.</p>
-        <a href="../contact/" class="button">Get Started Now</a>
-    </section>
+</main>
 
-    
-
-    <script>
-        // Hamburger Menu Toggle
-        const hamburger = document.querySelector('.hamburger');
-        const navLinks = document.querySelector('.nav-links');
-        const navLinksAnchors = navLinks.querySelectorAll('a');
-
-        hamburger.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-        });
-
-        navLinksAnchors.forEach(anchor => {
-            anchor.addEventListener('click', () => {
-                if (window.innerWidth <= 768) {
-                    navLinks.classList.remove('active');
-                }
-            });
-        });
-    </script>
-        <footer class="site-footer">
+    <footer class="site-footer">
       <div class="container">
         <div class="footer-top">
           <div style="max-width:320px;">
             <div class="footer-brand">
-              <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="26" height="26" style="border-radius:6px;display:block;">
+              <img src="../assets/logo-96.png" alt="" width="26" height="26" style="border-radius:6px;display:block;">
               <span>WeRun Consulting</span>
             </div>
             <p class="muted" style="font-size:14px;margin-top:14px;line-height:1.6;">Digital, AI &amp; Cloud Transformation Consulting.<br>Melbourne, Australia.</p>
           </div>
           <div class="footer-cols">
             <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Practices</div>
+              <a href="../services/digital-transformation.html">Digital Transformation</a>
+              <a href="../services/ai-genai-consulting.html">AI &amp; GenAI</a>
+              <a href="../services/mobile-app-development.html">Mobile Apps</a>
+              <a href="../services/cloud-data-enterprise-platforms.html">Cloud, Data &amp; Platforms</a>
+              <a href="../services/digital-marketing-advertising.html">Marketing &amp; Advertising</a>
+              <a href="../services/managed-services-support.html">Managed Services</a>
+            </div>
+            <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Site</div>
-              <a href="../index.html">Home</a>
+              <a href="../">Home</a>
               <a href="../services/">Services</a>
               <a href="../about/">About</a>
+              <a href="../case-studies/">Case studies</a>
               <a href="../blog/">Insights</a>
               <a href="../contact/">Contact</a>
             </div>
             <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Contact</div>
-              <span>info@werunconsulting.com</span>
+              <a href="mailto:info@werunconsulting.com">info@werunconsulting.com</a>
               <a href="https://www.linkedin.com/company/werunconsulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
@@ -272,17 +193,6 @@
       </div>
     </footer>
 
-<script>
-  (function(){
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-    if (navToggle && navMenu) {
-      navToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
-      navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-        if (window.innerWidth <= 860) navMenu.classList.remove('active');
-      }));
-    }
-  })();
-</script>
+
 </body>
 </html>

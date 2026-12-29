@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How to Use Groovy 'getEvaluatedMembers' in Oracle EPM | WeRun Consulting Blog</title>
+    <title>Using getEvaluatedMembers in Groovy | WeRun Consulting</title>
     <meta name="description" content="Learn how to use Groovy’s getEvaluatedMembers function for Oracle EPM Cloud with this WeRun Consulting tutorial. Boost your ePBCS efficiency now.">
     <link rel="canonical" href="https://www.werunconsulting.com/blog/groovy-getEval.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="WeRun Consulting">
-    <meta property="og:title" content="How to Use Groovy &#x27;getEvaluatedMembers&#x27; in Oracle EPM">
+    <meta property="og:title" content="Using getEvaluatedMembers in Groovy">
     <meta property="og:description" content="Learn how to use Groovy’s getEvaluatedMembers function for Oracle EPM Cloud with this WeRun Consulting tutorial. Boost your ePBCS efficiency now.">
     <meta property="og:url" content="https://www.werunconsulting.com/blog/groovy-getEval.html">
     <meta property="og:image" content="https://www.werunconsulting.com/assets/og-image.jpg">
@@ -16,7 +16,6 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="../styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <!-- Prism.js CSS for syntax highlighting -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
     <style>
@@ -188,42 +187,48 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="apple-touch-icon" href="../assets/logo-icon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script src="../assets/site.js" defer></script>
 <script src="../assets/analytics.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://www.werunconsulting.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "How to Use Groovy 'getEvaluatedMembers' in Oracle EPM", "item": "https://www.werunconsulting.com/blog/groovy-getEval.html"}]}</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
         <header class="nav">
       <div class="container">
-        <a href="../index.html" class="nav-brand">
-          <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="42" height="42" style="border-radius:9px;display:block;">
+        <a href="../" class="nav-brand" aria-label="WeRun Consulting home">
+          <img src="../assets/logo-96.png" alt="" width="42" height="42" style="border-radius:9px;display:block;">
           <span class="nav-brand-text"><span class="brand-name">WeRun</span><span class="brand-sub">Consulting</span></span>
         </a>
-        <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
-        <nav class="nav-menu">
-          <a href="../index.html" class="navlink">Home</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+        <nav class="nav-menu" id="site-menu" aria-label="Main">
+          <a href="../" class="navlink">Home</a>
           <a href="../services/" class="navlink">Services</a>
           <a href="../about/" class="navlink">About</a>
-          <a href="../blog/" class="navlink active">Insights</a>
+          <a href="../blog/" class="navlink active" aria-current="true">Insights</a>
           <a href="../contact/" class="navlink">Contact</a>
           <a href="../contact/" class="btn btn-primary" style="padding:10px 20px;font-size:13.5px;">Start a conversation</a>
         </nav>
       </div>
     </header>
-    
 
-    <section class="hero" id="home">
-        <h1>WeRun Consulting</h1>
-        <p>In this <strong>Groovy scripting tutorial</strong>, we’ll explore how to use the <code>getEvaluatedMembers</code> function in <strong>Oracle EPM Cloud</strong> to automate calculations.</p>
-        <a href="index.html" class="button">Back to Insights</a>
-    </section>
+<main id="main">
+
+<section class="post-head">
+  <div class="container">
+    <a href="./" class="back-link">&larr; All insights</a>
+    <div class="eyebrow">Technical guide &middot; July 2024</div>
+    <h1>Using getEvaluatedMembers in Groovy</h1>
+    <p class="muted">Resolving dynamic member sets at runtime in business rules with getEvaluatedMembers.</p>
+  </div>
+</section>
 
     <section class="blog-container">
         <article class="blog-post">
-            <h1>getEvaluatedMembers Groovy Cheatsheet for Oracle EPM Cloud</h1>
             <p>A concise guide to using `getEvaluatedMembers` in Groovy scripts for Oracle EPM Cloud, including Sales Planning Cloud and ePBCS. Updated as of July 07, 2024.</p>
 
             <h2>Syntax</h2>
-            <pre class="language-groovy line-numbers"><code>List<String> getEvaluatedMembers(String expression, Dimension dimension)
+            <pre class="language-groovy line-numbers"><code>List&lt;String&gt; getEvaluatedMembers(String expression, Dimension dimension)
 </code></pre>
             <p><strong>Description:</strong> Retrieves a list of member names evaluated from a dimension based on an Essbase-style expression (e.g., "Children", "Descendants").</p>
             <p><strong>Parameters:</strong></p>
@@ -240,7 +245,7 @@
                 <pre class="language-groovy line-numbers"><code>Cube cube = operation.application.getCube("Plan1")
 Dimension entityDim = operation.application.getDimension("Entity", cube)
 String povMember = operation.grid.pov.find{it.dimName == "Entity"}?.essbaseMbrName ?: "TotalEntity"
-List<String> entities = cube.getEvaluatedMembers("Descendants($povMember)", entityDim)
+List&lt;String&gt; entities = cube.getEvaluatedMembers("Descendants($povMember)", entityDim)
 entities.each { println "Entity: $it" }
 </code></pre>
                 <div class="cheat-sheet-details">
@@ -254,7 +259,7 @@ entities.each { println "Entity: $it" }
                 <div class="cheat-sheet-desc">Get level-specific members (e.g., Level 0) from a dimension.</div>
                 <pre class="language-groovy line-numbers"><code>Cube cube = operation.application.getCube("SalesPlan")
 Dimension productDim = operation.application.getDimension("Product", cube)
-List<String> level0Products = cube.getEvaluatedMembers("Lev0,Product", productDim)
+List&lt;String&gt; level0Products = cube.getEvaluatedMembers("Lev0,Product", productDim)
 level0Products.each { println "Product: $it" }
 </code></pre>
                 <div class="cheat-sheet-details">
@@ -269,7 +274,7 @@ level0Products.each { println "Product: $it" }
                 <pre class="language-groovy line-numbers"><code>Cube cube = operation.application.getCube("Plan1")
 Dimension scenarioDim = operation.application.getDimension("Scenario", cube)
 String rtpValue = operation.getRuntimePrompt("SelectScenario") ?: "Plan"
-List<String> scenarios = cube.getEvaluatedMembers("Children($rtpValue)", scenarioDim)
+List&lt;String&gt; scenarios = cube.getEvaluatedMembers("Children($rtpValue)", scenarioDim)
 scenarios.each { println "Scenario: $it" }
 </code></pre>
                 <div class="cheat-sheet-details">
@@ -283,7 +288,7 @@ scenarios.each { println "Scenario: $it" }
                 <div class="cheat-sheet-desc">Retrieve children of a hardcoded parent member.</div>
                 <pre class="language-groovy line-numbers"><code>Cube cube = operation.application.getCube("Plan1")
 Dimension accountDim = operation.application.getDimension("Account", cube)
-List<String> revenueAccounts = cube.getEvaluatedMembers("Children(Revenue)", accountDim)
+List&lt;String&gt; revenueAccounts = cube.getEvaluatedMembers("Children(Revenue)", accountDim)
 revenueAccounts.each { println "Account: $it" }
 </code></pre>
                 <div class="cheat-sheet-details">
@@ -297,7 +302,7 @@ revenueAccounts.each { println "Account: $it" }
                 <div class="cheat-sheet-desc">Filter out unwanted members using exclusion operators.</div>
                 <pre class="language-groovy line-numbers"><code>Cube cube = operation.application.getCube("SalesPlan")
 Dimension entityDim = operation.application.getDimension("Entity", cube)
-List<String> activeEntities = cube.getEvaluatedMembers("Descendants(TotalEntity) - ClosedEntities", entityDim)
+List&lt;String&gt; activeEntities = cube.getEvaluatedMembers("Descendants(TotalEntity) - ClosedEntities", entityDim)
 activeEntities.each { println "Entity: $it" }
 </code></pre>
                 <div class="cheat-sheet-details">
@@ -312,8 +317,8 @@ activeEntities.each { println "Entity: $it" }
                 <pre class="language-groovy line-numbers"><code>Cube cube = operation.application.getCube("Plan1")
 Dimension entityDim = operation.application.getDimension("Entity", cube)
 Dimension periodDim = operation.application.getDimension("Period", cube)
-List<String> entities = cube.getEvaluatedMembers("Lev0,Entity", entityDim)
-List<String> months = cube.getEvaluatedMembers("Children(YearTotal)", periodDim)
+List&lt;String&gt; entities = cube.getEvaluatedMembers("Lev0,Entity", entityDim)
+List&lt;String&gt; months = cube.getEvaluatedMembers("Children(YearTotal)", periodDim)
 println "Entities: $entities"
 println "Months: $months"
 </code></pre>
@@ -328,7 +333,7 @@ println "Months: $months"
                 <div class="cheat-sheet-desc">Check if a member or its relatives exist in the hierarchy.</div>
                 <pre class="language-groovy line-numbers"><code>Cube cube = operation.application.getCube("SalesPlan")
 Dimension productDim = operation.application.getDimension("Product", cube)
-List<String> productCheck = cube.getEvaluatedMembers("Children(NewProduct)", productDim)
+List&lt;String&gt; productCheck = cube.getEvaluatedMembers("Children(NewProduct)", productDim)
 if (productCheck.isEmpty()) {
     println "No children found for NewProduct"
 } else {
@@ -347,7 +352,7 @@ if (productCheck.isEmpty()) {
                 <pre class="language-groovy line-numbers"><code>Cube cube = operation.application.getCube("Plan1")
 Dimension yearDim = operation.application.getDimension("Year", cube)
 String currentYear = operation.application.getSubstitutionVariable("CurrYear") ?: "FY25"
-List<String> years = cube.getEvaluatedMembers("Children($currentYear)", yearDim)
+List&lt;String&gt; years = cube.getEvaluatedMembers("Children($currentYear)", yearDim)
 years.each { println "Year: $it" }
 </code></pre>
                 <div class="cheat-sheet-details">
@@ -361,7 +366,7 @@ years.each { println "Year: $it" }
                 <div class="cheat-sheet-title">Handling Errors</div>
                 <div class="cheat-sheet-desc">Wrap in try-catch to manage invalid expressions.</div>
                 <pre class="language-groovy line-numbers"><code>try {
-    List<String> members = cube.getEvaluatedMembers("InvalidFunc(Entity)", entityDim)
+    List&lt;String&gt; members = cube.getEvaluatedMembers("InvalidFunc(Entity)", entityDim)
 } catch (Exception e) {
     println "Error: ${e.message}"
 }
@@ -371,7 +376,7 @@ years.each { println "Year: $it" }
             <div class="cheat-sheet-item">
                 <div class="cheat-sheet-title">Performance Optimization</div>
                 <div class="cheat-sheet-desc">Limit scope for large hierarchies.</div>
-                <pre class="language-groovy line-numbers"><code>List<String> entities = cube.getEvaluatedMembers("Children(Entity) AND Lev0,Entity", entityDim)
+                <pre class="language-groovy line-numbers"><code>List&lt;String&gt; entities = cube.getEvaluatedMembers("Children(Entity) AND Lev0,Entity", entityDim)
 </code></pre>
                 <div class="cheat-sheet-details">
                     <div class="detail-item"><strong>Note:</strong> Use AND to combine filters for faster evaluation.</div>
@@ -394,8 +399,8 @@ years.each { println "Year: $it" }
             <!-- LinkedIn Share Button -->
             <div class="share-section" style="margin-top: 1.5rem; text-align: center;">
                 <p style="font-size: 1rem; color: #444; margin-bottom: 0.75rem;">Share this cheatsheet:</p>
-                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.werunconsulting.com/blog/getEvaluatedMembers-cheatsheet" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
-                    <i class="fab fa-linkedin" style="margin-right: 0.5rem;"></i> Share on LinkedIn
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.werunconsulting.com/blog/groovy-getEval.html" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 3H3.6a.6.6 0 00-.6.6v16.8c0 .3.3.6.6.6h16.8c.3 0 .6-.3.6-.6V3.6a.6.6 0 00-.6-.6zM8.3 18.3H5.7V9.7h2.6v8.6zM7 8.6a1.5 1.5 0 110-3.1 1.5 1.5 0 010 3.1zm11.3 9.7h-2.6v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2v4.3H10V9.7h2.5v1.2c.4-.7 1.2-1.4 2.5-1.4 2.7 0 3.2 1.8 3.2 4v4.8z"/></svg> Share on LinkedIn
                 </a>
             </div>
             
@@ -406,7 +411,7 @@ years.each { println "Year: $it" }
                         repo="vadhul90/werun"
                         issue-term="pathname"
                         label="comments"
-                        theme="github-light"
+                        theme="github-dark"
                         crossorigin="anonymous"
                         async>
                 </script>
@@ -414,34 +419,66 @@ years.each { println "Year: $it" }
         </article>
     </section>
 
+<section class="post-foot">
+  <div class="container">
+    <nav class="post-nav" aria-label="More insights">
+      <a href="epm-24.07-update.html"><span>Newer</span><strong>EPBCS &amp; Sales Planning 24.07 Updates</strong></a>
+      <a href="epm-24.06-update.html"><span>Older</span><strong>EPBCS &amp; Sales Planning 24.06 Updates</strong></a>
+    </nav>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="text-align:center;max-width:760px;margin:0 auto;">
+    <h2 style="font-size:36px;color:var(--text);">Need a hand with Oracle EPM Cloud?</h2>
+    <p class="muted" style="font-size:17px;margin-top:18px;">Talk directly to a senior consultant.</p>
+    <div style="margin-top:32px;">
+      <a href="../contact/?practice=cloud" class="btn btn-primary">Start a conversation</a>
+    </div>
+  </div>
+</section>
+
     
 
     <!-- Prism.js JavaScript -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-groovy.min.js"></script>
-        <footer class="site-footer">
+
+</main>
+
+    <footer class="site-footer">
       <div class="container">
         <div class="footer-top">
           <div style="max-width:320px;">
             <div class="footer-brand">
-              <img src="../assets/logo-icon.png" alt="WeRun Consulting" width="26" height="26" style="border-radius:6px;display:block;">
+              <img src="../assets/logo-96.png" alt="" width="26" height="26" style="border-radius:6px;display:block;">
               <span>WeRun Consulting</span>
             </div>
             <p class="muted" style="font-size:14px;margin-top:14px;line-height:1.6;">Digital, AI &amp; Cloud Transformation Consulting.<br>Melbourne, Australia.</p>
           </div>
           <div class="footer-cols">
             <div class="footer-col">
+              <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Practices</div>
+              <a href="../services/digital-transformation.html">Digital Transformation</a>
+              <a href="../services/ai-genai-consulting.html">AI &amp; GenAI</a>
+              <a href="../services/mobile-app-development.html">Mobile Apps</a>
+              <a href="../services/cloud-data-enterprise-platforms.html">Cloud, Data &amp; Platforms</a>
+              <a href="../services/digital-marketing-advertising.html">Marketing &amp; Advertising</a>
+              <a href="../services/managed-services-support.html">Managed Services</a>
+            </div>
+            <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Site</div>
-              <a href="../index.html">Home</a>
+              <a href="../">Home</a>
               <a href="../services/">Services</a>
               <a href="../about/">About</a>
+              <a href="../case-studies/">Case studies</a>
               <a href="../blog/">Insights</a>
               <a href="../contact/">Contact</a>
             </div>
             <div class="footer-col">
               <div class="eyebrow" style="font-size:11px;margin-bottom:6px;">Contact</div>
-              <span>info@werunconsulting.com</span>
+              <a href="mailto:info@werunconsulting.com">info@werunconsulting.com</a>
               <a href="https://www.linkedin.com/company/werunconsulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
@@ -457,17 +494,5 @@ years.each { println "Year: $it" }
       </div>
     </footer>
 
-<script>
-  (function(){
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-    if (navToggle && navMenu) {
-      navToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
-      navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-        if (window.innerWidth <= 860) navMenu.classList.remove('active');
-      }));
-    }
-  })();
-</script>
 </body>
 </html>
